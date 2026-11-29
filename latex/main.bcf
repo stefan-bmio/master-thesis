@@ -71,7 +71,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>labeldateparts</bcf:key>
-      <bcf:value>0</bcf:value>
+      <bcf:value>1</bcf:value>
     </bcf:option>
     <bcf:option type="multivalued">
       <bcf:key>labeldatespec</bcf:key>
@@ -180,11 +180,11 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>uniquelist</bcf:key>
-      <bcf:value>false</bcf:value>
+      <bcf:value>true</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>uniquename</bcf:key>
-      <bcf:value>false</bcf:value>
+      <bcf:value>full</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>uniqueprimaryauthor</bcf:key>
@@ -314,7 +314,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>labeldateparts</bcf:key>
-      <bcf:value>0</bcf:value>
+      <bcf:value>1</bcf:value>
     </bcf:option>
     <bcf:option type="multivalued">
       <bcf:key>labeldatespec</bcf:key>
@@ -387,6 +387,13 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>skipbiblist</bcf:key>
+<<<<<<< HEAD
+      <bcf:value>0</bcf:value>
+    </bcf:option>
+    <bcf:option type="singlevalued">
+      <bcf:key>skiplab</bcf:key>
+=======
+>>>>>>> app-auswertung-einseitig
       <bcf:value>0</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
@@ -395,11 +402,11 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>uniquelist</bcf:key>
-      <bcf:value>false</bcf:value>
+      <bcf:value>true</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>uniquename</bcf:key>
-      <bcf:value>false</bcf:value>
+      <bcf:value>full</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>uniqueprimaryauthor</bcf:key>
@@ -560,6 +567,9 @@
     <bcf:option datatype="string">datelabel</bcf:option>
     <bcf:option datatype="string">backrefstyle</bcf:option>
     <bcf:option datatype="string">arxiv</bcf:option>
+    <bcf:option datatype="string">introcite</bcf:option>
+    <bcf:option datatype="string">mergedate</bcf:option>
+    <bcf:option datatype="string">dashed</bcf:option>
     <bcf:option datatype="boolean">familyinits</bcf:option>
     <bcf:option datatype="boolean">giveninits</bcf:option>
     <bcf:option datatype="boolean">prefixinits</bcf:option>
@@ -643,7 +653,12 @@
     <bcf:option datatype="boolean">doi</bcf:option>
     <bcf:option datatype="boolean">eprint</bcf:option>
     <bcf:option datatype="boolean">related</bcf:option>
-    <bcf:option datatype="boolean">subentry</bcf:option>
+    <bcf:option datatype="boolean">citexref</bcf:option>
+    <bcf:option datatype="boolean">citeinxref</bcf:option>
+    <bcf:option datatype="boolean">innamebeforetitle</bcf:option>
+    <bcf:option datatype="boolean">innameidem</bcf:option>
+    <bcf:option datatype="boolean">articlein</bcf:option>
+    <bcf:option datatype="boolean">maintitleaftertitle</bcf:option>
     <bcf:option datatype="boolean">bibtexcaseprotection</bcf:option>
     <bcf:option datatype="integer">mincrossrefs</bcf:option>
     <bcf:option datatype="integer">minxrefs</bcf:option>
@@ -674,6 +689,9 @@
     <bcf:option datatype="string">loccittracker</bcf:option>
     <bcf:option datatype="string">uniquelist</bcf:option>
     <bcf:option datatype="string">uniquename</bcf:option>
+    <bcf:option datatype="string">introcite</bcf:option>
+    <bcf:option datatype="string">mergedate</bcf:option>
+    <bcf:option datatype="string">dashed</bcf:option>
     <bcf:option datatype="boolean">familyinits</bcf:option>
     <bcf:option datatype="boolean">giveninits</bcf:option>
     <bcf:option datatype="boolean">prefixinits</bcf:option>
@@ -725,7 +743,12 @@
     <bcf:option datatype="boolean">doi</bcf:option>
     <bcf:option datatype="boolean">eprint</bcf:option>
     <bcf:option datatype="boolean">related</bcf:option>
-    <bcf:option datatype="boolean">subentry</bcf:option>
+    <bcf:option datatype="boolean">citexref</bcf:option>
+    <bcf:option datatype="boolean">citeinxref</bcf:option>
+    <bcf:option datatype="boolean">innamebeforetitle</bcf:option>
+    <bcf:option datatype="boolean">innameidem</bcf:option>
+    <bcf:option datatype="boolean">articlein</bcf:option>
+    <bcf:option datatype="boolean">maintitleaftertitle</bcf:option>
     <bcf:option datatype="boolean">bibtexcaseprotection</bcf:option>
     <bcf:option datatype="xml">labelalphatemplate</bcf:option>
     <bcf:option datatype="xml">translit</bcf:option>
@@ -764,6 +787,9 @@
     <bcf:option datatype="string" backendout="1">loccittracker</bcf:option>
     <bcf:option datatype="string">uniquelist</bcf:option>
     <bcf:option datatype="string">uniquename</bcf:option>
+    <bcf:option datatype="string" backendout="1">introcite</bcf:option>
+    <bcf:option datatype="string" backendout="1">mergedate</bcf:option>
+    <bcf:option datatype="string" backendout="1">dashed</bcf:option>
     <bcf:option datatype="boolean" backendout="1">familyinits</bcf:option>
     <bcf:option datatype="boolean" backendout="1">giveninits</bcf:option>
     <bcf:option datatype="boolean" backendout="1">prefixinits</bcf:option>
@@ -814,7 +840,12 @@
     <bcf:option datatype="boolean" backendout="1">doi</bcf:option>
     <bcf:option datatype="boolean" backendout="1">eprint</bcf:option>
     <bcf:option datatype="boolean" backendout="1">related</bcf:option>
-    <bcf:option datatype="boolean" backendout="1">subentry</bcf:option>
+    <bcf:option datatype="boolean" backendout="1">citexref</bcf:option>
+    <bcf:option datatype="boolean" backendout="1">citeinxref</bcf:option>
+    <bcf:option datatype="boolean" backendout="1">innamebeforetitle</bcf:option>
+    <bcf:option datatype="boolean" backendout="1">innameidem</bcf:option>
+    <bcf:option datatype="boolean" backendout="1">articlein</bcf:option>
+    <bcf:option datatype="boolean" backendout="1">maintitleaftertitle</bcf:option>
     <bcf:option datatype="boolean" backendout="1">bibtexcaseprotection</bcf:option>
     <bcf:option datatype="integer" backendin="maxcitenames,maxbibnames,maxsortnames">maxnames</bcf:option>
     <bcf:option datatype="integer" backendin="mincitenames,minbibnames,minsortnames">minnames</bcf:option>
@@ -2374,6 +2405,7 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">revision/kapitel1_sources.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
+<<<<<<< HEAD
     <bcf:citekey order="1" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
     <bcf:citekey order="2" intorder="1">bmg_rauchen_2026</bcf:citekey>
     <bcf:citekey order="3" intorder="1">olk_esa_tabak_2026</bcf:citekey>
@@ -2433,6 +2465,52 @@
     <bcf:citekey order="44" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
     <bcf:citekey order="45" intorder="1">cohen_power_2013</bcf:citekey>
     <bcf:citekey order="45" intorder="2">giner_sorolla_power_2024</bcf:citekey>
+=======
+    <bcf:citekey order="1" intorder="1">haririModulatingEmotionalResponses2000</bcf:citekey>
+    <bcf:citekey order="2" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+    <bcf:citekey order="3" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">olk_esa_tabak_2026</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">BFS2024Raucheranteil</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">dougan_ar_smoking_cessation_2025</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">bmg_rauchen_2026</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">who_tobacco_cessation_guideline_2024</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">gba_tabakentwoehnung_2025</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">baecke_gkv_bonusprogramme_2026</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">addiction_research_center_qsu</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">dougan_ar_smoking_cessation_2025</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">cohen_power_2013</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">giner_sorolla_power_2024</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">weinfurt_clinically_meaningful_2019</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">ho_diffusion_2020</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">rombach_latent_diffusion_2022</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">pan_transfer_learning_2010</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">howard_mobilenetv3_2019</bcf:citekey>
+    <bcf:citekey order="27" intorder="2">tan_efficientnet_2019</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">zhengPicturesLibrarySmoking2020</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">prolificVerificationOnboardingGuide2026</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">prolific_researcher_terms</bcf:citekey>
+    <bcf:citekey order="30" intorder="2">testable_processing_data</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">parker2024press2protocol</bcf:citekey>
+    <bcf:citekey order="31" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
+    <bcf:citekey order="31" intorder="3">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
+    <bcf:citekey order="32" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">google_litert_android_2026</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">bsi_tr03161_mobile_2024</bcf:citekey>
+    <bcf:citekey order="34" intorder="2">bsi_tr03161_web_2024</bcf:citekey>
+    <bcf:citekey order="34" intorder="3">bsi_tr03161_backend_2024</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">james_islr_2021</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">deng2009imagenet</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+>>>>>>> app-auswertung-einseitig
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">
