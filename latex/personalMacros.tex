@@ -12,6 +12,27 @@
 \usepackage{csquotes}
 \usepackage[style=ext-authoryear,sorting=none]{biblatex}
 \addbibresource{bhtThesis.bib}
+
+% Kurzbelege im Text: [Name, Jahr, S. Seitenbereich]
+\DeclareOuterCiteDelims{cite}{\bibopenbracket}{\bibclosebracket}
+\DeclareDelimFormat[cite]{nameyeardelim}{\addcomma\space}
+\DeclareDelimFormat[cite]{nonameyeardelim}{\addcomma\space}
+\DeclareFieldFormat{citelabeldate}{%
+  \iffieldequalstr{labeldatesource}{url}{\bibstring{nodate}}{#1}}
+\DefineBibliographyStrings{ngerman}{%
+  andothers = {\ifcitation{et\addabbrvspace al\adddot}{u.\,a\adddot}},
+}
+\DeclareFieldFormat{thesiscitepages}{S\adddot\addnbspace\mknormrange{#1}}
+
+\DeclareCiteCommand{\cite}[\mkoutercitedelims]
+  {\usebibmacro{prenote}}
+  {\usebibmacro{citeindex}%
+   \usebibmacro{cite}%
+   \setunit{\addcomma\space}%
+   \printfield[thesiscitepages]{pages}}
+  {\multicitedelim}
+  {\usebibmacro{postnote}}
+
 \usepackage[para]{footmisc}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
