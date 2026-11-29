@@ -9,6 +9,10 @@
 
 \chapter{Appentwicklung}
 
+Die Quelltexte der Apps sind durch den KI-Coding-Agent Codex von OpenAI generiert. Quelltexte sind Kotlin-Code für die Android-App, Swift-Code für die iOS-App und LaTeX-Code für das vorliegende Dokument. Deklarative App-Konfi\-gu\-ra\-tionen in HTML und JSON für Übersetzungen und Farbschemen wurden ebenfalls generiert. Anforderungen an Quelltexte sind in Markdown-Dateien festgehalten. Die Datei \texttt{CODEX-IMPLEMENTATION.md} für die Implementierung der Hauptanwendung ist durch ein webbasiertes KI-Modell von OpenAI (ChatGPT) generiert und befindet sich im Anhang \ref{codex-implementation.md}. Diese Datei und die Rückmeldungen des Coding-Agents in der Markdown-Datei \texttt{ASSUMPTIONS.md}, die sich im Anhang \ref{assumptions.md} befindet, dienten als Grundlage für die Codex-Prompts, die während der iterativen Entwicklung verfasst wurden. 
+
+Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wieder wird das Prinzip der Datensparsamkeit angewandt, damit der Schutzbedarf übersichtlich und klein bleibt. Das verschlüsselte Übertragungsprotokoll HTTPS schützt die Integrität und Vertraulichkeit der Daten. Vorhersehbare Fehlerfälle verdienen zusätzliche Aufmerksamkeit. Zum Beispiel können ungefilterte Fehlermeldungen zu Datenlecks führen. Durch kryptographische Techniken wird die ungewollte Rückverfolgbarkeit der für den Within-Subject-Ansatz erforderlichen Pseudonyme erschwert. Der Verlust der Daten wird durch Backups, die ebenfalls verschüsselt aufbewahrt werden, verhindert. Ein zusätzlicher Schutzfaktor ist bei Backups die räumliche Trennung vom Ort der Datenherkunft.
+
 Die Struktur der Anwendung orientiert sich an den Prüfaspekten der BSI TR-03161 für mobile Anwendungen, Web-Anwendungen und Hintergrundsysteme \cite{bsi_tr03161_mobile_2024,bsi_tr03161_web_2024,bsi_tr03161_backend_2024}. Die Richtlinie dient als Checkliste, um Datensparsamkeit, Eingabevalidierung, Transportabsicherung, Speichersicherheit, Fehlerbehandlung und den Umgang mit Drittanbieterbibliotheken nachvollziehbar zu dokumentieren.
 
 Die Android-App ist in Kotlin als native Anwendung mit Jetpack Compose umgesetzt. Die App verwendet eine einzige Activity und hält den Interaktionszustand innerhalb der Com\-pose-Ober\-fl"a\-che. Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der aktuelle Aufgabenindex, der Zeitpunkt der nächsten freigegebenen Studiensituation und der im Craving-Slider ausgewählte Zahlenwert. Der lokale Fortschritt wird mittels \texttt{SharedPreferences} persistiert. Gespeichert werden die Anzahl abgeschlossener Studiensituationen, der nächste erlaubte Startzeitpunkt, die zufällig erzeugte Reihenfolge der Cue-Matching-Aufgaben, das App-Token, ein ausstehender Craving-Wert und ein noch zu bestätigender Abrechnungscode.
@@ -57,46 +61,6 @@ Der Zugriff auf die MySQL-Instanzen bei United Domains ist nur aus dem Webspace 
 
 Für manuelle Backups steht PHPMyAdmin zur Verfügung. Bis zum Abschluss der Studie wird damit wöchentlich manuell ein Backup durchgeführt. Die SQL-Skripte, die dabei für jede Datenbanktabelle entstehen, werden mit AES-256 verschlüsselt als ZIP-Datei bei Infomaniak abgelegt. 
 
-Die folgende Tabelle zeigt den Backup-Zeitplan:
-
-\begingroup
-\vspace{1em}
-\label{tab:Backup-Zeitplan}
-\begin{tabularx}{.9\textwidth} {
- >{\centering\arraybackslash}p{3cm}
- >{\raggedright\arraybackslash}X
-}
-\toprule
-\textbf{Datum} & \textbf{Dateien} \\
-\midrule
-15.6.2026 & register-2026-06-15.zip \\
-22.6.2026 & register-2026-06-22.zip \\
-29.6.2026 & register-2026-06-29.zip \\
-6.7.2026 & register-2026-07-06.zip \\
-13.7.2026 & register-2026-07-13.zip \\
-20.7.2026 & register-2026-07-20.zip \\
-27.7.2026 & register-2026-07-27.zip \\
-3.8.2026 & dbs15716843-2026-08-03.zip \\
- & dbs15741593-2026-08-03.zip \\
-10.8.2026 & dbs15716843-2026-08-11.zip \\
- & dbs15741593-2026-08-11.zip \\
-17.8.2026 & dbs15716843-2026-08-17.zip \\
- & dbs15741593-2026-08-17.zip \\
-24.8.2026 & dbs15716843-2026-08-24.zip \\
- & dbs15741593-2026-08-24.zip \\
-31.8.2026 & dbs15716843-2026-08-31.zip \\
- & dbs15741593-2026-08-31.zip \\
-8.9.2026 & dbs15716843-2026-09-08.zip \\
- & dbs15741593-2026-09-08.zip \\
-14.9.2026 & dbs15716843-2026-09-14.zip \\
- & dbs15741593-2026-09-14.zip \\
-22.9.2026 & dbs15716843-2026-09-22.zip \\
- & dbs15741593-2026-09-22.zip \\
-\bottomrule
-\end{tabularx}
-\captionof{table}{Backup-Zeitplan}
-\endgroup
-
 \section{Infofeed und mehrsprachige Nachrichten}
 
 Der Nachrichtenendpunkt liefert alle Datensätze aus \texttt{messages} sortiert nach Erstellungszeitpunkt und ID. Jede Nachricht besitzt einen deutschen und einen englischen Text. Die App wählt die aktuell eingestellte Sprache und speichert IDs dauerhaft ausgeblendeter Nachrichten.
@@ -124,8 +88,6 @@ Die Webseite enthält eine sprachneutrale Auswahlseite sowie deutsche und englis
 
 Die Registrierung über Prolific erweitert die Systemarchitektur um eine externe Komponente. Nach erfolgreicher lokaler Formularvalidierung und Prüfung, ob die Prolific-ID in der konfigurierten Studie vorkommt, wird die ID in der Registrierungsdatenbank statt einer E-Mail-Adresse gespeichert. Das Aktivierungsformular der Android-App akzeptiert ebenfalls Prolific-IDs. Der Studienabschluss nach Übertragung des zwanzigsten Selbstberichts efolgt nach Erhalt der operativen E-Mail manuell im Prolific-Portal für Forschende.
 
-\begin{neu}
 \section{Browserbasierte Testable-Studie}
 
-Die Testable-Erhebung wird als eigenständige Umsetzung des Vergleichs zwischen Cue-Matching und Cue-Labeling ausgewertet. Sie unterscheidet sich hinsichtlich Zeitplan, Endgeräten und Aufgabenpräsentation von der mehrtägigen App-Studie. Das Trial-File enthält 20 abwechselnde Cue-Matching- und Cue-Labeling-Blöcke mit je fünf Bildaufgaben und anschließendem Craving-Selbstbericht. Damit sind wie auch in der App 50 Aufgaben je Bedingung und zehn Selbstberichte je Bedingung vorgesehen. Der Slider reicht von 0 bis 100 in Einerschritten und ist auf 50 voreingestellt. Zwischen den Blöcken sind fünfminütige Pausen anstelle der dreistündigen Pausen. Die Teilnehmenden werden aufgefordert, in der Pause etwas anderes zu tun, einen Alarm einzurichten, um den nächsten Block nicht zu verpassen und die Pausentätigkeit kurz zu beschreiben. Die Testable-Studie gibt es nur auf Englisch.
-\end{neu}
+Die Testable-Erhebung wird als eigenständige Umsetzung des Vergleichs zwischen Cue Matching und Cue Labeling ausgewertet. Sie unterscheidet sich hinsichtlich Zeitplan, Endgeräten und Aufgabenpräsentation von der mehrtägigen App-Studie. Das Trial-File enthält 20 abwechselnde Cue-Matching- und Cue-Labeling-Blöcke mit je fünf Bildaufgaben und anschließendem Craving-Selbstbericht. Damit sind wie auch in der App 50 Aufgaben je Bedingung und zehn Selbstberichte je Bedingung vorgesehen. Der Slider reicht von 0 bis 100 in Einerschritten und ist auf 50 voreingestellt. Zwischen den Blöcken sind fünfminütige Pausen anstelle der dreistündigen Pausen. Die Teilnehmenden werden aufgefordert, in der Pause etwas anderes zu tun, einen Alarm einzurichten, um den nächsten Block nicht zu verpassen und die Pausentätigkeit kurz zu beschreiben. Die Testable-Studie gibt es nur auf Englisch.

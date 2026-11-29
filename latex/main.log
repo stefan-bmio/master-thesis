@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.22)  15 NOV 2026 11:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.22)  29 NOV 2026 14:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -589,7 +589,7 @@ Package biblatex Info: ... file 'blx-dm.def' found.
 File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex style data model...
-Package biblatex Info: ... file 'numeric.dbx' not found.
+Package biblatex Info: ... file 'ext-authoryear.dbx' not found.
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
 \c@afterword=\count420
@@ -697,32 +697,74 @@ File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 \biburllcskip=\muskip22
 \c@smartand=\count496
 )
-Package biblatex Info: Trying to load bibliography style 'numeric'...
-Package biblatex Info: ... file 'numeric.bbx' found.
- (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/numeric.bbx
-File: numeric.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+Package biblatex Info: Trying to load bibliography style 'ext-authoryear'...
+Package biblatex Info: ... file 'ext-authoryear.bbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex-ext/ext-authoryear.bbx
+File: ext-authoryear.bbx 2025/06/24 v0.20 extended biblatex authoryear bibliography style (MW)
+Package biblatex Info: Trying to load bibliography style 'ext-standard'...
+Package biblatex Info: ... file 'ext-standard.bbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex-ext/ext-standard.bbx
+File: ext-standard.bbx 2025/06/24 v0.20 extended biblatex standard style (MW)
+Package biblatex Info: Trying to load auxiliary code for ext-biblatex...
+Package biblatex Info: ... file 'ext-biblatex-aux.def' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex-ext/ext-biblatex-aux.def
+File: ext-biblatex-aux.def 2025/06/24 v0.20 auxiliaries for extended biblatex citation style (MW)
+)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/standard.bbx
 File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 \c@bbx:relatedcount=\count497
 \c@bbx:relatedtotal=\count498
-))
-Package biblatex Info: Trying to load citation style 'numeric'...
-Package biblatex Info: ... file 'numeric.cbx' found.
- (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/cbx/numeric.cbx
-File: numeric.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
+)
+\extbl@this@introcitewidth=\skip115
+\introcitewidth=\skip116
+\introcitesep=\skip117
+Package biblatex Info: Delimiter 'innametitledelim' in context 'bib' already defined, overwriting.
+Package biblatex Info: Delimiter 'innametitledelim' in context 'biblist' already defined, overwriting.
+)
+Package biblatex Info: Trying to load bibliography style 'authoryear'...
+Package biblatex Info: ... file 'authoryear.bbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/bbx/authoryear.bbx
+File: authoryear.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+)
+Package biblatex Info: Trying to load bibliography style 'ext-authoryear-common'...
+Package biblatex Info: ... file 'ext-authoryear-common.bbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex-ext/ext-authoryear-common.bbx
+File: ext-authoryear-common.bbx 2025/06/24 v0.20 common files for extended biblatex authoryear bibliography styles (MW)
+Package biblatex Info: Trying to load bibliography style 'ext-dashed-common'...
+Package biblatex Info: ... file 'ext-dashed-common.bbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex-ext/ext-dashed-common.bbx
+File: ext-dashed-common.bbx 2025/06/24 v0.20 common files for extended biblatex dashed bibliography styles (MW)
+)))
+Package biblatex Info: Trying to load citation style 'ext-authoryear'...
+Package biblatex Info: ... file 'ext-authoryear.cbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex-ext/ext-authoryear.cbx
+File: ext-authoryear.cbx 2025/06/24 v0.20 extended biblatex authoryear citation style (MW)
+Package biblatex Info: Trying to load citation style 'authoryear'...
+Package biblatex Info: ... file 'authoryear.cbx' found.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/cbx/authoryear.cbx
+File: authoryear.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
 Package biblatex Info: Redefining '\footcitetext'.
 Package biblatex Info: Redefining '\smartcite'.
-Package biblatex Info: Redefining '\supercite'.
 Package biblatex Info: Redefining '\textcite'.
 Package biblatex Info: Redefining '\textcites'.
+)
+Package biblatex Info: Redefining '\cite'.
+Package biblatex Info: Redefining '\parencite'.
+Package biblatex Info: Redefining '\footcite'.
+Package biblatex Info: Redefining '\footcitetext'.
+Package biblatex Info: Redefining '\smartcite'.
+Package biblatex Info: Redefining '\textcite'.
 Package biblatex Info: Redefining '\cites'.
 Package biblatex Info: Redefining '\parencites'.
+Package biblatex Info: Redefining '\footcites'.
+Package biblatex Info: Redefining '\footcitetexts'.
 Package biblatex Info: Redefining '\smartcites'.
+Package biblatex Info: Redefining '\textcites'.
 )
 Package biblatex Info: Trying to load configuration file...
 Package biblatex Info: ... file 'biblatex.cfg' found.
@@ -741,7 +783,8 @@ Package biblatex Info: ... and expl3
 (biblatex)             2026-01-19 L3 programming layer (loader) 
 (biblatex)             is new enough (at least 2020/04/06),
 (biblatex)             setting 'casechanger=expl3'.
- (/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty (/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
+
+(/usr/local/texlive/2026/texmf-dist/tex/latex/biblatex/blx-case-expl3.sty (/usr/local/texlive/2026/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
 )
 Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
@@ -751,7 +794,7 @@ Package: footmisc 2025/05/09 v7.0b a miscellany of footnote facilities
 \footnotemargin=\dimen194
 \FN@tempboxb=\box116
 \FN@tempboxc=\box117
-\footglue=\skip115
+\footglue=\skip118
 \footnotebaselineskip=\dimen195
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
 (Font)              scaled to size 9.0pt on input line 294.
@@ -841,7 +884,7 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
-\Hy@SectionHShift=\skip116
+\Hy@SectionHShift=\skip119
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/silence/silence.sty
 Package: silence 2012/07/02 v1.5b Selective filtering of warnings and error messages
 \sl@Save=\count511
@@ -891,10 +934,10 @@ Package: xltabular 2025/02/28 v0.2i `xltabular' package (hv,RN)
 Package: ltablex 2014/08/13 v1.1 Modified tabularx
  (/usr/local/texlive/2026/texmf-dist/tex/latex/tools/longtable.sty
 Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
-\LTleft=\skip117
-\LTright=\skip118
-\LTpre=\skip119
-\LTpost=\skip120
+\LTleft=\skip120
+\LTright=\skip121
+\LTpre=\skip122
+\LTpost=\skip123
 \LTchunksize=\count524
 \LTcapwidth=\dimen261
 \LT@head=\box120
@@ -1057,21 +1100,26 @@ LaTeX Font Info:    Trying to load font information for T1+phv on input line 11.
 File: t1phv.fd 2020/03/25 scalable font definitions for T1/phv.
 )
 Underfull \hbox (badness 10000) in paragraph at lines 11--11
-\T1/phv/b/n/17 verlangen durch Cue-Labeling im
+[][]\T1/phv/b/n/17 Mobile App zur Reduk-tion von
  []
 
-<pictures/BHT-Logo-vertikal.pdf, id=265, 53.01094pt x 126.0707pt>
+
+Underfull \hbox (badness 4266) in paragraph at lines 11--11
+\T1/phv/b/n/17 Rauch-verlangen durch Cue-Labeling
+ []
+
+<pictures/BHT-Logo-vertikal.pdf, id=269, 53.01094pt x 126.0707pt>
 File: pictures/BHT-Logo-vertikal.pdf Graphic file (type pdf)
 <use pictures/BHT-Logo-vertikal.pdf>
 Package pdftex.def Info: pictures/BHT-Logo-vertikal.pdf  used on input line 11.
 (pdftex.def)             Requested size: 64.01935pt x 152.25937pt.
-<BHT-Elements.pdf, id=266, 32.04338pt x 161.86708pt>
+<BHT-Elements.pdf, id=270, 32.04338pt x 161.86708pt>
 File: BHT-Elements.pdf Graphic file (type pdf)
 <use BHT-Elements.pdf>
 Package pdftex.def Info: BHT-Elements.pdf  used on input line 11.
 (pdftex.def)             Requested size: 32.04329pt x 161.86667pt.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd) (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd) (/usr/local/texlive/2026/texmf-dist/tex/latex/trsym/utrsy.fd)
-<BHT-Studiere-vertikal.pdf, id=267, 8.48169pt x 86.94461pt>
+<BHT-Studiere-vertikal.pdf, id=271, 8.48169pt x 86.94461pt>
 File: BHT-Studiere-vertikal.pdf Graphic file (type pdf)
 <use BHT-Studiere-vertikal.pdf>
 Package pdftex.def Info: BHT-Studiere-vertikal.pdf  used on input line 11.
@@ -1091,47 +1139,29 @@ LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
 (Font)              scaled to size 14.4pt on input line 7.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
 (Font)              scaled to size 14.4pt on input line 7.
-
-Overfull \hbox (12.70772pt too wide) in paragraph at lines 8--11
-\T1/LinuxLibertineT-TLF/m/n/10.95 neugierig machen und klar-ma-chen, was zu erwarten ist. Erreichte Ergeb-nisse werden kurz umrissen. |
- []
-
-) (./abstract_en.tex)
+)
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 10.0pt on input line 29.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sl' in size <10.95> not available
-(Font)              Font shape `T1/LinuxLibertineT-TLF/m/it' tried instead on input line 20.
+(Font)              Font shape `T1/LinuxLibertineT-TLF/m/it' tried instead on input line 33.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/it' will be
-(Font)              scaled to size 10.95pt on input line 20.
- [3{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_nh77jq.enc}] [4
+(Font)              scaled to size 10.95pt on input line 33.
+ [1{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_76gpa5.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_nh77jq.enc}] [2
 
 ]
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 24.88pt on input line 33.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
-(Font)              scaled to size 10.95pt on input line 32.
-LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 8.0pt on input line 38.
- [5] [6
-
-]
-LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 55.
- [1] [2
-
-]
-LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
-(Font)              scaled to size 24.88pt on input line 59.
+(Font)              scaled to size 24.88pt on input line 33.
+ (./main.toc
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
-(Font)              scaled to size 24.88pt on input line 59.
- (./main.toc [3]
+(Font)              scaled to size 10.95pt on input line 2.
+ [3]
 Package babel Info: 'ngerman' activates 'german' shorthands.
-(babel)             Reported on input line 61.
+(babel)             Reported on input line 60.
  [4{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_7grukw.enc}])
 \tf@toc=\write7
 \openout7 = `main.toc'.
-
- [5] [6
-
-] (./main.lof)
-\tf@lof=\write8
-\openout8 = `main.lof'.
 
 ) (./einfÃ¼hrung/einfÃ¼hrung.tex
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
@@ -1152,198 +1182,89 @@ LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
 (Font)              scaled to size 20.74pt on input line 4.
 
-Overfull \hbox (0.35507pt too wide) in paragraph at lines 14--15
-\T1/LinuxLibertineT-TLF/m/n/10.95 Beispiele enthält. So werden als Herkunft der Bilder mit Auslö-ser-reizen die Inter-na-tional Smoking|
- []
-
-
-Overfull \vbox (3.89189pt too high) has occurred while \output is active []
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.3}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.15 
-      [3]
-Overfull \hbox (20.10129pt too wide) in paragraph at lines 22--23
-\T1/LinuxLibertineT-TLF/m/n/10.95 bote können deren zeit-liche und räum-liche Erreich-bar-keit ergänzen. Die WHO-Leitlinie zur Tabakent-|
- []
-
-
-Overfull \hbox (4.99847pt too wide) in paragraph at lines 30--31
-\T1/LinuxLibertineT-TLF/m/n/10.95 zung muss daher zwei Anfor-de-rungen mitein-ander verein-baren: Sie soll einen hinrei-chend einheit-|
- []
-
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.4}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.31 
-      [4]
-Overfull \hbox (11.28328pt too wide) in paragraph at lines 38--39
-\T1/LinuxLibertineT-TLF/m/n/10.95 können. Ihre Verwen-dung lässt sich deshalb nicht allein mit einer erwar-teten Entlas-tung begründen.|
- []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.5}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.43 
-      [5]
-Overfull \hbox (4.49161pt too wide) in paragraph at lines 52--53
-\T1/LinuxLibertineT-TLF/m/n/10.95 sechs Ziel-klassen. Neben Aschen-be-chern, Ziga-retten, Ziga-ret-ten-pa-ckungen, rauchenden Personen|
- []
-
-
-Overfull \hbox (5.18306pt too wide) in paragraph at lines 54--55
-\T1/LinuxLibertineT-TLF/m/n/10.95 Vorver-ar-bei-tung schaffen die Grund-lage für vergleich-bare Auswer-tungen. Die Beur-tei-lung berück-|
- []
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.6}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.55 
-      [6]
-Overfull \hbox (2.74878pt too wide) in paragraph at lines 58--59
-\T1/LinuxLibertineT-TLF/m/n/10.95 dass ein Modell zuvor belie-bige Nutzerein-gaben zuver-lässig klas-si-fi-ziert. Diese Tren-nung begrenzt|
- []
-
-
-Overfull \hbox (10.1651pt too wide) in paragraph at lines 62--63
-\T1/LinuxLibertineT-TLF/m/n/10.95 tierte iOS-Portierung ergänzt diese Umset-zung, verän-dert aber nicht den Schwer-punkt auf Android-|
- []
-
-
-Overfull \hbox (2.15875pt too wide) in paragraph at lines 62--63
-\T1/LinuxLibertineT-TLF/m/n/10.95 entwi-ckelte Prototyp über-haupt als Instru-ment einer gesund-heits-be-zo-genen Unter-su-chung einge-|
- []
-
-
-Overfull \hbox (0.91261pt too wide) in paragraph at lines 66--67
-\T1/LinuxLibertineT-TLF/m/n/10.95 nungs-auf-gaben und einem anschlie-ÿenden Selbst-be-richt vorge-sehen. Damit entstehen pro Person|
- []
-
-
-Overfull \hbox (6.83215pt too wide) in paragraph at lines 66--67
-\T1/LinuxLibertineT-TLF/m/n/10.95 Ziga-retten pro Tag und den für die Teil-nahme erfor-der-li-chen sprach-li-chen und tech-ni-schen Voraus-|
- []
-
-[7]
-Overfull \hbox (0.96623pt too wide) in paragraph at lines 70--71
-\T1/LinuxLibertineT-TLF/m/n/10.95 Matching-Mittelwert. Nega-tive Diffe-renzen entspre-chen gerin-gerem berich-teten Rauch-ver-langen|
- []
-
-) (./kapitel1/ch1.tex [8]
+ [3]
+LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
+(Font)              scaled to size 8.0pt on input line 18.
+) (./kapitel1/ch1.tex [4]
 Kapitel 2.
+[5
 
-Underfull \hbox (badness 6842) in paragraph at lines 16--17
-\T1/LinuxLibertineT-TLF/m/n/10.95 heits-po-li-ti-sches Ziel [[]11[]]. Der Epide-mio-lo-gi-sche Suchts-urvey 2024 zeigt, dass Tabak-
+] [6]) (./kapitel6/ch6.tex
+Overfull \hbox (1.29036pt too wide) in paragraph at lines 58--2
+\T1/LinuxLibertineT-TLF/m/n/10.95 ausdrück-lich auf ein güns-tiges Verhältnis von Vorher-sa-ge-güte und Ressour-cen-be-darf ausge-richtet|
  []
 
-
-Underfull \hbox (badness 2846) in paragraph at lines 18--20
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Die WHO-Leitlinie zur Tabakent-wöh-nung bei Erwach-senen empfiehlt digi-tale Interven-
- []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [9
+[7] [8
 
 ]
+Kapitel 3.
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [10]
-Underfull \hbox (badness 10000) in paragraph at lines 53--54
-
- []
-
-[11]) (./kapitel2/ch2.tex [12]
-Kapitel 3.
-LaTeX Font Info:    Trying to load font information for T1+fvm on input line 16.
-(/usr/local/texlive/2026/texmf-dist/tex/latex/bera/t1fvm.fd
+ [9] [10]
+LaTeX Font Info:    Trying to load font information for T1+fvm on input line 44.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/bera/t1fvm.fd
 File: t1fvm.fd 2004/09/07 scalable font definitions for T1/fvm.
 )
 LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
-(Font)              scaled to size 7.47002pt on input line 16.
- [13
-
-]
+(Font)              scaled to size 7.47002pt on input line 44.
+ [11]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [14]) (./kapitel3/ch3.tex
-Overfull \vbox (1.3982pt too high) has occurred while \output is active []
+ [12]
+Underfull \vbox (badness 2035) has occurred while \output is active []
 
- [15] [16
+ [13]
+Underfull \vbox (badness 1838) has occurred while \output is active []
+
+ [14]) (./kapitel4/ch4.tex [15] [16
 
 ]
 Kapitel 4.
 [17]
-LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
-(Font)              scaled to size 9.08852pt on input line 38.
-
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [18]) (./kapitel4/ch4.tex [19] [20
+ [18]) (./kapitel5/ch5.tex [19] [20
 
 ]
 Kapitel 5.
-[21]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
+(Font)              scaled to size 9.08852pt on input line 12.
 
- [22]) (./kapitel5/ch5.tex [23] [24
-
-]
-Kapitel 6.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [25]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [26]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [27]
-
-Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 97.
-See the caption package documentation for explanation.
-
-
-Underfull \vbox (badness 5504) has occurred while \output is active []
-
- [28] [29]) (./kapitel6/ch6.tex
-Overfull \hbox (0.62248pt too wide) in paragraph at lines 130--2
-\T1/LinuxLibertineT-TLF/m/n/10.95 Die Testable-Erhebung wird als eigen-stän-dige Umset-zung des Vergleichs zwischen Cue-Matching|
+Overfull \hbox (10.69272pt too wide) in paragraph at lines 16--17
+\T1/LinuxLibertineT-TLF/m/n/10.95 Infor-ma-ti-ons-technik []2024a[]; []Bundesamt für Sicher-heit in der Infor-ma-ti-ons-technik []2024b[]; []Bundesamt|
  []
 
-[30]
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [21]
+Underfull \vbox (badness 2856) has occurred while \output is active []
+
+ [22] [23] [24]) (./kapitel3/ch3.tex [25] [26]
+Kapitel 6.
+
+Underfull \vbox (badness 7522) has occurred while \output is active []
+
+ [27
+
+]
+Overfull \hbox (2.54483pt too wide) in paragraph at lines 51--52
+\T1/LinuxLibertineT-TLF/m/n/10.95 Das Modell Mobi-le-NetV3Small verwendet einen auf ImageNet[]Deng u.a. []2009[] vortrai-nierten Back-|
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [28]) (./kapitel7/ch7.tex [29] [30
+
+]
 Kapitel 7.
-[31
-
-]
-Overfull \vbox (5.90443pt too high) has occurred while \output is active []
-
- [32]) (./kapitel7/ch7.tex [33] [34
-
-]
-Kapitel 8.
 (../analysis/app/output/numbers.tex) (../analysis/testable/output/numbers.tex)
 Overfull \hbox (1.56638pt too wide) in paragraph at lines 17--18
 []\T1/LinuxLibertineT-TLF/m/n/10.95 Die Forschungs-frage richtet sich auf gerin-geres Rauch-ver-langen nach Cue-Labeling. Diese Erwar-|
- []
-
-
-Overfull \hbox (7.89755pt too wide) in paragraph at lines 17--18
-\T1/LinuxLibertineT-TLF/m/n/10.95 10. Mai 2026 sieht in Abschnitt 6.3 eine einsei-tige Fall-zahl-pla-nung mit \T1/fvm/m/n/10.95 pwr.t.test\T1/LinuxLibertineT-TLF/m/n/10.95 , \T1/fvm/m/n/10.95 type=ppaired"|
  []
 
 
@@ -1351,7 +1272,7 @@ Overfull \hbox (7.71146pt too wide) in paragraph at lines 20--22
 \T1/LinuxLibertineT-TLF/m/n/10.95 bei $\OML/cmm/m/it/10.95  \OT1/cmr/m/n/10.95 = 0[]05$ \T1/LinuxLibertineT-TLF/m/n/10.95 verwendet; in R entspricht dies \T1/fvm/m/n/10.95 alternative=lless"\T1/LinuxLibertineT-TLF/m/n/10.95 . Die zuvor zwei-sei-tige Testable-|
  []
 
-[35]
+[31]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/n' will be
 (Font)              scaled to size 12.0pt on input line 31.
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/b/n' will be
@@ -1361,18 +1282,18 @@ Overfull \hbox (1.8181pt too wide) in paragraph at lines 42--43
 \T1/LinuxLibertineT-TLF/m/n/10.95 Präzi-sion. Aussagen über länger-fris-tige Absti-nenz oder einen klinisch bedeut-samen Nutzen lassen|
  []
 
-[36]
-<pictures/individuelle_differenzen.png, id=688, 527.9725pt x 491.8375pt>
+[32]
+<pictures/individuelle_differenzen.png, id=642, 527.9725pt x 491.8375pt>
 File: pictures/individuelle_differenzen.png Graphic file (type png)
 <use pictures/individuelle_differenzen.png>
 Package pdftex.def Info: pictures/individuelle_differenzen.png  used on input line 55.
 (pdftex.def)             Requested size: 426.79134pt x 397.57567pt.
- [37] [38 <./pictures/individuelle_differenzen.png>]
+ [33] [34 <./pictures/individuelle_differenzen.png>]
 LaTeX Font Info:    Font shape `T1/fvm/m/n' will be
 (Font)              scaled to size 8.30002pt on input line 87.
 
 Overfull \hbox (5.91006pt too wide) in paragraph at lines 92--93
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Die Testable-Auswertung ist im R-Skript in Listing []8.1[] repro-du-zierbar doku-men-tiert. Die ursprüng-|
+[]\T1/LinuxLibertineT-TLF/m/n/10.95 Die Testable-Auswertung ist im R-Skript in Listing []7.1[] repro-du-zierbar doku-men-tiert. Die ursprüng-|
  []
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
@@ -1392,25 +1313,25 @@ LaTeX Font Info:    Font shape `T1/fvm/m/sl' will be
 (Font)              scaled to size 6.64001pt on input line 1.
 LaTeX Font Info:    Font shape `T1/fvm/b/n' will be
 (Font)              scaled to size 6.64001pt on input line 1.
- [39]
+ [35]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [40]
+ [36]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [41])) (./kapitel8/ch8.tex [42]
-Kapitel 9.
-[43
+ [37])) (./kapitel8/ch8.tex [38]
+Kapitel 8.
+[39
 
 ]
 Underfull \hbox (badness 1147) in paragraph at lines 23--24
 \T1/LinuxLibertineT-TLF/m/n/10.95 Vorrang. Beson-ders rele-vant sind Verbin-dungs-ab-brüche, wieder-holte Über-tra-gungen, App-
  []
 
-[44]) (./anhang/anhang.tex [45
+[40]) (./anhang/anhang.tex [41
 
 
-] [46
+] [42
 
 ]
 Anhang A.
@@ -1424,7 +1345,7 @@ Overfull \hbox (4.16724pt too wide) in paragraph at lines 37--37
 []|\T1/LinuxLibertineT-TLF/m/n/10.95 Subject|  |
  []
 
-[47]) (./anhang/adressen.tex [48
+[43]) (./anhang/adressen.tex [44
 
 ]
 Anhang B.
@@ -1499,6 +1420,10 @@ Overfull \hbox (0.90598pt too wide) in paragraph at lines 357--357
  []
 
 
+ignored: Infinite glue shrinkage found in box being split [45]
+ignored: Infinite glue shrinkage found in box being split [46]
+ignored: Infinite glue shrinkage found in box being split [47]
+ignored: Infinite glue shrinkage found in box being split [48]
 ignored: Infinite glue shrinkage found in box being split [49]
 ignored: Infinite glue shrinkage found in box being split [50]
 ignored: Infinite glue shrinkage found in box being split [51]
@@ -1509,10 +1434,6 @@ ignored: Infinite glue shrinkage found in box being split [55]
 ignored: Infinite glue shrinkage found in box being split [56]
 ignored: Infinite glue shrinkage found in box being split [57]
 ignored: Infinite glue shrinkage found in box being split [58]
-ignored: Infinite glue shrinkage found in box being split [59]
-ignored: Infinite glue shrinkage found in box being split [60]
-ignored: Infinite glue shrinkage found in box being split [61]
-ignored: Infinite glue shrinkage found in box being split [62]
 Overfull \hbox (11.36598pt too wide) in paragraph at lines 519--519
 []|\T1/LinuxLibertineT-TLF/m/n/10 suchtberatung.andelfingen@ajb.zh.ch|  |
  []
@@ -1538,19 +1459,19 @@ Overfull \hbox (9.10596pt too wide) in paragraph at lines 519--519
  []
 
 
+ignored: Infinite glue shrinkage found in box being split [59]
+ignored: Infinite glue shrinkage found in box being split [60]
+ignored: Infinite glue shrinkage found in box being split [61]
+ignored: Infinite glue shrinkage found in box being split [62]
 ignored: Infinite glue shrinkage found in box being split [63]
 ignored: Infinite glue shrinkage found in box being split [64]
-ignored: Infinite glue shrinkage found in box being split [65]
-ignored: Infinite glue shrinkage found in box being split [66]
-ignored: Infinite glue shrinkage found in box being split [67]
-ignored: Infinite glue shrinkage found in box being split [68]
-ignored: Infinite glue shrinkage found in box being split [69]) (./anhang/flyer.tex
-<anhang/flyer.pdf, id=1051, 845.0471pt x 597.50829pt>
+ignored: Infinite glue shrinkage found in box being split [65]) (./anhang/flyer.tex
+<anhang/flyer.pdf, id=1004, 845.0471pt x 597.50829pt>
 File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf>
 Package pdftex.def Info: anhang/flyer.pdf  used on input line 10.
 (pdftex.def)             Requested size: 845.04504pt x 597.50682pt.
-<anhang/flyer.pdf, id=1053, page=1, 845.0471pt x 597.50829pt>
+<anhang/flyer.pdf, id=1006, page=1, 845.0471pt x 597.50829pt>
 File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf, page 1>
 Package pdftex.def Info: anhang/flyer.pdf , page1 used on input line 10.
@@ -1559,7 +1480,7 @@ File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf, page 1>
 Package pdftex.def Info: anhang/flyer.pdf , page1 used on input line 10.
 (pdftex.def)             Requested size: 845.04504pt x 597.50682pt.
- [70]
+ [66]
 File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf, page 1>
 Package pdftex.def Info: anhang/flyer.pdf , page1 used on input line 10.
@@ -1572,10 +1493,10 @@ File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf, page 1>
 Package pdftex.def Info: anhang/flyer.pdf , page1 used on input line 10.
 (pdftex.def)             Requested size: 845.04504pt x 597.50682pt.
- [71
+ [67
 
  <./anhang/flyer.pdf>]
-<anhang/flyer.pdf, id=1143, page=2, 845.0471pt x 597.50829pt>
+<anhang/flyer.pdf, id=1098, page=2, 845.0471pt x 597.50829pt>
 File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf, page 2>
 Package pdftex.def Info: anhang/flyer.pdf , page2 used on input line 10.
@@ -1588,15 +1509,15 @@ File: anhang/flyer.pdf Graphic file (type pdf)
 <use anhang/flyer.pdf, page 2>
 Package pdftex.def Info: anhang/flyer.pdf , page2 used on input line 10.
 (pdftex.def)             Requested size: 845.04504pt x 597.50682pt.
- [72
+ [68
 
  <./anhang/flyer.pdf>]) (./anhang/studieninformation.tex
-<anhang/studieninformation.pdf, id=1182, 597.50829pt x 845.0471pt>
+<anhang/studieninformation.pdf, id=1136, 597.50829pt x 845.0471pt>
 File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf>
 Package pdftex.def Info: anhang/studieninformation.pdf  used on input line 9.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
-<anhang/studieninformation.pdf, id=1184, page=1, 597.50829pt x 845.0471pt>
+<anhang/studieninformation.pdf, id=1138, page=1, 597.50829pt x 845.0471pt>
 File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf, page 1>
 Package pdftex.def Info: anhang/studieninformation.pdf , page1 used on input line 9.
@@ -1617,10 +1538,10 @@ File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf, page 1>
 Package pdftex.def Info: anhang/studieninformation.pdf , page1 used on input line 9.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [73
+ [69
 
  <./anhang/studieninformation.pdf>]
-<anhang/studieninformation.pdf, id=1211, page=2, 597.50829pt x 845.0471pt>
+<anhang/studieninformation.pdf, id=1165, page=2, 597.50829pt x 845.0471pt>
 File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf, page 2>
 Package pdftex.def Info: anhang/studieninformation.pdf , page2 used on input line 9.
@@ -1633,10 +1554,10 @@ File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf, page 2>
 Package pdftex.def Info: anhang/studieninformation.pdf , page2 used on input line 9.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [74
+ [70
 
  <./anhang/studieninformation.pdf>]
-<anhang/studieninformation.pdf, id=1216, page=3, 597.50829pt x 845.0471pt>
+<anhang/studieninformation.pdf, id=1170, page=3, 597.50829pt x 845.0471pt>
 File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf, page 3>
 Package pdftex.def Info: anhang/studieninformation.pdf , page3 used on input line 9.
@@ -1649,15 +1570,15 @@ File: anhang/studieninformation.pdf Graphic file (type pdf)
 <use anhang/studieninformation.pdf, page 3>
 Package pdftex.def Info: anhang/studieninformation.pdf , page3 used on input line 9.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [75
+ [71
 
  <./anhang/studieninformation.pdf>]) (./anhang/datenschutzerklaerung.tex
-<anhang/datenschutzerklaerung.pdf, id=1221, 597.50829pt x 845.0471pt>
+<anhang/datenschutzerklaerung.pdf, id=1175, 597.50829pt x 845.0471pt>
 File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf  used on input line 9.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
-<anhang/datenschutzerklaerung.pdf, id=1223, page=1, 597.50829pt x 845.0471pt>
+<anhang/datenschutzerklaerung.pdf, id=1177, page=1, 597.50829pt x 845.0471pt>
 File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf, page 1>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf , page1 used on input line 9.
@@ -1678,10 +1599,10 @@ File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf, page 1>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf , page1 used on input line 9.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [76
+ [72
 
  <./anhang/datenschutzerklaerung.pdf>]
-<anhang/datenschutzerklaerung.pdf, id=1249, page=2, 597.50829pt x 845.0471pt>
+<anhang/datenschutzerklaerung.pdf, id=1203, page=2, 597.50829pt x 845.0471pt>
 File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf, page 2>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf , page2 used on input line 9.
@@ -1694,10 +1615,10 @@ File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf, page 2>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf , page2 used on input line 9.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [77
+ [73
 
  <./anhang/datenschutzerklaerung.pdf>]
-<anhang/datenschutzerklaerung.pdf, id=1254, page=3, 597.50829pt x 845.0471pt>
+<anhang/datenschutzerklaerung.pdf, id=1209, page=3, 597.50829pt x 845.0471pt>
 File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf, page 3>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf , page3 used on input line 9.
@@ -1710,78 +1631,150 @@ File: anhang/datenschutzerklaerung.pdf Graphic file (type pdf)
 <use anhang/datenschutzerklaerung.pdf, page 3>
 Package pdftex.def Info: anhang/datenschutzerklaerung.pdf , page3 used on input line 9.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
- [78
+ [74
 
- <./anhang/datenschutzerklaerung.pdf>])
+ <./anhang/datenschutzerklaerung.pdf>]) (./anhang/codex-implementation.tex
+Anhang F.
+[75
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [76]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [77]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [78]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [79]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [80]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [81]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [82]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [83]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [84]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [85]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [86]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [87]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [88]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [89]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [90]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [91]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [92]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [93]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [94]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [95]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [96]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [97]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [98]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [99]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [100]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [101]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [102]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [103]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [104]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [105]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [106]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [107]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [108]) (./anhang/assumptions.tex [109] [110
+
+]
+Anhang G.
+[111]) [112]
 LaTeX Font Info:    Font shape `T1/LinuxLibertineT-TLF/m/sc' will be
-(Font)              scaled to size 10.95pt on input line 122.
+(Font)              scaled to size 10.95pt on input line 126.
 
-Overfull \hbox (0.20471pt too wide) in paragraph at lines 123--123
-\T1/LinuxLibertineT-TLF/m/n/10.95 Acti-vity^^P. In: \T1/LinuxLibertineT-TLF/m/it/10.95 Neuro-psy-cho-phar-ma-co-logy \T1/LinuxLibertineT-TLF/m/n/10.95 51.5 (Apr. 2026), S. 822^^U830. \T1/LinuxLibertineT-TLF/m/sc/10.95 issn\T1/LinuxLibertineT-TLF/m/n/10.95 : 0893-133X, 1740-|
+Overfull \hbox (2.78914pt too wide) in paragraph at lines 127--127
+[][]\T1/LinuxLibertineT-TLF/m/n/10.95 Tabibnia, Gol-naz u.a. (Apr. 2026). ^^R  Cue La-be-ling Re-du-ces Ci-ga-ret-te Cra-ving and As-so-cia-ted Neural|
  []
 
-
-Overfull \hbox (1.82796pt too wide) in paragraph at lines 123--123
-\T1/LinuxLibertineT-TLF/m/n/10.95 mized Clinical Trial of Cue Exposure Treat-ment through Virtual Reality for Smoking Cessa-|
- []
-
-[79
+[113
 
 
-{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_ncsllp.enc}]
-Overfull \hbox (4.61429pt too wide) in paragraph at lines 123--123
-\T1/LinuxLibertineT-TLF/m/it/10.95 Tabak, Wasser-pfeifen Und Alter-na-tiven Niko-tin-ab-ga-be-sys-temen in Deutsch-land Unter Erwach-|
- []
-
-
-Overfull \hbox (3.03732pt too wide) in paragraph at lines 123--123
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Jacob Cohen. \T1/LinuxLibertineT-TLF/m/it/10.95 Stati-stical Power Analysis for the Beha-vi-oral Sciences\T1/LinuxLibertineT-TLF/m/n/10.95 . 0. Aufl. Rout-ledge, 13. Mai|
- []
-
-[80]
-Overfull \hbox (2.92104pt too wide) in paragraph at lines 123--123
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Bundesamt für Sicher-heit in der Infor-ma-ti-ons-technik. \T1/LinuxLibertineT-TLF/m/it/10.95 Tech-ni-sche Richt-linie TR-03161: Anfor-|
- []
-
-
-Overfull \hbox (2.92104pt too wide) in paragraph at lines 123--123
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Bundesamt für Sicher-heit in der Infor-ma-ti-ons-technik. \T1/LinuxLibertineT-TLF/m/it/10.95 Tech-ni-sche Richt-linie TR-03161: Anfor-|
- []
-
-
-Overfull \hbox (2.92104pt too wide) in paragraph at lines 123--123
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Bundesamt für Sicher-heit in der Infor-ma-ti-ons-technik. \T1/LinuxLibertineT-TLF/m/it/10.95 Tech-ni-sche Richt-linie TR-03161: Anfor-|
- []
-
-
-Overfull \hbox (2.56714pt too wide) in paragraph at lines 123--123
-[]\T1/LinuxLibertineT-TLF/m/n/10.95 Adwoa Parker u.a. \T1/LinuxLibertineT-TLF/m/it/10.95 Protocol and Resources Deve-lop-ment for Prio-ri-tised Recruit-ment and Reten-|
- []
-
-[81] (./main.aux)
+{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/libertine/lbtn_ncsllp.enc}] [114] [115] (./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: A1F141E27BB31D83A5DE68C56BC6BD9E;12910.
+(rerunfilecheck)             Checksum: 34ECA7AE9B1C4D1071B02B7F95163064;13009.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 32395 strings out of 467525
- 616545 string characters out of 5418982
- 2688357 words of memory out of 5000000
- 60343 multiletter control sequences out of 15000+600000
+ 36685 strings out of 467525
+ 684973 string characters out of 5418982
+ 2709870 words of memory out of 5000000
+ 63096 multiletter control sequences out of 15000+600000
  743335 words of font info for 135 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
- 88i,19n,120p,1498b,3675s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 88i,19n,120p,1670b,3675s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/libertine/LinLibertineT.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/libertine/LinLibertineTB.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/libertine/LinLibertineTI.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmro8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on main.pdf (93 pages, 2783884 bytes).
+Output written on main.pdf (121 pages, 2904970 bytes).
 PDF statistics:
- 1504 PDF objects out of 1728 (max. 8388607)
- 1305 compressed objects within 14 object streams
- 432 named destinations out of 1000 (max. 500000)
- 611 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 3443 PDF objects out of 3580 (max. 8388607)
+ 3198 compressed objects within 32 object streams
+ 1955 named destinations out of 2073 (max. 500000)
+ 619 words of extra memory for PDF output out of 10000 (max. 10000000)
 

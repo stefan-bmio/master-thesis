@@ -19,48 +19,118 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
+    \entry{haririModulatingEmotionalResponses2000}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=d34e082d015e262588ba8196d2367ebe}{%
+           family={Hariri},
+           familyi={H\bibinitperiod},
+           given={Ahmad\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e0011f8c592c9f5c688141f4bc469d48}{%
+           family={Bookheimer},
+           familyi={B\bibinitperiod},
+           given={Susan\bibnamedelima Y.},
+           giveni={S\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d741e567fa285c0cc9af681de0692768}{%
+           family={Mazziotta},
+           familyi={M\bibinitperiod},
+           given={John\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2c820f82fb100924f75edd13ba6af227}
+      \strng{fullhash}{2c820f82fb100924f75edd13ba6af227}
+      \strng{fullhashraw}{2c820f82fb100924f75edd13ba6af227}
+      \strng{bibnamehash}{2c820f82fb100924f75edd13ba6af227}
+      \strng{authorbibnamehash}{2c820f82fb100924f75edd13ba6af227}
+      \strng{authornamehash}{2c820f82fb100924f75edd13ba6af227}
+      \strng{authorfullhash}{2c820f82fb100924f75edd13ba6af227}
+      \strng{authorfullhashraw}{2c820f82fb100924f75edd13ba6af227}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0959-4965}
+      \field{journaltitle}{NeuroReport}
+      \field{langid}{english}
+      \field{month}{1}
+      \field{number}{1}
+      \field{shortjournal}{NeuroReport}
+      \field{shorttitle}{Modulating Emotional Responses}
+      \field{title}{Modulating Emotional Responses: Effects of a Neocortical Network on the Limbic System}
+      \field{urlday}{17}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{volume}{11}
+      \field{year}{2000}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \field{pages}{43\bibrangedash 48}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1097/00001756-200001170-00009
+      \endverb
+      \verb{urlraw}
+      \verb https://www.ovid.com/00001756-200001170-00009
+      \endverb
+      \verb{url}
+      \verb https://www.ovid.com/00001756-200001170-00009
+      \endverb
+    \endentry
     \entry{tabibnia_cuelabeling_2026}{article}{}{}
       \name{author}{8}{}{%
-        {{hash=93c7f015a28fbcd8aa00dbe50eb6cda2}{%
+        {{un=0,uniquepart=base,hash=93c7f015a28fbcd8aa00dbe50eb6cda2}{%
            family={Tabibnia},
            familyi={T\bibinitperiod},
            given={Golnaz},
-           giveni={G\bibinitperiod}}}%
-        {{hash=6c9ca07b82e94095863462d711a07f93}{%
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6c9ca07b82e94095863462d711a07f93}{%
            family={Ghahremani},
            familyi={G\bibinitperiod},
            given={Dara\bibnamedelima G.},
-           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
-        {{hash=6e6eee2e399cad24f2ec1e6b14090cd9}{%
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e6eee2e399cad24f2ec1e6b14090cd9}{%
            family={Tindle},
            familyi={T\bibinitperiod},
            given={Hilary\bibnamedelima A.},
-           giveni={H\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
-        {{hash=d368b0d8aabe692e7e6352ab805931e2}{%
+           giveni={H\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d368b0d8aabe692e7e6352ab805931e2}{%
            family={Creswell},
            familyi={C\bibinitperiod},
            given={J.\bibnamedelimi David},
-           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
-        {{hash=49287c246cbe6ba162a9f81a55cdeab1}{%
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49287c246cbe6ba162a9f81a55cdeab1}{%
            family={Westbrook},
            familyi={W\bibinitperiod},
            given={Cecilia},
-           giveni={C\bibinitperiod}}}%
-        {{hash=3dd7042f896a811f5962d4fa83cba575}{%
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3dd7042f896a811f5962d4fa83cba575}{%
            family={Kraynak},
            familyi={K\bibinitperiod},
            given={Thomas\bibnamedelima E.},
-           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
-        {{hash=679ef868db71b231e7bcc1598b9d490b}{%
+           giveni={T\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=679ef868db71b231e7bcc1598b9d490b}{%
            family={Julson},
            familyi={J\bibinitperiod},
            given={Erica},
-           giveni={E\bibinitperiod}}}%
-        {{hash=0b130f4b03d8cd41242563e8dafa029d}{%
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0b130f4b03d8cd41242563e8dafa029d}{%
            family={London},
            familyi={L\bibinitperiod},
            given={Edythe\bibnamedelima D.},
-           giveni={E\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+           giveni={E\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{07cd59aafd1bc9e19229ffb5067f554c}
       \strng{fullhash}{cb1177bce51a03cf350fcea344910bdb}
@@ -70,8 +140,10 @@
       \strng{authornamehash}{07cd59aafd1bc9e19229ffb5067f554c}
       \strng{authorfullhash}{cb1177bce51a03cf350fcea344910bdb}
       \strng{authorfullhashraw}{cb1177bce51a03cf350fcea344910bdb}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{issn}{0893-133X, 1740-634X}
@@ -101,16 +173,18 @@
     \endentry
     \entry{effertz_viarisio_kosten_rauchens_2015}{report}{}{}
       \name{author}{2}{}{%
-        {{hash=621a38749dccc8e5906b19588f6d3430}{%
+        {{un=0,uniquepart=base,hash=621a38749dccc8e5906b19588f6d3430}{%
            family={Effertz},
            familyi={E\bibinitperiod},
            given={Tobias},
-           giveni={T\bibinitperiod}}}%
-        {{hash=f2d1109b4d341a9643ca7dd8c6c026c8}{%
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2d1109b4d341a9643ca7dd8c6c026c8}{%
            family={Viarisio},
            familyi={V\bibinitperiod},
            given={Verena},
-           giveni={V\bibinitperiod}}}%
+           giveni={V\bibinitperiod},
+           givenun=0}}%
       }
       \list{institution}{1}{%
         {Deutsches Krebsforschungszentrum}%
@@ -126,8 +200,10 @@
       \strng{authornamehash}{fd69834459eaa90a34eca19cdc3381e8}
       \strng{authorfullhash}{fd69834459eaa90a34eca19cdc3381e8}
       \strng{authorfullhashraw}{fd69834459eaa90a34eca19cdc3381e8}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{series}{Aus {{Der Wissenschaft}} – {{Für Die Politik}}}
@@ -145,191 +221,206 @@
       \verb https://www.dkfz.de/fileadmin/user_upload/Krebspraevention/Download/pdf/AdWfdP/AdWfdP_2015_Die-Kosten-des-Rauchens-in-Deutschland.pdf
       \endverb
     \endentry
-    \entry{bmg_gesund_bleiben_praevention_2025}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=461b3b9f7a186a0fe5412479d9ab16e4}{%
-           family={{Bundesministerium für Gesundheit}},
-           familyi={B\bibinitperiod}}}%
+    \entry{olk_esa_tabak_2026}{report}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=cfcbef57f2c560c5870dbf987b3e410b}{%
+           family={Olk},
+           familyi={O\bibinitperiod},
+           given={Kilian},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=677b804fb4a38e0e2617fc18541f689a}{%
+           family={Hollweck},
+           familyi={H\bibinitperiod},
+           given={Regins},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=54d5fbd53dfee63a4686a1038540fc25}{%
+           family={Hoch},
+           familyi={H\bibinitperiod},
+           given={Eva},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f11891869d622fb0686215977ce0c1ea}{%
+           family={Olderbak},
+           familyi={O\bibinitperiod},
+           given={Sally},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
       }
-      \strng{namehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{fullhash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{fullhashraw}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{bibnamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authorbibnamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authornamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authorfullhash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authorfullhashraw}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \field{extraname}{1}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \list{institution}{1}{%
+        {IFT Institut für Therapieforschung München}%
+      }
+      \strng{namehash}{d3b54199bb57209b35d295af7ae578bc}
+      \strng{fullhash}{bec2b1f6e482b0f895662dfd42c3fac1}
+      \strng{fullhashraw}{bec2b1f6e482b0f895662dfd42c3fac1}
+      \strng{bibnamehash}{d3b54199bb57209b35d295af7ae578bc}
+      \strng{authorbibnamehash}{d3b54199bb57209b35d295af7ae578bc}
+      \strng{authornamehash}{d3b54199bb57209b35d295af7ae578bc}
+      \strng{authorfullhash}{bec2b1f6e482b0f895662dfd42c3fac1}
+      \strng{authorfullhashraw}{bec2b1f6e482b0f895662dfd42c3fac1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Gesund {{Bleiben}}: {{Gesundheitsförderung Und Prävention}}}
-      \field{urlday}{6}
-      \field{urlmonth}{4}
-      \field{urlyear}{2026}
-      \field{year}{2025}
-      \field{dateera}{ce}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/medizinische-versorgung-und-leistungen-der-krankenversicherung/gesundheitsfoerderung-und-praevention
-      \endverb
-      \verb{url}
-      \verb https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/medizinische-versorgung-und-leistungen-der-krankenversicherung/gesundheitsfoerderung-und-praevention
-      \endverb
-    \endentry
-    \entry{gba_tabakentwoehnung_2025}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=8fa1018ef7253862e810d3f275ecc1d1}{%
-           family={{Gemeinsamer Bundesausschuss}},
-           familyi={G\bibinitperiod}}}%
-      }
-      \strng{namehash}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{fullhash}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{fullhashraw}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{bibnamehash}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{authorbibnamehash}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{authornamehash}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{authorfullhash}{8fa1018ef7253862e810d3f275ecc1d1}
-      \strng{authorfullhashraw}{8fa1018ef7253862e810d3f275ecc1d1}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{15}
-      \field{month}{5}
-      \field{title}{G-{{BA Definiert Details Des Neuen Leistungsanspruchs Auf Arzneimittel Zur Tabakentwöhnung}}}
-      \field{urlday}{6}
-      \field{urlmonth}{4}
-      \field{urlyear}{2026}
-      \field{year}{2025}
-      \field{dateera}{ce}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.g-ba.de/presse/pressemitteilungen-meldungen/1256/
-      \endverb
-      \verb{url}
-      \verb https://www.g-ba.de/presse/pressemitteilungen-meldungen/1256/
-      \endverb
-    \endentry
-    \entry{baecke_gkv_bonusprogramme_2026}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=b7a8ed78defff1b09d317d4b4f6c89a5}{%
-           family={Baecke},
-           familyi={B\bibinitperiod},
-           given={Frank},
-           giveni={F\bibinitperiod}}}%
-      }
-      \strng{namehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{fullhash}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{fullhashraw}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{bibnamehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{authorbibnamehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{authornamehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{authorfullhash}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \strng{authorfullhashraw}{b7a8ed78defff1b09d317d4b4f6c89a5}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{16}
+      \field{day}{10}
       \field{month}{3}
-      \field{title}{{{GKV Bonusprogramme}}: {{Welche Kasse Zahlt Wie Viel Zurück}}?}
-      \field{urlday}{6}
-      \field{urlmonth}{4}
-      \field{urlyear}{2026}
+      \field{title}{Kurzbericht {{Epidemiologischer Suchtsurvey}} 2024. {{Tabellenband}}: {{Konsum}} von {{Tabak}}, {{Wasserpfeifen}} Und Alternativen {{Nikotinabgabesystemen}} in {{Deutschland}} Unter {{Erwachsenen}} (18–85 {{Jahre}}) Nach {{Geschlecht}} Und {{Alter}} Im {{Jahr}} 2024}
+      \field{type}{Report}
+      \field{version}{v1}
       \field{year}{2026}
       \field{dateera}{ce}
-      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.5281/zenodo.18847143
+      \endverb
       \verb{urlraw}
-      \verb https://www.handelsblatt.com/vergleich/gkv-bonusprogramme/
+      \verb https://doi.org/10.5281/zenodo.18847143
       \endverb
       \verb{url}
-      \verb https://www.handelsblatt.com/vergleich/gkv-bonusprogramme/
+      \verb https://doi.org/10.5281/zenodo.18847143
+      \endverb
+    \endentry
+    \entry{BFS2024Raucheranteil}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ae9a14b60ea04f6d76f239d5511ba463}{%
+           family={{Bundesamt für Statistik}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Bundesamt für Statistik}%
+      }
+      \list{location}{1}{%
+        {Neuchâtel}%
+      }
+      \strng{namehash}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{fullhash}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{fullhashraw}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{bibnamehash}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{authorbibnamehash}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{authornamehash}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{authorfullhash}{ae9a14b60ea04f6d76f239d5511ba463}
+      \strng{authorfullhashraw}{ae9a14b60ea04f6d76f239d5511ba463}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{2}
+      \field{langid}{ngerman}
+      \field{month}{7}
+      \field{pagetotal}{3}
+      \field{title}{Anteil der Raucherinnen und Raucher ist gesunken. Schweizerische Gesundheitsbefragung: Tabakkonsum 1992–2022}
+      \field{type}{Medienmitteilung}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://dam-api.bfs.admin.ch/hub/api/dam/assets/32028271/master
+      \endverb
+      \verb{url}
+      \verb https://dam-api.bfs.admin.ch/hub/api/dam/assets/32028271/master
       \endverb
     \endentry
     \entry{dougan_ar_smoking_cessation_2025}{article}{}{}
       \name{author}{16}{}{%
-        {{hash=af46d232b2afd50d3271b7083a0c0191}{%
+        {{un=0,uniquepart=base,hash=af46d232b2afd50d3271b7083a0c0191}{%
            family={Dougan},
            familyi={D\bibinitperiod},
            given={Skye\bibnamedelima O.},
-           giveni={S\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
-        {{hash=bef02b237cbeb143f6ca49877d9ccf58}{%
+           giveni={S\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bef02b237cbeb143f6ca49877d9ccf58}{%
            family={Yates},
            familyi={Y\bibinitperiod},
            given={Helen\bibnamedelima C.},
-           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
-        {{hash=0f9643db4904ceb55800cd12b545d80b}{%
+           giveni={H\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f9643db4904ceb55800cd12b545d80b}{%
            family={Horta},
            familyi={H\bibinitperiod},
            given={Marilyn},
-           giveni={M\bibinitperiod}}}%
-        {{hash=eec5ff07541a4b93824b6a51e1f8b84a}{%
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eec5ff07541a4b93824b6a51e1f8b84a}{%
            family={Brandon},
            familyi={B\bibinitperiod},
            given={Karen\bibnamedelima O.},
-           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
-        {{hash=ef0cbdcd50ba396d79801a22f4022636}{%
+           giveni={K\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ef0cbdcd50ba396d79801a22f4022636}{%
            family={Rivera},
            familyi={R\bibinitperiod},
            given={Madison},
-           giveni={M\bibinitperiod}}}%
-        {{hash=334b8b06226cac0361c94eaa76694a48}{%
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=334b8b06226cac0361c94eaa76694a48}{%
            family={Smith},
            familyi={S\bibinitperiod},
            given={Halle\bibnamedelima R.},
-           giveni={H\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
-        {{hash=76eb0b24d0e72a310a1eb9607eed8f87}{%
+           giveni={H\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=76eb0b24d0e72a310a1eb9607eed8f87}{%
            family={Martinez},
            familyi={M\bibinitperiod},
            given={Ursula},
-           giveni={U\bibinitperiod}}}%
-        {{hash=b7c4fda40c269e422327a2b0a813e277}{%
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b7c4fda40c269e422327a2b0a813e277}{%
            family={Sutton},
            familyi={S\bibinitperiod},
            given={Steven\bibnamedelima K.},
-           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
-        {{hash=6a0a6e4ab45ffc3562771e68aa53f890}{%
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a0a6e4ab45ffc3562771e68aa53f890}{%
            family={Vidrine},
            familyi={V\bibinitperiod},
            given={Damon\bibnamedelima J.},
-           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
-        {{hash=f2e6726738ee7d1f814b45ced9c7a05b}{%
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2e6726738ee7d1f814b45ced9c7a05b}{%
            family={Ritterband},
            familyi={R\bibinitperiod},
            given={Lee\bibnamedelima H.},
-           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
-        {{hash=7ce449858c4a755896fec3412feff809}{%
+           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7ce449858c4a755896fec3412feff809}{%
            family={Wiseman},
            familyi={W\bibinitperiod},
            given={Kara\bibnamedelima P.},
-           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
-        {{hash=a699817800a62ec203ada8a1a1ec9932}{%
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a699817800a62ec203ada8a1a1ec9932}{%
            family={Vickerman},
            familyi={V\bibinitperiod},
            given={Katrina\bibnamedelima A.},
-           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
-        {{hash=dbcea7b7d0f533874a851d68bfb560a7}{%
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dbcea7b7d0f533874a851d68bfb560a7}{%
            family={Poudel},
            familyi={P\bibinitperiod},
            given={Ranjita},
-           giveni={R\bibinitperiod}}}%
-        {{hash=7297fa582946a91e7329437e5e4e96e7}{%
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7297fa582946a91e7329437e5e4e96e7}{%
            family={Yang},
            familyi={Y\bibinitperiod},
            given={Min-Jeong},
-           giveni={M\bibinithyphendelim J\bibinitperiod}}}%
-        {{hash=06046085cd6c1d3068c65e9f29509e69}{%
+           giveni={M\bibinithyphendelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=06046085cd6c1d3068c65e9f29509e69}{%
            family={Brandon},
            familyi={B\bibinitperiod},
            given={Thomas\bibnamedelima H.},
-           giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
-        {{hash=6c4802b66f56b8af0ca2918b96475443}{%
+           giveni={T\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6c4802b66f56b8af0ca2918b96475443}{%
            family={Vinci},
            familyi={V\bibinitperiod},
            given={Christine},
-           giveni={C\bibinitperiod}}}%
+           giveni={C\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{03f1afa79241e9d66ebef47b76670885}
       \strng{fullhash}{7cf5a2982b85b49c9ccd240698058c68}
@@ -339,8 +430,10 @@
       \strng{authornamehash}{03f1afa79241e9d66ebef47b76670885}
       \strng{authorfullhash}{7cf5a2982b85b49c9ccd240698058c68}
       \strng{authorfullhashraw}{7cf5a2982b85b49c9ccd240698058c68}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{shorttitle}
       \field{day}{28}
@@ -371,21 +464,24 @@
     \endentry
     \entry{pericot_valverde_vr_smoking_cessation_2019}{article}{}{}
       \name{author}{3}{}{%
-        {{hash=a5af1f2e8f596e4b6eab585260542c3d}{%
+        {{un=0,uniquepart=base,hash=a5af1f2e8f596e4b6eab585260542c3d}{%
            family={Pericot-Valverde},
            familyi={P\bibinithyphendelim V\bibinitperiod},
            given={Irene},
-           giveni={I\bibinitperiod}}}%
-        {{hash=2bbf8570853ccf6f3ae0cb7cc6a7f568}{%
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2bbf8570853ccf6f3ae0cb7cc6a7f568}{%
            family={Secades-Villa},
            familyi={S\bibinithyphendelim V\bibinitperiod},
            given={Roberto},
-           giveni={R\bibinitperiod}}}%
-        {{hash=aa20afac8cb947af25bd691a2f0959e2}{%
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa20afac8cb947af25bd691a2f0959e2}{%
            family={Gutiérrez-Maldonado},
            familyi={G\bibinithyphendelim M\bibinitperiod},
            given={José},
-           giveni={J\bibinitperiod}}}%
+           giveni={J\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{52de0edcd77ffea054a8a0714c19937d}
       \strng{fullhash}{52de0edcd77ffea054a8a0714c19937d}
@@ -395,8 +491,10 @@
       \strng{authornamehash}{52de0edcd77ffea054a8a0714c19937d}
       \strng{authorfullhash}{52de0edcd77ffea054a8a0714c19937d}
       \strng{authorfullhashraw}{52de0edcd77ffea054a8a0714c19937d}
-      \field{sortinit}{5}
-      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{issn}{07405472}
@@ -423,54 +521,45 @@
       \verb https://linkinghub.elsevier.com/retrieve/pii/S0740547218301648
       \endverb
     \endentry
-    \entry{zhengPicturesLibrarySmoking2020}{article}{}{}
+    \entry{bmg_rauchen_2026}{online}{}{}
       \name{author}{1}{}{%
-        {{hash=c9a5bed5a7386d2fc8432578ff5248b9}{%
-           family={Zheng},
-           familyi={Z\bibinitperiod},
-           given={Hui},
-           giveni={H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=461b3b9f7a186a0fe5412479d9ab16e4}{%
+           family={{Bundesministerium für Gesundheit}},
+           familyi={B\bibinitperiod}}}%
       }
-      \list{publisher}{1}{%
-        {OSF}%
-      }
-      \strng{namehash}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{fullhash}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{fullhashraw}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{bibnamehash}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{authorbibnamehash}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{authornamehash}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{authorfullhash}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \strng{authorfullhashraw}{c9a5bed5a7386d2fc8432578ff5248b9}
-      \field{sortinit}{6}
-      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \strng{namehash}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{fullhash}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{fullhashraw}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{bibnamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{authorbibnamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{authornamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{authorfullhash}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \strng{authorfullhashraw}{461b3b9f7a186a0fe5412479d9ab16e4}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
-      \field{labeltitlesource}{shorttitle}
-      \field{abstract}{Craving related materials are frequently used in addiction research, but no existing standardized picture database is dedicated to the study of addiction-related stimuli inducing craving. The present work develops and validate this type of database a Pictures Library of Smoking Cravings (PLSC). In Study 1, 366 Smoking-relevant and 406 neutral photos were filmed. And we selected 109 cigarette related photos and 115 neutral photos, ratings the craving, familiarity, value, and arousal by groups of participants; non-smoker(N=211), light-smoker (N = 504), Heavy smoker (N = 101). The results showed that, the cigarette-relevant photos were rated as being more craving and led to greater passion and arousal than neutral photos in smokers. And the more cigarette-relevant photos evoked craving is positive with the FTND score. Overall, the present findings provide evidence for the high validity of the PLSC and confirm that the set may be successfully used in addiction research.}
-      \field{day}{25}
-      \field{langid}{american}
-      \field{month}{6}
-      \field{shorttitle}{The {{Pictures Library}} of {{Smoking Cravings}} ({{PLSC}})}
-      \field{title}{The {{Pictures Library}} of {{Smoking Cravings}} ({{PLSC}}): {{Development}} and {{Verification}} of {{Smokers}} and {{Non-Smokers}}}
-      \field{urlday}{5}
-      \field{urlmonth}{11}
+      \field{labeltitlesource}{title}
+      \field{day}{18}
+      \field{month}{2}
+      \field{title}{Rauchen}
+      \field{urlday}{6}
+      \field{urlmonth}{4}
       \field{urlyear}{2026}
-      \field{year}{2020}
+      \field{year}{2026}
       \field{dateera}{ce}
       \field{urldateera}{ce}
-      \verb{file}
-      \verb /Users/macneo/Zotero/storage/HVMWRLYK/overview.html
-      \endverb
       \verb{urlraw}
-      \verb https://osf.io/pb58y/overview
+      \verb https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/r/rauchen
       \endverb
       \verb{url}
-      \verb https://osf.io/pb58y/overview
+      \verb https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/r/rauchen
       \endverb
     \endentry
     \entry{who_tobacco_cessation_guideline_2024}{book}{}{}
       \name{author}{1}{}{%
-        {{hash=531217507bec092b6ec36c0f78f46736}{%
+        {{un=0,uniquepart=base,hash=531217507bec092b6ec36c0f78f46736}{%
            family={{World Health Organization}},
            familyi={W\bibinitperiod}}}%
       }
@@ -488,8 +577,10 @@
       \strng{authornamehash}{531217507bec092b6ec36c0f78f46736}
       \strng{authorfullhash}{531217507bec092b6ec36c0f78f46736}
       \strng{authorfullhashraw}{531217507bec092b6ec36c0f78f46736}
-      \field{sortinit}{7}
-      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{isbn}{978-92-4-009643-1}
@@ -498,13 +589,174 @@
       \field{year}{2024}
       \field{dateera}{ce}
     \endentry
+    \entry{gba_tabakentwoehnung_2025}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8fa1018ef7253862e810d3f275ecc1d1}{%
+           family={{Gemeinsamer Bundesausschuss}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{fullhash}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{fullhashraw}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{bibnamehash}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{authorbibnamehash}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{authornamehash}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{authorfullhash}{8fa1018ef7253862e810d3f275ecc1d1}
+      \strng{authorfullhashraw}{8fa1018ef7253862e810d3f275ecc1d1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{15}
+      \field{month}{5}
+      \field{title}{G-{{BA Definiert Details Des Neuen Leistungsanspruchs Auf Arzneimittel Zur Tabakentwöhnung}}}
+      \field{urlday}{6}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.g-ba.de/presse/pressemitteilungen-meldungen/1256/
+      \endverb
+      \verb{url}
+      \verb https://www.g-ba.de/presse/pressemitteilungen-meldungen/1256/
+      \endverb
+    \endentry
+    \entry{baecke_gkv_bonusprogramme_2026}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b7a8ed78defff1b09d317d4b4f6c89a5}{%
+           family={Baecke},
+           familyi={B\bibinitperiod},
+           given={Frank},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{fullhash}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{fullhashraw}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{bibnamehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{authorbibnamehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{authornamehash}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{authorfullhash}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \strng{authorfullhashraw}{b7a8ed78defff1b09d317d4b4f6c89a5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{16}
+      \field{month}{3}
+      \field{title}{{{GKV Bonusprogramme}}: {{Welche Kasse Zahlt Wie Viel Zurück}}?}
+      \field{urlday}{6}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.handelsblatt.com/vergleich/gkv-bonusprogramme/
+      \endverb
+      \verb{url}
+      \verb https://www.handelsblatt.com/vergleich/gkv-bonusprogramme/
+      \endverb
+    \endentry
+    \entry{addiction_research_center_qsu}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c6050ceb181334710a98a390f2bdad3c}{%
+           family={{Addiction Research Center}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{fullhash}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{fullhashraw}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{bibnamehash}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{authorbibnamehash}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{authornamehash}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{authorfullhash}{c6050ceb181334710a98a390f2bdad3c}
+      \strng{authorfullhashraw}{c6050ceb181334710a98a390f2bdad3c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Questionnaire on {{Smoking Urges}} ({{QSU}})}
+      \field{urlday}{11}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://arc.psych.wisc.edu/self-report/questionnaire-on-smoking-urges-qsu/
+      \endverb
+      \verb{url}
+      \verb https://arc.psych.wisc.edu/self-report/questionnaire-on-smoking-urges-qsu/
+      \endverb
+    \endentry
+    \entry{cohen_power_2013}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=eaad07ee1c6ef93a9308150f12c3c2eb}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Jacob},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{fullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{fullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{bibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorbibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authornamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorfullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \strng{authorfullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{13}
+      \field{isbn}{978-1-134-74270-7}
+      \field{month}{5}
+      \field{title}{Statistical {{Power Analysis}} for the {{Behavioral Sciences}}}
+      \field{urlday}{26}
+      \field{urlmonth}{4}
+      \field{urlyear}{2026}
+      \field{year}{2013}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.4324/9780203771587
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/books/9781134742707
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/books/9781134742707
+      \endverb
+    \endentry
+    \entry{giner_sorolla_power_2024}{article}{}{}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labeldatesource}{nodate}
+      \field{labeltitlesource}{title}
+      \field{title}{Power to {{Detect What}}? {{Considerations}} for {{Planning}} and {{Evaluating Sample Size}}}
+    \endentry
     \entry{weinfurt_clinically_meaningful_2019}{article}{}{}
       \name{author}{1}{}{%
-        {{hash=c4ca1c27883f501a7a3511954f439325}{%
+        {{un=0,uniquepart=base,hash=c4ca1c27883f501a7a3511954f439325}{%
            family={Weinfurt},
            familyi={W\bibinitperiod},
            given={Kevin\bibnamedelima P.},
-           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{c4ca1c27883f501a7a3511954f439325}
       \strng{fullhash}{c4ca1c27883f501a7a3511954f439325}
@@ -514,8 +766,10 @@
       \strng{authornamehash}{c4ca1c27883f501a7a3511954f439325}
       \strng{authorfullhash}{c4ca1c27883f501a7a3511954f439325}
       \strng{authorfullhashraw}{c4ca1c27883f501a7a3511954f439325}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{shorttitle}
       \field{day}{24}
@@ -545,193 +799,26 @@
       \verb https://jamanetwork.com/journals/jama/fullarticle/2757036
       \endverb
     \endentry
-    \entry{bmg_rauchen_2026}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=461b3b9f7a186a0fe5412479d9ab16e4}{%
-           family={{Bundesministerium für Gesundheit}},
-           familyi={B\bibinitperiod}}}%
-      }
-      \strng{namehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{fullhash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{fullhashraw}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{bibnamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authorbibnamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authornamehash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authorfullhash}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \strng{authorfullhashraw}{461b3b9f7a186a0fe5412479d9ab16e4}
-      \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{18}
-      \field{month}{2}
-      \field{title}{Rauchen}
-      \field{urlday}{6}
-      \field{urlmonth}{4}
-      \field{urlyear}{2026}
-      \field{year}{2026}
-      \field{dateera}{ce}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/r/rauchen
-      \endverb
-      \verb{url}
-      \verb https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/r/rauchen
-      \endverb
-    \endentry
-    \entry{olk_esa_tabak_2026}{report}{}{}
-      \name{author}{4}{}{%
-        {{hash=cfcbef57f2c560c5870dbf987b3e410b}{%
-           family={Olk},
-           familyi={O\bibinitperiod},
-           given={Kilian},
-           giveni={K\bibinitperiod}}}%
-        {{hash=677b804fb4a38e0e2617fc18541f689a}{%
-           family={Hollweck},
-           familyi={H\bibinitperiod},
-           given={Regins},
-           giveni={R\bibinitperiod}}}%
-        {{hash=54d5fbd53dfee63a4686a1038540fc25}{%
-           family={Hoch},
-           familyi={H\bibinitperiod},
-           given={Eva},
-           giveni={E\bibinitperiod}}}%
-        {{hash=f11891869d622fb0686215977ce0c1ea}{%
-           family={Olderbak},
-           familyi={O\bibinitperiod},
-           given={Sally},
-           giveni={S\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {IFT Institut für Therapieforschung München}%
-      }
-      \strng{namehash}{d3b54199bb57209b35d295af7ae578bc}
-      \strng{fullhash}{bec2b1f6e482b0f895662dfd42c3fac1}
-      \strng{fullhashraw}{bec2b1f6e482b0f895662dfd42c3fac1}
-      \strng{bibnamehash}{d3b54199bb57209b35d295af7ae578bc}
-      \strng{authorbibnamehash}{d3b54199bb57209b35d295af7ae578bc}
-      \strng{authornamehash}{d3b54199bb57209b35d295af7ae578bc}
-      \strng{authorfullhash}{bec2b1f6e482b0f895662dfd42c3fac1}
-      \strng{authorfullhashraw}{bec2b1f6e482b0f895662dfd42c3fac1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{10}
-      \field{month}{3}
-      \field{title}{Kurzbericht {{Epidemiologischer Suchtsurvey}} 2024. {{Tabellenband}}: {{Konsum}} von {{Tabak}}, {{Wasserpfeifen}} Und Alternativen {{Nikotinabgabesystemen}} in {{Deutschland}} Unter {{Erwachsenen}} (18–85 {{Jahre}}) Nach {{Geschlecht}} Und {{Alter}} Im {{Jahr}} 2024}
-      \field{type}{Report}
-      \field{version}{v1}
-      \field{year}{2026}
-      \field{dateera}{ce}
-      \verb{doi}
-      \verb 10.5281/zenodo.18847143
-      \endverb
-      \verb{urlraw}
-      \verb https://doi.org/10.5281/zenodo.18847143
-      \endverb
-      \verb{url}
-      \verb https://doi.org/10.5281/zenodo.18847143
-      \endverb
-    \endentry
-    \entry{addiction_research_center_qsu}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=c6050ceb181334710a98a390f2bdad3c}{%
-           family={{Addiction Research Center}},
-           familyi={A\bibinitperiod}}}%
-      }
-      \strng{namehash}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{fullhash}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{fullhashraw}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{bibnamehash}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{authorbibnamehash}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{authornamehash}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{authorfullhash}{c6050ceb181334710a98a390f2bdad3c}
-      \strng{authorfullhashraw}{c6050ceb181334710a98a390f2bdad3c}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Questionnaire on {{Smoking Urges}} ({{QSU}})}
-      \field{urlday}{11}
-      \field{urlmonth}{4}
-      \field{urlyear}{2026}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://arc.psych.wisc.edu/self-report/questionnaire-on-smoking-urges-qsu/
-      \endverb
-      \verb{url}
-      \verb https://arc.psych.wisc.edu/self-report/questionnaire-on-smoking-urges-qsu/
-      \endverb
-    \endentry
-    \entry{cohen_power_2013}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=eaad07ee1c6ef93a9308150f12c3c2eb}{%
-           family={Cohen},
-           familyi={C\bibinitperiod},
-           given={Jacob},
-           giveni={J\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Routledge}%
-      }
-      \strng{namehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{fullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{fullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{bibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{authorbibnamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{authornamehash}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{authorfullhash}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \strng{authorfullhashraw}{eaad07ee1c6ef93a9308150f12c3c2eb}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{13}
-      \field{edition}{0}
-      \field{isbn}{978-1-134-74270-7}
-      \field{month}{5}
-      \field{title}{Statistical {{Power Analysis}} for the {{Behavioral Sciences}}}
-      \field{urlday}{26}
-      \field{urlmonth}{4}
-      \field{urlyear}{2026}
-      \field{year}{2013}
-      \field{dateera}{ce}
-      \field{urldateera}{ce}
-      \verb{doi}
-      \verb 10.4324/9780203771587
-      \endverb
-      \verb{urlraw}
-      \verb https://www.taylorfrancis.com/books/9781134742707
-      \endverb
-      \verb{url}
-      \verb https://www.taylorfrancis.com/books/9781134742707
-      \endverb
-    \endentry
-    \entry{giner_sorolla_power_2024}{article}{}{}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labeltitlesource}{title}
-      \field{title}{Power to {{Detect What}}? {{Considerations}} for {{Planning}} and {{Evaluating Sample Size}}}
-    \endentry
     \entry{ho_diffusion_2020}{inproceedings}{}{}
       \name{author}{3}{}{%
-        {{hash=2ac2ca10b22e4d13af1767e87495412f}{%
+        {{un=0,uniquepart=base,hash=2ac2ca10b22e4d13af1767e87495412f}{%
            family={Ho},
            familyi={H\bibinitperiod},
            given={Jonathan},
-           giveni={J\bibinitperiod}}}%
-        {{hash=31ac0835ffc3ba6d612252522a6a2011}{%
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31ac0835ffc3ba6d612252522a6a2011}{%
            family={Jain},
            familyi={J\bibinitperiod},
            given={Ajay},
-           giveni={A\bibinitperiod}}}%
-        {{hash=e28d4ee199593959d8c29980a64f1974}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e28d4ee199593959d8c29980a64f1974}{%
            family={Abbeel},
            familyi={A\bibinitperiod},
            given={Pieter},
-           giveni={P\bibinitperiod}}}%
+           giveni={P\bibinitperiod},
+           givenun=0}}%
       }
       \list{publisher}{1}{%
         {Curran Associates, Inc.}%
@@ -746,6 +833,8 @@
       \strng{authorfullhashraw}{1ef17e0fed8d834b029ebb1c6adf76b4}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Advances in {{Neural Information Processing Systems}}}
@@ -768,31 +857,36 @@
     \endentry
     \entry{rombach_latent_diffusion_2022}{inproceedings}{}{}
       \name{author}{5}{}{%
-        {{hash=0921e3810ca1ba112b5f374d82f0735f}{%
+        {{un=0,uniquepart=base,hash=0921e3810ca1ba112b5f374d82f0735f}{%
            family={Rombach},
            familyi={R\bibinitperiod},
            given={Robin},
-           giveni={R\bibinitperiod}}}%
-        {{hash=43a95cf5d0fe271fe6d6d0e5803cbfc9}{%
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=43a95cf5d0fe271fe6d6d0e5803cbfc9}{%
            family={Blattmann},
            familyi={B\bibinitperiod},
            given={Andreas},
-           giveni={A\bibinitperiod}}}%
-        {{hash=809ae73566d8d76e9931ffde3969f1dc}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=809ae73566d8d76e9931ffde3969f1dc}{%
            family={Lorenz},
            familyi={L\bibinitperiod},
            given={Dominik},
-           giveni={D\bibinitperiod}}}%
-        {{hash=e61c1cb5e29d764299a12d1ab334cdc2}{%
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e61c1cb5e29d764299a12d1ab334cdc2}{%
            family={Esser},
            familyi={E\bibinitperiod},
            given={Patrick},
-           giveni={P\bibinitperiod}}}%
-        {{hash=030fdbe4b0bf5c4210fa2e50c87b9ff1}{%
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=030fdbe4b0bf5c4210fa2e50c87b9ff1}{%
            family={Ommer},
            familyi={O\bibinitperiod},
            given={Björn},
-           giveni={B\bibinitperiod}}}%
+           giveni={B\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{b5bfcd95459df0d66c58a299cbec3e9a}
       \strng{fullhash}{c1e635e3f33ee547be2644eb3d687673}
@@ -802,8 +896,10 @@
       \strng{authornamehash}{b5bfcd95459df0d66c58a299cbec3e9a}
       \strng{authorfullhash}{c1e635e3f33ee547be2644eb3d687673}
       \strng{authorfullhashraw}{c1e635e3f33ee547be2644eb3d687673}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the {{IEEE}}/{{CVF Conference}} on {{Computer Vision}} and {{Pattern Recognition}}}
@@ -829,16 +925,18 @@
     \endentry
     \entry{pan_transfer_learning_2010}{article}{}{}
       \name{author}{2}{}{%
-        {{hash=224c02b5d289fefd08d4f9f1a83c5d0c}{%
+        {{un=0,uniquepart=base,hash=224c02b5d289fefd08d4f9f1a83c5d0c}{%
            family={Pan},
            familyi={P\bibinitperiod},
            given={Sinno\bibnamedelima Jialin},
-           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
-        {{hash=55242d2a60270145342841e4d4238da0}{%
+           giveni={S\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55242d2a60270145342841e4d4238da0}{%
            family={Yang},
            familyi={Y\bibinitperiod},
            given={Qiang},
-           giveni={Q\bibinitperiod}}}%
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{770fc1d95710074c9506ab4f7d386573}
       \strng{fullhash}{770fc1d95710074c9506ab4f7d386573}
@@ -848,8 +946,10 @@
       \strng{authornamehash}{770fc1d95710074c9506ab4f7d386573}
       \strng{authorfullhash}{770fc1d95710074c9506ab4f7d386573}
       \strng{authorfullhashraw}{770fc1d95710074c9506ab4f7d386573}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{issn}{1041-4347}
@@ -878,66 +978,78 @@
     \endentry
     \entry{howard_mobilenetv3_2019}{inproceedings}{}{}
       \name{author}{12}{}{%
-        {{hash=315c4166fc1f7cb66324a7f0d82827cd}{%
+        {{un=0,uniquepart=base,hash=315c4166fc1f7cb66324a7f0d82827cd}{%
            family={Howard},
            familyi={H\bibinitperiod},
            given={Andrew},
-           giveni={A\bibinitperiod}}}%
-        {{hash=8f90fd131c2bbfde4d0e9fdd7ed4ea8b}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f90fd131c2bbfde4d0e9fdd7ed4ea8b}{%
            family={Sandler},
            familyi={S\bibinitperiod},
            given={Mark},
-           giveni={M\bibinitperiod}}}%
-        {{hash=23d7392f104cfe02f7b2ad118417c972}{%
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=23d7392f104cfe02f7b2ad118417c972}{%
            family={Chu},
            familyi={C\bibinitperiod},
            given={Grace},
-           giveni={G\bibinitperiod}}}%
-        {{hash=9dddfcfd529634a150ee38ee5c0203d7}{%
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9dddfcfd529634a150ee38ee5c0203d7}{%
            family={Chen},
            familyi={C\bibinitperiod},
            given={Liang-Chieh},
-           giveni={L\bibinithyphendelim C\bibinitperiod}}}%
-        {{hash=31960f03389184b7f052f5b197cc9fdf}{%
+           giveni={L\bibinithyphendelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31960f03389184b7f052f5b197cc9fdf}{%
            family={Chen},
            familyi={C\bibinitperiod},
            given={Bo},
-           giveni={B\bibinitperiod}}}%
-        {{hash=1e7d6abb8225099acc71f672b9ec336e}{%
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e7d6abb8225099acc71f672b9ec336e}{%
            family={Tan},
            familyi={T\bibinitperiod},
            given={Mingxing},
-           giveni={M\bibinitperiod}}}%
-        {{hash=47ad65c82b1de7d642988df185d7d8ea}{%
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=47ad65c82b1de7d642988df185d7d8ea}{%
            family={Wang},
            familyi={W\bibinitperiod},
            given={Weijun},
-           giveni={W\bibinitperiod}}}%
-        {{hash=41859f30c12640f5249fa065131fc2f4}{%
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=41859f30c12640f5249fa065131fc2f4}{%
            family={Zhu},
            familyi={Z\bibinitperiod},
            given={Yukun},
-           giveni={Y\bibinitperiod}}}%
-        {{hash=79b11327e6066baac1563390e41c13f2}{%
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=79b11327e6066baac1563390e41c13f2}{%
            family={Pang},
            familyi={P\bibinitperiod},
            given={Ruoming},
-           giveni={R\bibinitperiod}}}%
-        {{hash=bab2011f2b9e7af47ab45308470b9faf}{%
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bab2011f2b9e7af47ab45308470b9faf}{%
            family={Vasudevan},
            familyi={V\bibinitperiod},
            given={Vijay},
-           giveni={V\bibinitperiod}}}%
-        {{hash=c636f146591d51579a8119b777394878}{%
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c636f146591d51579a8119b777394878}{%
            family={Le},
            familyi={L\bibinitperiod},
            given={Quoc\bibnamedelima V.},
-           giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
-        {{hash=c707ec5b5997dc408a14a34a8380166c}{%
+           giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c707ec5b5997dc408a14a34a8380166c}{%
            family={Adam},
            familyi={A\bibinitperiod},
            given={Hartwig},
-           giveni={H\bibinitperiod}}}%
+           giveni={H\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{9c50b2a45a0cfd3fd86fb7850dc23eb0}
       \strng{fullhash}{1f186e1a9b32bef8cdecf585255a11d6}
@@ -947,8 +1059,10 @@
       \strng{authornamehash}{9c50b2a45a0cfd3fd86fb7850dc23eb0}
       \strng{authorfullhash}{1f186e1a9b32bef8cdecf585255a11d6}
       \strng{authorfullhashraw}{1f186e1a9b32bef8cdecf585255a11d6}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the {{IEEE}}/{{CVF International Conference}} on {{Computer Vision}}}
@@ -974,16 +1088,18 @@
     \endentry
     \entry{tan_efficientnet_2019}{inproceedings}{}{}
       \name{author}{2}{}{%
-        {{hash=1e7d6abb8225099acc71f672b9ec336e}{%
+        {{un=0,uniquepart=base,hash=1e7d6abb8225099acc71f672b9ec336e}{%
            family={Tan},
            familyi={T\bibinitperiod},
            given={Mingxing},
-           giveni={M\bibinitperiod}}}%
-        {{hash=c636f146591d51579a8119b777394878}{%
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c636f146591d51579a8119b777394878}{%
            family={Le},
            familyi={L\bibinitperiod},
            given={Quoc\bibnamedelima V.},
-           giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+           giveni={Q\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
       }
       \list{publisher}{1}{%
         {PMLR}%
@@ -996,8 +1112,10 @@
       \strng{authornamehash}{d029e8131f7a0bef056d7edc726f1529}
       \strng{authorfullhash}{d029e8131f7a0bef056d7edc726f1529}
       \strng{authorfullhashraw}{d029e8131f7a0bef056d7edc726f1529}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{Proceedings of the 36th {{International Conference}} on {{Machine Learning}}}
@@ -1020,9 +1138,57 @@
       \verb https://proceedings.mlr.press/v97/tan19a.html
       \endverb
     \endentry
+    \entry{zhengPicturesLibrarySmoking2020}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c9a5bed5a7386d2fc8432578ff5248b9}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Hui},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {OSF}%
+      }
+      \strng{namehash}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{fullhash}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{fullhashraw}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{bibnamehash}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{authorbibnamehash}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{authornamehash}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{authorfullhash}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \strng{authorfullhashraw}{c9a5bed5a7386d2fc8432578ff5248b9}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Craving related materials are frequently used in addiction research, but no existing standardized picture database is dedicated to the study of addiction-related stimuli inducing craving. The present work develops and validate this type of database a Pictures Library of Smoking Cravings (PLSC). In Study 1, 366 Smoking-relevant and 406 neutral photos were filmed. And we selected 109 cigarette related photos and 115 neutral photos, ratings the craving, familiarity, value, and arousal by groups of participants; non-smoker(N=211), light-smoker (N = 504), Heavy smoker (N = 101). The results showed that, the cigarette-relevant photos were rated as being more craving and led to greater passion and arousal than neutral photos in smokers. And the more cigarette-relevant photos evoked craving is positive with the FTND score. Overall, the present findings provide evidence for the high validity of the PLSC and confirm that the set may be successfully used in addiction research.}
+      \field{day}{25}
+      \field{langid}{american}
+      \field{month}{6}
+      \field{shorttitle}{The {{Pictures Library}} of {{Smoking Cravings}} ({{PLSC}})}
+      \field{title}{The {{Pictures Library}} of {{Smoking Cravings}} ({{PLSC}}): {{Development}} and {{Verification}} of {{Smokers}} and {{Non-Smokers}}}
+      \field{urlday}{5}
+      \field{urlmonth}{11}
+      \field{urlyear}{2026}
+      \field{year}{2020}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb /Users/macneo/Zotero/storage/HVMWRLYK/overview.html
+      \endverb
+      \verb{urlraw}
+      \verb https://osf.io/pb58y/overview
+      \endverb
+      \verb{url}
+      \verb https://osf.io/pb58y/overview
+      \endverb
+    \endentry
     \entry{prolificVerificationOnboardingGuide2026}{online}{}{}
       \name{author}{1}{}{%
-        {{hash=72c035606a07faa83f56eeb7a1be1beb}{%
+        {{un=0,uniquepart=base,hash=72c035606a07faa83f56eeb7a1be1beb}{%
            family={{Prolific}},
            familyi={P\bibinitperiod}}}%
       }
@@ -1034,8 +1200,10 @@
       \strng{authornamehash}{72c035606a07faa83f56eeb7a1be1beb}
       \strng{authorfullhash}{72c035606a07faa83f56eeb7a1be1beb}
       \strng{authorfullhashraw}{72c035606a07faa83f56eeb7a1be1beb}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{day}{17}
@@ -1060,6 +1228,8 @@
       }
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
       \field{labeltitlesource}{title}
       \field{abstract}{A collaborative AI workspace, built on your company context. Build and orchestrate agents right alongside your team's projects, meetings, and connected apps.}
       \field{langid}{ngerman}
@@ -1081,6 +1251,8 @@
     \entry{testable_processing_data}{online}{}{}
       \field{sortinit}{3}
       \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{url}
       \field{labeltitlesource}{title}
       \field{title}{Processing of {{Data}} - {{Testable}} - {{Build}} Studies | {{Recruit}} Participants}
       \field{urlday}{11}
@@ -1094,306 +1266,80 @@
       \verb https://www.testable.org/legal/processing-of-data
       \endverb
     \endentry
-    \entry{james_islr_2021}{book}{}{}
-      \name{author}{4}{}{%
-        {{hash=df184c5fa522ac8a515ec4de13aef234}{%
-           family={James},
-           familyi={J\bibinitperiod},
-           given={Gareth},
-           giveni={G\bibinitperiod}}}%
-        {{hash=1ab16961e0de50711fa6bd9425f9b4a6}{%
-           family={Witten},
-           familyi={W\bibinitperiod},
-           given={Daniela},
-           giveni={D\bibinitperiod}}}%
-        {{hash=0cb8fe4210baa81c4b0e67913b4d2768}{%
-           family={Hastie},
-           familyi={H\bibinitperiod},
-           given={Trevor},
-           giveni={T\bibinitperiod}}}%
-        {{hash=88eea600247d798f8b2ce0b2dc614492}{%
-           family={Tibshirani},
-           familyi={T\bibinitperiod},
-           given={Robert},
-           giveni={R\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {New York}%
-      }
-      \list{publisher}{1}{%
-        {Springer}%
-      }
-      \strng{namehash}{f8f737f83d9e451c1afaa13cdc120516}
-      \strng{fullhash}{da61646157a6be769f34984f5cb603b0}
-      \strng{fullhashraw}{da61646157a6be769f34984f5cb603b0}
-      \strng{bibnamehash}{f8f737f83d9e451c1afaa13cdc120516}
-      \strng{authorbibnamehash}{f8f737f83d9e451c1afaa13cdc120516}
-      \strng{authornamehash}{f8f737f83d9e451c1afaa13cdc120516}
-      \strng{authorfullhash}{da61646157a6be769f34984f5cb603b0}
-      \strng{authorfullhashraw}{da61646157a6be769f34984f5cb603b0}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{shorttitle}
-      \field{edition}{Second edition}
-      \field{isbn}{978-1-0716-1417-4 978-1-0716-1418-1}
-      \field{pagetotal}{1}
-      \field{series}{Springer {{Texts}} in {{Statistics}}}
-      \field{shorttitle}{An {{Introduction}} to {{Statistical Learning}}}
-      \field{title}{An {{Introduction}} to {{Statistical Learning}}: {{With Applications}} in {{R}}}
-      \field{year}{2021}
-      \field{dateera}{ce}
-    \endentry
-    \entry{deng2009imagenet}{inproceedings}{}{}
-      \name{author}{6}{}{%
-        {{hash=0ae7fdc13773f928525f673b05f37149}{%
-           family={Deng},
-           familyi={D\bibinitperiod},
-           given={Jia},
-           giveni={J\bibinitperiod}}}%
-        {{hash=7d87c5957b07153c7f18918b92830bf8}{%
-           family={Dong},
-           familyi={D\bibinitperiod},
-           given={Wei},
-           giveni={W\bibinitperiod}}}%
-        {{hash=d5670b2600fea169724521e252d9d09d}{%
-           family={Socher},
-           familyi={S\bibinitperiod},
-           given={Richard},
-           giveni={R\bibinitperiod}}}%
-        {{hash=2afdae52015b97674d81efea449edce2}{%
-           family={Li},
-           familyi={L\bibinitperiod},
-           given={Li-Jia},
-           giveni={L\bibinithyphendelim J\bibinitperiod}}}%
-        {{hash=4838f7fdd28d5cefb28f3b3c734976d4}{%
-           family={Li},
-           familyi={L\bibinitperiod},
-           given={Kai},
-           giveni={K\bibinitperiod}}}%
-        {{hash=cd00ce5bc45f687c432e52e0fa1a7aa6}{%
-           family={Fei-Fei},
-           familyi={F\bibinithyphendelim F\bibinitperiod},
-           given={Li},
-           giveni={L\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {IEEE Computer Society}%
-      }
-      \strng{namehash}{990420f755e01028377fcad1464c9706}
-      \strng{fullhash}{a16fdd05c52c264b99fe98f4a5e24c60}
-      \strng{fullhashraw}{a16fdd05c52c264b99fe98f4a5e24c60}
-      \strng{bibnamehash}{990420f755e01028377fcad1464c9706}
-      \strng{authorbibnamehash}{990420f755e01028377fcad1464c9706}
-      \strng{authornamehash}{990420f755e01028377fcad1464c9706}
-      \strng{authorfullhash}{a16fdd05c52c264b99fe98f4a5e24c60}
-      \strng{authorfullhashraw}{a16fdd05c52c264b99fe98f4a5e24c60}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{booktitle}{2009 {{IEEE}} Conference on Computer Vision and Pattern Recognition}
-      \field{title}{{{ImageNet}}: A Large-Scale Hierarchical Image Database}
-      \field{year}{2009}
-      \field{dateera}{ce}
-      \field{pages}{248\bibrangedash 255}
-      \range{pages}{8}
-      \verb{doi}
-      \verb 10.1109/CVPR.2009.5206848
-      \endverb
-    \endentry
-    \entry{google_litert_android_2026}{online}{}{}
-      \name{author}{1}{}{%
-        {{hash=8b36e9207c24c76e6719268e49201d94}{%
-           family={{Google}},
-           familyi={G\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Google AI for Developers}%
-      }
-      \strng{namehash}{8b36e9207c24c76e6719268e49201d94}
-      \strng{fullhash}{8b36e9207c24c76e6719268e49201d94}
-      \strng{fullhashraw}{8b36e9207c24c76e6719268e49201d94}
-      \strng{bibnamehash}{8b36e9207c24c76e6719268e49201d94}
-      \strng{authorbibnamehash}{8b36e9207c24c76e6719268e49201d94}
-      \strng{authornamehash}{8b36e9207c24c76e6719268e49201d94}
-      \strng{authorfullhash}{8b36e9207c24c76e6719268e49201d94}
-      \strng{authorfullhashraw}{8b36e9207c24c76e6719268e49201d94}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{13}
-      \field{month}{5}
-      \field{title}{{{LiteRT Für Android}}}
-      \field{urlday}{18}
-      \field{urlmonth}{5}
-      \field{urlyear}{2026}
-      \field{year}{2026}
-      \field{dateera}{ce}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://ai.google.dev/edge/litert/android?hl=de
-      \endverb
-      \verb{url}
-      \verb https://ai.google.dev/edge/litert/android?hl=de
-      \endverb
-    \endentry
-    \entry{bsi_tr03161_mobile_2024}{report}{}{}
-      \name{author}{1}{}{%
-        {{hash=c61cd4100327b033030a8fe0fadc5c54}{%
-           family={{Bundesamt für Sicherheit in der Informationstechnik}},
-           familyi={B\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {Bundesamt für Sicherheit in der Informationstechnik}%
-      }
-      \list{location}{1}{%
-        {Bonn}%
-      }
-      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \field{extraname}{1}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{25}
-      \field{month}{3}
-      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 1: {{Mobile Anwendungen}}. {{Version}} 3.0}
-      \field{year}{2024}
-      \field{dateera}{ce}
-    \endentry
-    \entry{bsi_tr03161_web_2024}{report}{}{}
-      \name{author}{1}{}{%
-        {{hash=c61cd4100327b033030a8fe0fadc5c54}{%
-           family={{Bundesamt für Sicherheit in der Informationstechnik}},
-           familyi={B\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {Bundesamt für Sicherheit in der Informationstechnik}%
-      }
-      \list{location}{1}{%
-        {Bonn}%
-      }
-      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \field{extraname}{2}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{25}
-      \field{month}{3}
-      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 2: {{Web-Anwendungen}}. {{Version}} 2.0}
-      \field{year}{2024}
-      \field{dateera}{ce}
-    \endentry
-    \entry{bsi_tr03161_backend_2024}{report}{}{}
-      \name{author}{1}{}{%
-        {{hash=c61cd4100327b033030a8fe0fadc5c54}{%
-           family={{Bundesamt für Sicherheit in der Informationstechnik}},
-           familyi={B\bibinitperiod}}}%
-      }
-      \list{institution}{1}{%
-        {Bundesamt für Sicherheit in der Informationstechnik}%
-      }
-      \list{location}{1}{%
-        {Bonn}%
-      }
-      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
-      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
-      \field{extraname}{3}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{day}{25}
-      \field{month}{3}
-      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 3: {{Hintergrundsysteme}}. {{Version}} 2.0}
-      \field{year}{2024}
-      \field{dateera}{ce}
-    \endentry
     \entry{parker2024press2protocol}{online}{}{}
       \name{author}{12}{}{%
-        {{hash=3f4580a3ad41778b8f4f56f392ea5057}{%
+        {{un=0,uniquepart=base,hash=3f4580a3ad41778b8f4f56f392ea5057}{%
            family={Parker},
            familyi={P\bibinitperiod},
            given={Adwoa},
-           giveni={A\bibinitperiod}}}%
-        {{hash=a445e0afea93fb32f65823279aeeb900}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a445e0afea93fb32f65823279aeeb900}{%
            family={Shiely},
            familyi={S\bibinitperiod},
            given={Frances},
-           giveni={F\bibinitperiod}}}%
-        {{hash=68a2df8dfb7a708f0269eea7fe8362ba}{%
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68a2df8dfb7a708f0269eea7fe8362ba}{%
            family={Treweek},
            familyi={T\bibinitperiod},
            given={Shaun},
-           giveni={S\bibinitperiod}}}%
-        {{hash=126a31c359107d78e5d51f1dcd63896f}{%
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=126a31c359107d78e5d51f1dcd63896f}{%
            family={Arundel},
            familyi={A\bibinitperiod},
            given={Catherine},
-           giveni={C\bibinitperiod}}}%
-        {{hash=62953754dd4d9d4f099c3ab58cfb31de}{%
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=62953754dd4d9d4f099c3ab58cfb31de}{%
            family={Bruhn},
            familyi={B\bibinitperiod},
            given={Hanne},
-           giveni={H\bibinitperiod}}}%
-        {{hash=769def7820fc9fe14b586a601a5bc874}{%
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769def7820fc9fe14b586a601a5bc874}{%
            family={Sutton},
            familyi={S\bibinitperiod},
            given={Chris},
-           giveni={C\bibinitperiod}}}%
-        {{hash=f970285e2baa250cc2273cda39f16e72}{%
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f970285e2baa250cc2273cda39f16e72}{%
            family={Gkekas},
            familyi={G\bibinitperiod},
            given={Athanasios},
-           giveni={A\bibinitperiod}}}%
-        {{hash=ec94050591435e907a63e05345b72a7b}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec94050591435e907a63e05345b72a7b}{%
            family={Way},
            familyi={W\bibinitperiod},
            given={Rosie},
-           giveni={R\bibinitperiod}}}%
-        {{hash=088b1aabef34c84c3b7317a9b97cf0cd}{%
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=088b1aabef34c84c3b7317a9b97cf0cd}{%
            family={Willis},
            familyi={W\bibinitperiod},
            given={Andy},
-           giveni={A\bibinitperiod}}}%
-        {{hash=94ad842542ea1852357c089bfd1173a2}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=94ad842542ea1852357c089bfd1173a2}{%
            family={Hays},
            familyi={H\bibinitperiod},
            given={Leanne},
-           giveni={L\bibinitperiod}}}%
-        {{hash=a654d2329ec6491b4017f9e73678325d}{%
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a654d2329ec6491b4017f9e73678325d}{%
            family={Bell},
            familyi={B\bibinitperiod},
            given={Philip},
-           giveni={P\bibinitperiod}}}%
-        {{hash=c63dfd11d22c22193641fb31bd0d0724}{%
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c63dfd11d22c22193641fb31bd0d0724}{%
            family={Wilkinson},
            familyi={W\bibinitperiod},
            given={Jackie},
-           giveni={J\bibinitperiod}}}%
+           giveni={J\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{6807242ff86130b6622d0db870481a51}
       \strng{fullhash}{94fd8f8c11bf399262d3816f9082d88b}
@@ -1403,8 +1349,10 @@
       \strng{authornamehash}{6807242ff86130b6622d0db870481a51}
       \strng{authorfullhash}{94fd8f8c11bf399262d3816f9082d88b}
       \strng{authorfullhashraw}{94fd8f8c11bf399262d3816f9082d88b}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{day}{8}
@@ -1426,26 +1374,30 @@
     \endentry
     \entry{klompstraChallengesStrategiesEffective2025}{article}{}{}
       \name{author}{4}{}{%
-        {{hash=82c7b13ef650df6739149e8bd2777146}{%
+        {{un=0,uniquepart=base,hash=82c7b13ef650df6739149e8bd2777146}{%
            family={Klompstra},
            familyi={K\bibinitperiod},
            given={Leonie},
-           giveni={L\bibinitperiod}}}%
-        {{hash=aa3bd8c02f420c73e54554389a758bb4}{%
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa3bd8c02f420c73e54554389a758bb4}{%
            family={Strömberg},
            familyi={S\bibinitperiod},
            given={Anna},
-           giveni={A\bibinitperiod}}}%
-        {{hash=d2159d98f8c77b6f75ae725ae1aee0e6}{%
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2159d98f8c77b6f75ae725ae1aee0e6}{%
            family={Jaarsma},
            familyi={J\bibinitperiod},
            given={Tiny},
-           giveni={T\bibinitperiod}}}%
-        {{hash=285d7512c6a0dec85bf53fdd072b09d4}{%
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=285d7512c6a0dec85bf53fdd072b09d4}{%
            family={Hendriks},
            familyi={H\bibinitperiod},
            given={Jeroen\bibnamedelima M},
-           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{65d44ab6f65df76329f01b92c6f7120b}
       \strng{fullhash}{36472b0d0276ee1369fc71f7141c6f92}
@@ -1455,8 +1407,10 @@
       \strng{authornamehash}{65d44ab6f65df76329f01b92c6f7120b}
       \strng{authorfullhash}{36472b0d0276ee1369fc71f7141c6f92}
       \strng{authorfullhashraw}{36472b0d0276ee1369fc71f7141c6f92}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{day}{21}
@@ -1486,31 +1440,36 @@
     \endentry
     \entry{anastasiRecruitmentRetentionClinical2024}{article}{}{}
       \name{author}{5}{}{%
-        {{hash=9e8c5a108f2468612540588797add1d1}{%
+        {{un=0,uniquepart=base,hash=9e8c5a108f2468612540588797add1d1}{%
            family={Anastasi},
            familyi={A\bibinitperiod},
            given={Joyce\bibnamedelima K.},
-           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
-        {{hash=f5c1ff92bf637537e6dfc95fae613beb}{%
+           giveni={J\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f5c1ff92bf637537e6dfc95fae613beb}{%
            family={Capili},
            familyi={C\bibinitperiod},
            given={Bernadette},
-           giveni={B\bibinitperiod}}}%
-        {{hash=469a4afedebdb399a0a2cb26caf85409}{%
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=469a4afedebdb399a0a2cb26caf85409}{%
            family={Norton},
            familyi={N\bibinitperiod},
            given={Margaret},
-           giveni={M\bibinitperiod}}}%
-        {{hash=e8d03adc6732b88b0cacd6f06078e1a9}{%
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e8d03adc6732b88b0cacd6f06078e1a9}{%
            family={McMahon},
            familyi={M\bibinitperiod},
            given={Donald\bibnamedelima J.},
-           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
-        {{hash=0d8d6e07e3c7e03f3465c4ecaeb2271c}{%
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0d8d6e07e3c7e03f3465c4ecaeb2271c}{%
            family={Marder},
            familyi={M\bibinitperiod},
            given={Karen},
-           giveni={K\bibinitperiod}}}%
+           giveni={K\bibinitperiod},
+           givenun=0}}%
       }
       \strng{namehash}{ef719341fda432ed7976a2ba971e44ae}
       \strng{fullhash}{831c2b8ef22266ae48cc1c4a44aa44d0}
@@ -1520,8 +1479,10 @@
       \strng{authornamehash}{ef719341fda432ed7976a2ba971e44ae}
       \strng{authorfullhash}{831c2b8ef22266ae48cc1c4a44aa44d0}
       \strng{authorfullhashraw}{831c2b8ef22266ae48cc1c4a44aa44d0}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{shorttitle}
       \field{day}{28}
@@ -1548,6 +1509,269 @@
       \endverb
       \verb{url}
       \verb https://www.frontiersin.org/articles/10.3389/fpain.2023.1330937/full
+      \endverb
+    \endentry
+    \entry{google_litert_android_2026}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=8b36e9207c24c76e6719268e49201d94}{%
+           family={{Google}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Google AI for Developers}%
+      }
+      \strng{namehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{fullhash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{fullhashraw}{8b36e9207c24c76e6719268e49201d94}
+      \strng{bibnamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorbibnamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authornamehash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorfullhash}{8b36e9207c24c76e6719268e49201d94}
+      \strng{authorfullhashraw}{8b36e9207c24c76e6719268e49201d94}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{13}
+      \field{month}{5}
+      \field{title}{{{LiteRT Für Android}}}
+      \field{urlday}{18}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://ai.google.dev/edge/litert/android?hl=de
+      \endverb
+      \verb{url}
+      \verb https://ai.google.dev/edge/litert/android?hl=de
+      \endverb
+    \endentry
+    \entry{bsi_tr03161_mobile_2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c61cd4100327b033030a8fe0fadc5c54}{%
+           family={{Bundesamt für Sicherheit in der Informationstechnik}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Bundesamt für Sicherheit in der Informationstechnik}%
+      }
+      \list{location}{1}{%
+        {Bonn}%
+      }
+      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{25}
+      \field{month}{3}
+      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 1: {{Mobile Anwendungen}}. {{Version}} 3.0}
+      \field{year}{2024}
+      \field{dateera}{ce}
+    \endentry
+    \entry{bsi_tr03161_web_2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c61cd4100327b033030a8fe0fadc5c54}{%
+           family={{Bundesamt für Sicherheit in der Informationstechnik}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Bundesamt für Sicherheit in der Informationstechnik}%
+      }
+      \list{location}{1}{%
+        {Bonn}%
+      }
+      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \field{extraname}{2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{25}
+      \field{month}{3}
+      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 2: {{Web-Anwendungen}}. {{Version}} 2.0}
+      \field{year}{2024}
+      \field{dateera}{ce}
+    \endentry
+    \entry{bsi_tr03161_backend_2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c61cd4100327b033030a8fe0fadc5c54}{%
+           family={{Bundesamt für Sicherheit in der Informationstechnik}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Bundesamt für Sicherheit in der Informationstechnik}%
+      }
+      \list{location}{1}{%
+        {Bonn}%
+      }
+      \strng{namehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{fullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{bibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorbibnamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authornamehash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhash}{c61cd4100327b033030a8fe0fadc5c54}
+      \strng{authorfullhashraw}{c61cd4100327b033030a8fe0fadc5c54}
+      \field{extraname}{3}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradate}{3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{25}
+      \field{month}{3}
+      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 3: {{Hintergrundsysteme}}. {{Version}} 2.0}
+      \field{year}{2024}
+      \field{dateera}{ce}
+    \endentry
+    \entry{james_islr_2021}{book}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=df184c5fa522ac8a515ec4de13aef234}{%
+           family={James},
+           familyi={J\bibinitperiod},
+           given={Gareth},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ab16961e0de50711fa6bd9425f9b4a6}{%
+           family={Witten},
+           familyi={W\bibinitperiod},
+           given={Daniela},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0cb8fe4210baa81c4b0e67913b4d2768}{%
+           family={Hastie},
+           familyi={H\bibinitperiod},
+           given={Trevor},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=88eea600247d798f8b2ce0b2dc614492}{%
+           family={Tibshirani},
+           familyi={T\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{f8f737f83d9e451c1afaa13cdc120516}
+      \strng{fullhash}{da61646157a6be769f34984f5cb603b0}
+      \strng{fullhashraw}{da61646157a6be769f34984f5cb603b0}
+      \strng{bibnamehash}{f8f737f83d9e451c1afaa13cdc120516}
+      \strng{authorbibnamehash}{f8f737f83d9e451c1afaa13cdc120516}
+      \strng{authornamehash}{f8f737f83d9e451c1afaa13cdc120516}
+      \strng{authorfullhash}{da61646157a6be769f34984f5cb603b0}
+      \strng{authorfullhashraw}{da61646157a6be769f34984f5cb603b0}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{edition}{Second edition}
+      \field{isbn}{978-1-0716-1417-4 978-1-0716-1418-1}
+      \field{pagetotal}{1}
+      \field{series}{Springer {{Texts}} in {{Statistics}}}
+      \field{shorttitle}{An {{Introduction}} to {{Statistical Learning}}}
+      \field{title}{An {{Introduction}} to {{Statistical Learning}}: {{With Applications}} in {{R}}}
+      \field{year}{2021}
+      \field{dateera}{ce}
+    \endentry
+    \entry{deng2009imagenet}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=0ae7fdc13773f928525f673b05f37149}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={Jia},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d87c5957b07153c7f18918b92830bf8}{%
+           family={Dong},
+           familyi={D\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d5670b2600fea169724521e252d9d09d}{%
+           family={Socher},
+           familyi={S\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2afdae52015b97674d81efea449edce2}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Li-Jia},
+           giveni={L\bibinithyphendelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4838f7fdd28d5cefb28f3b3c734976d4}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Kai},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cd00ce5bc45f687c432e52e0fa1a7aa6}{%
+           family={Fei-Fei},
+           familyi={F\bibinithyphendelim F\bibinitperiod},
+           given={Li},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE Computer Society}%
+      }
+      \strng{namehash}{990420f755e01028377fcad1464c9706}
+      \strng{fullhash}{a16fdd05c52c264b99fe98f4a5e24c60}
+      \strng{fullhashraw}{a16fdd05c52c264b99fe98f4a5e24c60}
+      \strng{bibnamehash}{990420f755e01028377fcad1464c9706}
+      \strng{authorbibnamehash}{990420f755e01028377fcad1464c9706}
+      \strng{authornamehash}{990420f755e01028377fcad1464c9706}
+      \strng{authorfullhash}{a16fdd05c52c264b99fe98f4a5e24c60}
+      \strng{authorfullhashraw}{a16fdd05c52c264b99fe98f4a5e24c60}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2009 {{IEEE}} Conference on Computer Vision and Pattern Recognition}
+      \field{title}{{{ImageNet}}: A Large-Scale Hierarchical Image Database}
+      \field{year}{2009}
+      \field{dateera}{ce}
+      \field{pages}{248\bibrangedash 255}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/CVPR.2009.5206848
       \endverb
     \endentry
   \enddatalist

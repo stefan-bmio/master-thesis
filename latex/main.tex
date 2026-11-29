@@ -56,7 +56,7 @@
 \typeout{-----------------------------------------------------------}
 
 \version{0.1$\alpha$}    % word im Entwurf auf der Titelseite vermerkt
-\datum{\today}
+\datum{28. Dezember 2026}
 %%
 %% Titel, Autor und Betreuer
 %%
@@ -64,8 +64,8 @@
 \studiengang{Medizinische Informatik}
 \autor{Stefan Berger}
 \edvnr{401000}
-\titel{Mobile App zur Reduktion von Rauch\-verlangen durch Cue-Labeling im Alltag} 
-\untertitel{Konzeption, Entwicklung und Wirksamkeits\-studie einer KI-gestützten App zur Benennung von Rauchreizen}
+\titel{Mobile App zur Reduktion von \linebreak Rauch\-verlangen durch Cue-Labeling im Alltag} 
+\untertitel{Konzeption, Entwicklung und Wirksamkeits\-studie einer App zur Übertragung eines Laborversuchs in den Alltag}
 \betreuerFeld{
 \begin{adjustwidth}{0pt}{-2.5cm}
 \begin{tabularx}{13cm} {
@@ -97,11 +97,11 @@
 
 \input{einführung/einführung.tex}
 \input{kapitel1/ch1.tex}
-\input{kapitel2/ch2.tex}
-\input{kapitel3/ch3.tex}
+\input{kapitel6/ch6.tex}
+%\input{kapitel2/ch2.tex}
 \input{kapitel4/ch4.tex}
 \input{kapitel5/ch5.tex}
-\input{kapitel6/ch6.tex}
+\input{kapitel3/ch3.tex}
 \input{kapitel7/ch7.tex}
 \input{kapitel8/ch8.tex}
 
@@ -111,6 +111,8 @@
   \input{anhang/flyer.tex}
   \input{anhang/studieninformation.tex}
   \input{anhang/datenschutzerklaerung.tex}
+  \input{anhang/codex-implementation.tex}
+  \input{anhang/assumptions.tex}
 \end{appendix}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Literaturverzeichnis
@@ -119,6 +121,8 @@
 %\addcontentsline{toc}{chapter}{Literatur- und Quellenverzeichnis}
 %\bibliographystyle{myapalike}
 %\bibliography{bhtThesis}
+\lefthyphenmin=2
+\righthyphenmin=2
 \printbibliography
 
 \end{document}

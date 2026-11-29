@@ -1,17 +1,17 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'main.blg'
-[25] biber-darwin:342> INFO - === Sa. Nov. 14, 2026, 12:32:51
+[25] biber-darwin:342> INFO - === So. Nov. 29, 2026, 14:55:32
 [30] Biber.pm:421> INFO - Reading 'main.bcf'
-[56] Biber.pm:1002> INFO - Found 32 citekeys in bib section 0
+[56] Biber.pm:1002> INFO - Found 33 citekeys in bib section 0
 [61] Biber.pm:4487> INFO - Processing section 0
 [64] Biber.pm:4678> INFO - Looking for bibtex file 'bhtThesis.bib' for section 0
 [65] bibtex.pm:1713> INFO - LaTeX decoding ...
-[78] bibtex.pm:1519> INFO - Found BibTeX data source 'bhtThesis.bib'
-[168] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[168] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[168] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
-[168] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
-[177] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[182] bbl.pm:779> INFO - Output to main.bbl
-[182] Biber.pm:132> WARN - ISBN '978-1-0716-1417-4 978-1-0716-1418-1' in entry 'james_islr_2021' is invalid - run biber with '--validate_datamodel' for details.
-[183] Biber.pm:134> INFO - WARNINGS: 1
+[80] bibtex.pm:1519> INFO - Found BibTeX data source 'bhtThesis.bib'
+[176] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[176] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[177] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'de-DE'
+[177] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[186] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[193] bbl.pm:779> INFO - Output to main.bbl
+[194] Biber.pm:132> WARN - ISBN '978-1-0716-1417-4 978-1-0716-1418-1' in entry 'james_islr_2021' is invalid - run biber with '--validate_datamodel' for details.
+[194] Biber.pm:134> INFO - WARNINGS: 1
