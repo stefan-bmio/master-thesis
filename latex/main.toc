@@ -133,6 +133,13 @@
 \contentsline {section}{\numberline {6.18}Plattformübertragung der Studienintervention auf iOS und iPadOS}{84}{section.6.18}%
 \contentsline {section}{\numberline {6.19}Methodische Rolle der plattformunabhängigen Spezifikation}{85}{section.6.19}%
 \contentsline {chapter}{\numberline {7}Auswertung der Berichte}{87}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Explorative Auswertung der Testable-Erhebung}{87}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Datenbasis und technische Rekonstruktion}{87}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Analysestichprobe und Datenqualität}{88}{subsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.1.3}Statistisches Vorgehen}{88}{subsection.7.1.3}%
+\contentsline {subsection}{\numberline {7.1.4}Ergebnisse}{89}{subsection.7.1.4}%
+\contentsline {subsection}{\numberline {7.1.5}Wissenschaftliche Einordnung und Konsequenzen}{89}{subsection.7.1.5}%
+\contentsline {subsection}{\numberline {7.1.6}Reproduzierbarer R-Quelltext}{91}{subsection.7.1.6}%
 \contentsline {chapter}{\numberline {8}Fazit und Ausblick}{95}{chapter.8}%
 \contentsline {chapter}{\numberline {A}Studiendokumente}{103}{appendix.A}%
 \contentsline {section}{\numberline {A.1}E-Mail an Empfänger des Flyers}{103}{section.A.1}%
