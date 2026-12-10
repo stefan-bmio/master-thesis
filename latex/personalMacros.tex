@@ -10,8 +10,7 @@
 
 %\newcommand{\OPV}{Operations\-ver\-stär\-ker}
 \usepackage{csquotes}
-\usepackage[style=ext-authoryear,sorting=none]{biblatex}
-\addbibresource{bhtThesis.bib}
+\usepackage[style=ext-authoryear,sorting=nyt,maxcitenames=2,mincitenames=1]{biblatex} \addbibresource{bhtThesis.bib}
 
 % Kurzbelege im Text: [Name, Jahr, S. Seitenbereich]
 \DeclareOuterCiteDelims{cite}{\bibopenbracket}{\bibclosebracket}
@@ -21,8 +20,14 @@
   \iffieldequalstr{labeldatesource}{url}{\bibstring{nodate}}{#1}}
 \DefineBibliographyStrings{ngerman}{%
   andothers = {\ifcitation{et\addabbrvspace al\adddot}{u.\,a\adddot}},
+  nodate = {{}{}},
+}
+\DeclareLabeldate[online]{%
+	\field{date}
+	\field{year}
 }
 \DeclareFieldFormat{thesiscitepages}{S\adddot\addnbspace\mknormrange{#1}}
+
 
 \DeclareCiteCommand{\cite}[\mkoutercitedelims]
   {\usebibmacro{prenote}}
@@ -33,14 +38,12 @@
   {\multicitedelim}
   {\usebibmacro{postnote}}
 
-\usepackage[para]{footmisc}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
-\usepackage{silence}
-\WarningFilter{biblatex}{Patching footnotes failed}
 \usepackage{pdfpages}
 \usepackage{xltabular}
 \usepackage{booktabs}
 \usepackage{caption}
 \usepackage{changepage}
 \setlength{\parskip}{6pt}
+\usepackage{textgreek}

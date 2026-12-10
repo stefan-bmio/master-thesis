@@ -8,9 +8,11 @@
 %%
 
 \chapter{Technische Möglichkeiten der Endgeräte}
-Die CueLens-App wird für die Betriebssysteme Android und iOS entwickelt. Als Endgeräte für die Teilnahme an der Studie kommen Smartphones, Tablets und internetfähige PCs infrage. Die Anforderungen unterscheiden sich vor allem danach, ob nur der Studienprototyp mit eingebundenen Reizbildern und festen Labels oder zusätzlich eine KI-gestützte Erkennung selbst aufgenommener Alltagsbilder ausgeführt wird.
+
+Die CueLens-App wird für die Betriebssysteme Android und iOS entwickelt. Als Endgeräte für die Teilnahme an der Wirksamkeitsstudie kommen Smartphones, Tablets und internetfähige PCs infrage. Die Anforderungen unterscheiden sich vor allem danach, ob nur der Studienprototyp mit eingebundenen Reizbildern und festen Labels oder zusätzlich eine KI-gestützte Erkennung selbst aufgenommener Alltagsbilder ausgeführt wird.
 
 \section{Grundfunktionen des Studienprototyps}
+
 Die grundlegende Funktionalität der App stellt moderate Anforderungen an die Endgeräte. Bilddarstellungen im Vollbild und Buttons mit Grafik oder Text sind auf allen gängigen Smartphones möglich. Auch die gängigen Displaygrößen sind für den vorgesehenen Zweck akzeptabel. Tablets sind mindestens genauso gut geeignet wie Smartphones.
 
 Die Downloadgrößen des Android-Packages (APK) und des iOS-Archivs (IPA) betragen jeweils circa 50 MB, wenn nur die Grundfunktionen der App enthalten sind. Der Payload aller 20 Übertragungen von Selbstberichten beträgt insgesamt weniger als 200 KB. Info-Nachrichten und Formulare bestehen aus JSON und Text. Wissenschaftliche Selbstberichte enthalten im Wesentlichen UUID, Craving-Wert und App-Version. Bilder werden nicht übertragen. Eine mobile Datenverbindung reicht technisch aus, für Installation und größere Dokumentdownloads wird dennoch WLAN empfohlen.
@@ -18,6 +20,7 @@ Die Downloadgrößen des Android-Packages (APK) und des iOS-Archivs (IPA) betrag
 Der lokale Persistenzbedarf ist ebenfalls gering. Die App speichert den Studienfortschritt, den nächsten erlaubten Startzeitpunkt und die zufällig erzeugte Reihenfolge der Cue-Matching-Auf\-gaben. Diese Datenstruktur besteht aus wenigen Ganzzahlen, Zeitstempeln und einer kommagetrennten Indexliste.
 
 \section{KI-Funktionalität}
+
 Das KI-Feature stellt deutlich höhere Ansprüche an Rechen- und Speicherkapazität. Vortrainierte Classifier-Modelle sind mehrere hundert MB groß und erhöhen die App-Downloadgröße entsprechend erhöhen. Mit dem Modell MobileCLIP S2 dauerte die Klassifizierung eines Bildes in einem Test ungefähr fünf Sekunden auf einem Preis-Leistungs-Smartphone. Es wurden 750~GB Arbeitsspeicher beansprucht, und die Präzision blieb unter den Erwartungen. Ein eigens für diesen Zweck trainiertes Modell würde alle diese Werte verbessern.
 
 In Bezug auf die Android-Version sind die Anforderung des KI-Features ebenfalls moderat. Es wird in jedem Fall LiteRT und somit mindestens das SDK-Level 23 benötigt \cite{google_litert_android_2026}. Die produktive CueLens-App verwendet als minimale Plattform Android 7.0 beziehungsweise API-Level 24. Sie wird gegen das aktuelle Android-SDK 36 kompiliert und auf dieses Ziel-SDK ausgerichtet. Mit dieser Untergrenze stehen die für die Implementierung benötigten Sicherheits- und Hintergrundmechanismen zur Verfügung, insbesondere Android Keystore, AES-GCM, DataStore und WorkManager. Ältere Android-Geräte können die App nicht installieren.
@@ -25,6 +28,7 @@ In Bezug auf die Android-Version sind die Anforderung des KI-Features ebenfalls 
 Das Deployment Target der Apple-Anwendung liegt bei iOS beziehungsweise iPadOS 17.0. Die Implementierung wurde so angelegt, dass dasselbe App-Target sowohl auf iPhone als auch auf iPad betrieben werden kann.
 
 \section{Lokaler Speicher und Gerätesicherheit}
+
 Das App-Token wird mit einem 256-Bit-AES-Schlüssel im GCM-Modus verschlüsselt. Dieser Schlüssel wird über den Android Keystore verwaltet. Die Funktion steht auf allen unterstützten Geräten grundsätzlich zur Verfügung, kann aber durch Herstellerimplementierung, Gerätezustand oder eine beschädigte Schlüsseldatenbank beeinträchtigt werden. Kann der Schlüssel nicht mehr geladen werden oder schlägt die Authentizitätsprüfung fehl, verwendet die App das Token nicht und erfordert einen Supportvorgang.
 
 Fortschritt, nächste Freigabezeit, Aufgabenreihenfolge, ausstehender Craving-Wert und Abrechnungscode werden in privaten App-Einstellungen gespeichert. Der benötigte Speicherplatz ist im Verhältnis zu Bildern und Programmbibliotheken vernachlässigbar. Die Android-Sicherung und die allgemeine Datenextraktion sind deaktiviert, damit diese Werte nicht in reguläre Geräte- oder Cloudbackups aufgenommen werden.
@@ -38,6 +42,7 @@ Eine periodische WorkManager-Aufgabe prüft, ob neue Info-Nachrichten vorliegen.
 Erinnerungen an die nächste Studiensituation werden als einmalige, eindeutige Aufgaben über WorkManager geplant. Auch diese Aufgaben sind nicht sekundengenau. Die App prüft beim Ausführen erneut die gespeicherte Freigabezeit. Wird ein Worker zu früh gestartet, wird er für die verbleibende Zeit neu eingeplant. Damit kann eine Erinnerung verspätet, aber nicht vor Ablauf der Sperrzeit angezeigt werden.
 
 \section{Anforderungen des KI-Prototyps}
+
 Der getrennte KI-Prototyp verwendet ebenfalls mindestens Android-API Level 24. Die TFLite-Modelle werden als unkomprimierte Assets eingebunden, damit sie direkt speicherabgebildet werden können.
 
 Die Vorverarbeitung benötigt genügend Arbeitsspeicher, um ein ausgewähltes Bild zu decodieren, zu orientieren, quadratisch zuzuschneiden und auf 224 mal 224 RGB-Pixel zu skalieren. Hinzu kommen Modellgewichte, Interpreter und Zwischenaktivierungen. Die meisten gängigen Smartphones erfüllen diese Anforderung.

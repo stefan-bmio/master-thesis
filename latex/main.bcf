@@ -100,7 +100,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>maxcitenames</bcf:key>
-      <bcf:value>3</bcf:value>
+      <bcf:value>2</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>maxsortnames</bcf:key>
@@ -172,7 +172,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>sortingtemplatename</bcf:key>
-      <bcf:value>none</bcf:value>
+      <bcf:value>nyt</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>sortsets</bcf:key>
@@ -320,10 +320,6 @@
       <bcf:key>labeldatespec</bcf:key>
       <bcf:value order="1" type="field">date</bcf:value>
       <bcf:value order="2" type="field">year</bcf:value>
-      <bcf:value order="3" type="field">eventdate</bcf:value>
-      <bcf:value order="4" type="field">origdate</bcf:value>
-      <bcf:value order="5" type="field">urldate</bcf:value>
-      <bcf:value order="6" type="string">nodate</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>maxalphanames</bcf:key>
@@ -335,7 +331,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>maxcitenames</bcf:key>
-      <bcf:value>3</bcf:value>
+      <bcf:value>2</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>maxsortnames</bcf:key>
@@ -387,13 +383,6 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>skipbiblist</bcf:key>
-<<<<<<< HEAD
-      <bcf:value>0</bcf:value>
-    </bcf:option>
-    <bcf:option type="singlevalued">
-      <bcf:key>skiplab</bcf:key>
-=======
->>>>>>> app-auswertung-einseitig
       <bcf:value>0</bcf:value>
     </bcf:option>
     <bcf:option type="singlevalued">
@@ -2402,130 +2391,87 @@
   <!-- SECTION 0 -->
   <bcf:bibdata section="0">
     <bcf:datasource type="file" datatype="bibtex" glob="false">bhtThesis.bib</bcf:datasource>
-    <bcf:datasource type="file" datatype="bibtex" glob="false">revision/kapitel1_sources.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
-<<<<<<< HEAD
-    <bcf:citekey order="1" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
-    <bcf:citekey order="2" intorder="1">bmg_rauchen_2026</bcf:citekey>
-    <bcf:citekey order="3" intorder="1">olk_esa_tabak_2026</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">who_tobacco_cessation_guideline_2024</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">bmg_gesund_bleiben_praevention_2025</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">gba_tabakentwoehnung_2025</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">baecke_gkv_bonusprogramme_2026</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="9" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="11" intorder="1">addiction_research_center_qsu</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">who_tobacco_cessation_guideline_2024</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="17" intorder="1">dougan_ar_smoking_cessation_2025</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">cohen_power_2013</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">giner_sorolla_power_2024</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">weinfurt_clinically_meaningful_2019</bcf:citekey>
-    <bcf:citekey order="22" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="22" intorder="2">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="22" intorder="3">dougan_ar_smoking_cessation_2025</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">ho_diffusion_2020</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">rombach_latent_diffusion_2022</bcf:citekey>
-    <bcf:citekey order="25" intorder="1">james_islr_2021</bcf:citekey>
-    <bcf:citekey order="26" intorder="1">pan_transfer_learning_2010</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">howard_mobilenetv3_2019</bcf:citekey>
-    <bcf:citekey order="27" intorder="2">tan_efficientnet_2019</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">manning_ir_2008</bcf:citekey>
-    <bcf:citekey order="28" intorder="2">james_islr_2021</bcf:citekey>
-    <bcf:citekey order="29" intorder="1">who_tobacco_cessation_guideline_2024</bcf:citekey>
-    <bcf:citekey order="30" intorder="1">bsi_tr03161_mobile_2024</bcf:citekey>
-    <bcf:citekey order="31" intorder="1">james_islr_2021</bcf:citekey>
-    <bcf:citekey order="32" intorder="1">manning_ir_2008</bcf:citekey>
-    <bcf:citekey order="33" intorder="1">bsi_tr03161_mobile_2024</bcf:citekey>
+    <bcf:citekey order="1" intorder="1">haririModulatingEmotionalResponses2000</bcf:citekey>
+    <bcf:citekey order="2" intorder="1">drenckhahnBenninghoffDrenckhahnAnatomie2026</bcf:citekey>
+    <bcf:citekey order="3" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">olk_esa_tabak_2026</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">BFS2024Raucheranteil</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">addiction_research_center_qsu</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">harrer2021meta</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">cavannaPrecuneusReviewIts2006</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">BfArM-DiGA-Tabak</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">dougan_ar_smoking_cessation_2025</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">cohen_power_2013</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">giner_sorolla_2024</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">weinfurt_clinically_meaningful_2019</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">ho_diffusion_2020</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">rombach_latent_diffusion_2022</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">pan_transfer_learning_2010</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">howard_mobilenetv3_2019</bcf:citekey>
+    <bcf:citekey order="19" intorder="2">tan_efficientnet_2019</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">zhengPicturesLibrarySmoking2020</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">prolific</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">prolificVerificationOnboardingGuide2026</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">testable</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">prolific_researcher_terms</bcf:citekey>
+    <bcf:citekey order="24" intorder="2">testable_processing_data</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">dpma-register</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">ige-swissreg</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">euipo-esearch-plus</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">wipo-patentscope</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">google-play</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">dhs-suchthilfeverzeichnis</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">infodrog-suchtindex</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">parker2024press2protocol</bcf:citekey>
+    <bcf:citekey order="32" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
+    <bcf:citekey order="32" intorder="3">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
+    <bcf:citekey order="33" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
     <bcf:citekey order="34" intorder="1">google_litert_android_2026</bcf:citekey>
     <bcf:citekey order="35" intorder="1">bsi_tr03161_mobile_2024</bcf:citekey>
     <bcf:citekey order="35" intorder="2">bsi_tr03161_web_2024</bcf:citekey>
     <bcf:citekey order="35" intorder="3">bsi_tr03161_backend_2024</bcf:citekey>
-    <bcf:citekey order="36" intorder="1">bsi_tr03161_mobile_2024</bcf:citekey>
-    <bcf:citekey order="37" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="37" intorder="2">weinfurt_clinically_meaningful_2019</bcf:citekey>
-    <bcf:citekey order="38" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="39" intorder="1">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="39" intorder="2">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
-    <bcf:citekey order="40" intorder="1">parker2024press2protocol</bcf:citekey>
-    <bcf:citekey order="40" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="40" intorder="3">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
-    <bcf:citekey order="41" intorder="1">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="42" intorder="1">bruhnEstimatingSitePerformance2019</bcf:citekey>
-    <bcf:citekey order="42" intorder="2">parker2024press2protocol</bcf:citekey>
-    <bcf:citekey order="43" intorder="1">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
-    <bcf:citekey order="43" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="44" intorder="1">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
-    <bcf:citekey order="44" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="45" intorder="1">cohen_power_2013</bcf:citekey>
-    <bcf:citekey order="45" intorder="2">giner_sorolla_power_2024</bcf:citekey>
-=======
-    <bcf:citekey order="1" intorder="1">haririModulatingEmotionalResponses2000</bcf:citekey>
-    <bcf:citekey order="2" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="3" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">olk_esa_tabak_2026</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">BFS2024Raucheranteil</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">dougan_ar_smoking_cessation_2025</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">effertz_viarisio_kosten_rauchens_2015</bcf:citekey>
-    <bcf:citekey order="9" intorder="1">bmg_rauchen_2026</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">who_tobacco_cessation_guideline_2024</bcf:citekey>
-    <bcf:citekey order="11" intorder="1">gba_tabakentwoehnung_2025</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">baecke_gkv_bonusprogramme_2026</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">addiction_research_center_qsu</bcf:citekey>
-    <bcf:citekey order="17" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">pericot_valverde_vr_smoking_cessation_2019</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">dougan_ar_smoking_cessation_2025</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">cohen_power_2013</bcf:citekey>
-    <bcf:citekey order="22" intorder="1">giner_sorolla_power_2024</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">weinfurt_clinically_meaningful_2019</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">ho_diffusion_2020</bcf:citekey>
-    <bcf:citekey order="25" intorder="1">rombach_latent_diffusion_2022</bcf:citekey>
-    <bcf:citekey order="26" intorder="1">pan_transfer_learning_2010</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">howard_mobilenetv3_2019</bcf:citekey>
-    <bcf:citekey order="27" intorder="2">tan_efficientnet_2019</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">zhengPicturesLibrarySmoking2020</bcf:citekey>
-    <bcf:citekey order="29" intorder="1">prolificVerificationOnboardingGuide2026</bcf:citekey>
-    <bcf:citekey order="30" intorder="1">prolific_researcher_terms</bcf:citekey>
-    <bcf:citekey order="30" intorder="2">testable_processing_data</bcf:citekey>
-    <bcf:citekey order="31" intorder="1">parker2024press2protocol</bcf:citekey>
-    <bcf:citekey order="31" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="31" intorder="3">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
-    <bcf:citekey order="32" intorder="1">anastasiRecruitmentRetentionClinical2024</bcf:citekey>
-    <bcf:citekey order="32" intorder="2">klompstraChallengesStrategiesEffective2025</bcf:citekey>
-    <bcf:citekey order="33" intorder="1">google_litert_android_2026</bcf:citekey>
-    <bcf:citekey order="34" intorder="1">bsi_tr03161_mobile_2024</bcf:citekey>
-    <bcf:citekey order="34" intorder="2">bsi_tr03161_web_2024</bcf:citekey>
-    <bcf:citekey order="34" intorder="3">bsi_tr03161_backend_2024</bcf:citekey>
-    <bcf:citekey order="35" intorder="1">james_islr_2021</bcf:citekey>
     <bcf:citekey order="36" intorder="1">deng2009imagenet</bcf:citekey>
     <bcf:citekey order="37" intorder="1">tabibnia_cuelabeling_2026</bcf:citekey>
->>>>>>> app-auswertung-einseitig
   </bcf:section>
   <!-- SORTING TEMPLATES -->
-  <bcf:sortingtemplate name="none">
+  <bcf:sortingtemplate name="nyt">
     <bcf:sort order="1">
-      <bcf:sortitem order="1">citeorder</bcf:sortitem>
+      <bcf:sortitem order="1">presort</bcf:sortitem>
     </bcf:sort>
-    <bcf:sort order="2">
-      <bcf:sortitem order="1">intciteorder</bcf:sortitem>
+    <bcf:sort order="2" final="1">
+      <bcf:sortitem order="1">sortkey</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="3">
+      <bcf:sortitem order="1">sortname</bcf:sortitem>
+      <bcf:sortitem order="2">author</bcf:sortitem>
+      <bcf:sortitem order="3">editor</bcf:sortitem>
+      <bcf:sortitem order="4">translator</bcf:sortitem>
+      <bcf:sortitem order="5">sorttitle</bcf:sortitem>
+      <bcf:sortitem order="6">title</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="4">
+      <bcf:sortitem order="1">sortyear</bcf:sortitem>
+      <bcf:sortitem order="2">year</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="5">
+      <bcf:sortitem order="1">sorttitle</bcf:sortitem>
+      <bcf:sortitem order="2">title</bcf:sortitem>
+    </bcf:sort>
+    <bcf:sort order="6">
+      <bcf:sortitem order="1">volume</bcf:sortitem>
+      <bcf:sortitem literal="1" order="2">0</bcf:sortitem>
     </bcf:sort>
   </bcf:sortingtemplate>
   <!-- DATALISTS -->
   <bcf:datalist section="0"
-                name="none/global//global/global/global"
+                name="nyt/global//global/global/global"
                 type="entry"
-                sortingtemplatename="none"
+                sortingtemplatename="nyt"
                 sortingnamekeytemplatename="global"
                 labelprefix=""
                 uniquenametemplatename="global"

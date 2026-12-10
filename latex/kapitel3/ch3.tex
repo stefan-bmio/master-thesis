@@ -14,19 +14,23 @@ In der Android-App können Bilddateien oder Aufnahmen der Smartphone-Kamera verw
 
 Der Laborstudie kann eine für die Klassifikation nutzbare Datenstruktur entnommen werden. Ein Auslöserreiz wird mit zwei möglichen Antworten kombiniert, die je nach Testbedingung entweder wiederum Bilder oder kurze Texte sein können. Das lässt sich das als Relation zwischen Bild, Bedingung, Antwort und Distraktor modellieren. Ein Bild kann beispielsweise die Kategorie \enquote{Rauch}, das Label \enquote{paffen}, einen Distraktor wie \enquote{Packung} und die Bedingung \enquote{Cue Labeling} enthalten.
 
-Bei der Klassifikation durch ein statistisches Modell wird eine Kategorie vorhergesagt, etwa ob ein Bild eine Zigarette, Rauch, ein Feuerzeug oder keinen relevanten Reiz enthält \cite{james_islr_2021}. Die Anzahlen der korrekt erkannten Klassen (True Positives, TP) und der korrekt nicht klassifizierten Eingaben (True Negatives, TN) sowie deren zahlenmäßige Verhältnisse zueinander werden als Sensitivität oder Recall, Präzision, Spezifität und F1-Score zur Bestimmung der Genauigkeit eines Classifiers ermittelt. Diese Werte helfen bei der Nutzenbewertung einer KI für einen konkreten Zweck. In der CueLens-App kann ein falsch positiver Treffer dazu führen, dass ein Rauchreiz oder Label angeboten wird, obwohl das Bild keinen relevanten Reiz enthält. Das kann irritieren und die Akzeptanz senken. Ein falsch negativer Treffer verhindert dagegen eine mögliche Intervention. 
+Bei der Klassifikation durch ein statistisches Modell wird eine Kategorie vorhergesagt, etwa ob ein Bild eine Zigarette, Rauch, ein Feuerzeug oder keinen relevanten Reiz enthält. Die Anzahlen der korrekt erkannten Klassen (True Positives, TP) und der korrekt nicht klassifizierten Eingaben (True Negatives, TN) sowie deren zahlenmäßige Verhältnisse zueinander werden als Sensitivität oder Recall, Präzision, Spezifität und F1-Score zur Bestimmung der Genauigkeit eines Classifiers ermittelt. Diese Werte helfen bei der Nutzenbewertung einer KI für einen konkreten Zweck. In der CueLens-App kann ein falsch positiver Treffer (False Positive, FP) dazu führen, dass ein Rauchreiz oder Label angeboten wird, obwohl das Bild keinen relevanten Reiz enthält. Das kann irritieren und die Akzeptanz beeinträchtigen. Ein falsch negativer Treffer (False Negative, FN) verhindert dagegen eine mögliche Intervention. 
 
 Für eine Reizklasse gilt:
-\[
-\begin{aligned}
+
+\begin{align}
 	\text{Sensitivität / Recall}\quad R &= \frac{TP}{TP+FN},\\[5pt]
 	\text{Spezifität}\quad S &= \frac{TN}{TN+FP},\\[5pt]
 	\text{Präzision}\quad P &= \frac{TP}{TP+FP},\\[5pt]
-	\text{Accuracy}\quad A &= \frac{TP+TN}{TP+TN+FP+FN},\\[5pt]
-	F_1 &= \frac{2PR}{P+R}
-     = \frac{2TP}{2TP+FP+FN}.
-\end{aligned}
-\]
+	\text{Accuracy}\quad A &= \frac{TP+TN}{TP+TN+FP+FN},
+\end{align}
+\vfill
+\pagebreak
+
+\begin{align}
+	F_1 &= \frac{2PR}{P+R} \notag \\[5pt]
+	    &= \frac{2TP}{2TP+FP+FN}.
+\end{align}
 
 Entscheidungen können zusätzlich in einer Konfusionsmatrix intuitiv dargestellt werden. 
 
@@ -48,7 +52,7 @@ Die ML-Kit-Baseline verwendet das allgemeine Standardmodell zur Bildklassifizier
 
 \section{MobileNetV3Small mit Transfer Learning}
 
-Das Modell MobileNetV3Small verwendet einen auf ImageNet\cite{deng2009imagenet} vortrainierten Backbone ohne ursprünglichen Klassifikationskopf. Nach Datenaugmentation und Skalierung folgen globales Average Pooling, eine Dropout-Schicht mit einer Rate von 0,2 und eine Softmax-Ausgabe für die sechs CueLens-Klassen. Zunächst bleibt der Backbone eingefroren, während der neue Klassifikationskopf mit Adam und einer Lernrate von \(10^{-3}\) trainiert wird. Dafür sind höchstens zwanzig Epochs vorgesehen. Early Stopping beobachtet den Validierungsverlust mit einer Geduld von fünf Epochs und stellt die besten Gewichte wieder her.
+Das Modell MobileNetV3Small verwendet einen auf ImageNet \cite{deng2009imagenet} trainierten Backbone ohne ursprünglichen Klassifikationskopf. Nach Datenaugmentation und Skalierung folgen globales Average Pooling, eine Dropout-Schicht mit einer Rate von 0,2 und eine Softmax-Ausgabe für die sechs CueLens-Klassen. Zunächst bleibt der Backbone eingefroren, während der neue Klassifikationskopf mit Adam und einer Lernrate von \(10^{-3}\) trainiert wird. Dafür sind höchstens zwanzig Epochs vorgesehen. Early Stopping beobachtet den Validierungsverlust mit einer Geduld von fünf Epochs und stellt die besten Gewichte wieder her.
 
 In einer zweiten Phase werden die letzten 25 Schichten des Backbones freigegeben. Das Fine-Tuning verwendet eine reduzierte Lernrate von \(10^{-5}\) und höchstens fünfzehn weitere Epochs. Dieses zweistufige Verfahren schützt die vortrainierten Merkmale zunächst vor großen Gradienten und erlaubt anschließend eine begrenzte Anpassung an die Rauchreizklassen.
 
