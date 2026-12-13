@@ -1,0 +1,81 @@
+<mxfile host="Electron">
+  <diagram name="03 Studienabschluss mit Abrechnung" id="abschluss">
+    <mxGraphModel dx="1862" dy="1736" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1860" pageHeight="590" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane0" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#173451;swimlaneFillColor=#EDF3F8;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Teilnehmende" vertex="1">
+          <mxGeometry height="530" width="300" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="lane0" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#173451;fontColor=#173451;fontSize=18;" value="Code per E-Mail&#xa;bestätigen" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="lane0" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=ellipse;fillColor=#FFFFFF;strokeColor=#173451;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="132" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="dot" parent="end" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=ellipse;fillColor=#173451;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="22" width="22" x="7" y="7" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#173451;swimlaneFillColor=#F8FAFC;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Android-&#xa;Benutzeroberfläche" vertex="1">
+          <mxGeometry height="530" width="300" x="330" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="lane1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#173451;fontColor=#173451;fontSize=18;" value="Abrechnungscode&#xa;anzeigen" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#173451;swimlaneFillColor=#EDF3F8;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="App-Geschäftslogik" vertex="1">
+          <mxGeometry height="530" width="300" x="630" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="lane2" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#173451;fontColor=#173451;fontSize=18;" value="Code separat&#xa;bestätigen" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#006F69;swimlaneFillColor=#F6FBFA;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Lokale Speicherung&#xa;und WorkManager" vertex="1">
+          <mxGeometry height="530" width="300" x="930" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n0" parent="lane3" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#006F69;fontColor=#173451;fontSize=18;" value="Abrechnungscode&#xa;lokal speichern" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#006F69;swimlaneFillColor=#ECF6F4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="PHP-Backend" vertex="1">
+          <mxGeometry height="530" width="300" x="1230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="B" parent="lane4" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=ellipse;fillColor=#006F69;strokeColor=none;fontColor=#FFFFFF;fontSize=20;fontStyle=1;" value="B" vertex="1">
+          <mxGeometry height="44" width="44" x="128" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="lane5" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#006F69;swimlaneFillColor=#F6FBFA;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Datenbanken" vertex="1">
+          <mxGeometry height="530" width="300" x="1530" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="lane5" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#006F69;fontColor=#173451;fontSize=18;" value="Bestätigungszeitpunkt&#xa;speichern" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#D9E5ED;strokeColor=none;fontSize=22;fontStyle=1;fontColor=#173451;" value="03    Studienabschluss mit Abrechnung" vertex="1">
+          <mxGeometry height="48" width="1800" x="30" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="eBn0" edge="1" parent="1" source="B" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="n0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en0n1" edge="1" parent="1" source="n0" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en1n2" edge="1" parent="1" source="n1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="n2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="en2n3" edge="1" parent="1" source="n2" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" target="n3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1680" y="445" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="en3n4" edge="1" parent="1" source="n3" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="en4end" edge="1" parent="1" source="n4" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

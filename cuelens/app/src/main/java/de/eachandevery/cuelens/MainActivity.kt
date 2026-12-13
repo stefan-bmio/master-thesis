@@ -115,7 +115,6 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
@@ -632,6 +631,11 @@ private fun CravingSubmissionScreen(
             textAlign = TextAlign.Center
         )
         Spacer(modifier = Modifier.height(24.dp))
+        Text(
+            text = craving.toString(),
+            color = Color.Black,
+            style = MaterialTheme.typography.headlineMedium
+        )
         Slider(
             value = craving.toFloat(),
             onValueChange = { craving = it.roundToInt() },

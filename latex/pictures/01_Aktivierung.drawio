@@ -1,0 +1,76 @@
+<mxfile host="Electron">
+  <diagram name="01 Aktivierung" id="aktivierung">
+    <mxGraphModel dx="3365" dy="2994" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1860" pageHeight="460" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lane0" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#173451;swimlaneFillColor=#EDF3F8;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Teilnehmende" vertex="1">
+          <mxGeometry height="400" width="300" x="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="start" parent="lane0" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=ellipse;strokeColor=none;fillColor=#173451;" value="" vertex="1">
+          <mxGeometry height="26" width="26" x="137" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="n0" parent="lane0" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#173451;fontColor=#173451;fontSize=18;" value="Registrierung per&#xa;E-Mail bestätigen" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#173451;swimlaneFillColor=#F8FAFC;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Android-&#xa;Benutzeroberfläche" vertex="1">
+          <mxGeometry height="400" width="300" x="330" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" parent="lane1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#173451;fontColor=#173451;fontSize=18;" value="App öffnen und&#xa;E-Mail eingeben" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#173451;swimlaneFillColor=#EDF3F8;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="App-Geschäftslogik" vertex="1">
+          <mxGeometry height="400" width="300" x="630" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" parent="lane2" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#173451;fontColor=#173451;fontSize=18;" value="Aktivierung&#xa;anfordern" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="A" parent="lane2" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=ellipse;fillColor=#006F69;strokeColor=none;fontColor=#FFFFFF;fontSize=20;fontStyle=1;" value="A" vertex="1">
+          <mxGeometry height="44" width="44" x="128" y="318" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#006F69;swimlaneFillColor=#F6FBFA;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Hintergrundprozesse" vertex="1">
+          <mxGeometry height="400" width="300" x="930" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" parent="lane3" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#006F69;fontColor=#173451;fontSize=18;" value="App-Token lokal&#xa;speichern" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#006F69;swimlaneFillColor=#ECF6F4;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="PHP-Backend" vertex="1">
+          <mxGeometry height="400" width="300" x="1230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" parent="lane4" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#006F69;fontColor=#173451;fontSize=18;" value="Registrierung und&#xa;Einwilligung prüfen" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="191" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" parent="lane4" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;rounded=1;arcSize=40;fillColor=#FFFFFF;strokeWidth=2;strokeColor=#006F69;fontColor=#173451;fontSize=18;" value="App-Token erzeugen" vertex="1">
+          <mxGeometry height="78" width="252" x="24" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="lane5" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;shape=swimlane;horizontal=1;startSize=84;fillColor=#006F69;swimlaneFillColor=#F6FBFA;strokeColor=#FFFFFF;fontColor=#FFFFFF;fontSize=21;fontStyle=1;collapsible=0;recursiveResize=0;" value="Datenbanken" vertex="1">
+          <mxGeometry height="400" width="300" x="1530" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="fontFamily=Helvetica;whiteSpace=wrap;html=0;align=center;verticalAlign=middle;fillColor=#D9E5ED;strokeColor=none;fontSize=22;fontStyle=1;fontColor=#173451;" value="01    Aktivierung" vertex="1">
+          <mxGeometry height="48" width="1800" x="30" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="start" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n0" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="n1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="n2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n2" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="n3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n3" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="n4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n4" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="n5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n5" style="edgeStyle=none;endArrow=block;endFill=1;endSize=8;strokeWidth=2;strokeColor=#304E67;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="A">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

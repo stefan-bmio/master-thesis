@@ -9,9 +9,36 @@
 
 \chapter{Appentwicklung}
 
-Die Quelltexte der Apps sind durch den KI-Coding-Agent Codex von OpenAI generiert. Quelltexte sind Kotlin-Code für die Android-App, Swift-Code für die iOS-App und LaTeX-Code für das vorliegende Dokument. Deklarative App-Konfi\-gu\-ra\-tionen in HTML und JSON für Übersetzungen und Farbschemen wurden ebenfalls generiert. Anforderungen an Quelltexte sind in Markdown-Dateien festgehalten. Die Datei \texttt{CODEX-IMPLEMENTATION.md} für die Implementierung der Hauptanwendung ist durch ein webbasiertes KI-Modell von OpenAI (ChatGPT) generiert und befindet sich im Anhang \ref{codex-implementation.md}. Diese Datei und die Rückmeldungen des Coding-Agents in der Markdown-Datei \texttt{ASSUMPTIONS.md}, die sich im Anhang \ref{assumptions.md} befindet, dienten als Grundlage für die Codex-Prompts, die während der iterativen Entwicklung verfasst wurden. 
+Die folgenden Aspekte wurden bei der Gestaltung der App besonders berücksichtigt, um für eine positive Nutzungserfahrung zu sorgen.
 
-Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wieder wird das Prinzip der Datensparsamkeit angewandt, damit der Schutzbedarf übersichtlich und klein bleibt. Das verschlüsselte Übertragungsprotokoll HTTPS schützt die Integrität und Vertraulichkeit der Daten. Vorhersehbare Fehlerfälle verdienen zusätzliche Aufmerksamkeit. Zum Beispiel können ungefilterte Fehlermeldungen zu Datenlecks führen. Durch kryptographische Techniken wird die ungewollte Rückverfolgbarkeit der für den Within-Subject-Ansatz erforderlichen Pseudonyme erschwert. Der Verlust der Daten wird durch Backups, die ebenfalls verschüsselt aufbewahrt werden, verhindert. Ein zusätzlicher Schutzfaktor ist bei Backups die räumliche Trennung vom Ort der Datenherkunft.
+\begin{tabularx}{\textwidth} {
+  >{\raggedright\arraybackslash}p{3cm}
+  >{\raggedright\arraybackslash}X }
+Verständliche Benutzerführung & schrittweise Erklärungen und Beispiele, \newline
+			      klare Gliederung und einfache Orientierung innerhalb der App, \newline
+			      kontrastreiche Hervorhebungen, \newline
+			      sichtbarer Bearbeitungsfortschritt, \newline
+			      keine Vorkenntnisse erforderlich \newline
+			      Nutzbarkeit auf Displays verschiedener Größen \\
+			      \noalign{\vskip 5pt}
+			      \hline
+			      \noalign{\vskip 5pt}
+Selbständige Nutzung & Bearbeitung der Aufgaben ohne Unterstützung möglich, \newline
+		     Zeitplan und Bearbeitungstempo individuell \newline
+		     Erinnerungen und Zeitvorgaben als Orientierungshilfen \\
+			      \noalign{\vskip 5pt}
+			      \hline
+			      \noalign{\vskip 5pt}
+Technische Unterstützung & Support per E-Mail \newline
+			 anonymes Feedback \newline
+			 bebilderte Installationsanleitung \\
+\end{tabularx}
+
+Außerdem wird die Abhängigkeit von einer Internetverbindung minimiert. Bei der Installation der App werden alle benötigten Mediendateien heruntergeladen, und Selbstberichte können auch zeitversetzt übermittelt werden.
+
+Die Quelltexte der Apps sind durch den KI-Coding-Agent Codex von OpenAI generiert. Quelltexte sind Kotlin-Code für die Android-App und Swift-Code für die iOS-App. Deklarative App-Konfi\-gu\-ra\-tionen in HTML und JSON für Übersetzungen und Farbschemen wurden ebenfalls generiert. Anforderungen an Quelltexte sind in Markdown-Dateien festgehalten. Die Datei \texttt{} für die Implementierung der Hauptanwendung ist durch ein webbasiertes KI-Modell von OpenAI (ChatGPT) generiert und befindet sich im Anhang \ref{codex-implementation.md}. Diese Datei und die Rückmeldungen des Coding-Agents in der Markdown-Datei \texttt{ASSUMPTIONS.md}, die sich im Anhang \ref{assumptions.md} befindet, dienten als Grundlage für die Codex-Prompts, die während der iterativen Entwicklung verfasst wurden. 
+
+Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wieder wird das Prinzip der Datensparsamkeit angewandt, damit der Schutzbedarf übersichtlich und klein bleibt. Das verschlüsselte Übertragungsprotokoll HTTPS schützt die Integrität und Vertraulichkeit der Daten. Vorhersehbare Fehlerfälle verdienen zusätzliche Aufmerksamkeit. Zum Beispiel können ungefilterte Fehlermeldungen zu Datenlecks führen. Durch hashbasierte Authentisierungscodes mit SHA-256 (HMAC-SHA-256) werden aus App-Tokens und einem geheimen Schlüssel die für den Within-Subject-Ansatz erforderlichen Pseudonyme erzeugt. Dadurch wird selbst bei einem Datenleck eine unerwünschte Identifizierung der Teilnehmenden durch Dritte erschwert. Der Verlust der Daten wird durch Backups, die ebenfalls verschüsselt aufbewahrt werden, verhindert. Ein zusätzlicher Schutzfaktor ist bei Backups die räumliche Trennung vom Datenbankserver.
 
 Die Struktur des Softwaresystems orientiert sich an den Prüfaspekten der BSI TR-03161 für mobile Anwendungen, Web-Anwendungen und Hintergrundsysteme \cite{bsi_tr03161_mobile_2024,bsi_tr03161_web_2024,bsi_tr03161_backend_2024}. Die Richtlinie dient als Checkliste, um Datensparsamkeit, Eingabevalidierung, Transportabsicherung, Speichersicherheit, Fehlerbehandlung und den Umgang mit Drittanbieterbibliotheken nachvollziehbar zu dokumentieren.
 
@@ -43,7 +70,7 @@ Das Anmeldeformular \texttt{index-de.php} beziehungsweise \texttt{index-en.php} 
 
 Die Werte \texttt{studyinfo} und \texttt{dataprot} für die Einwilligungen in Studieninformation und Datenschutzerklärung werden ebenfalls in der Tabelle \texttt{register} persistiert. Damit ist technisch nachvollziehbar, dass die Anmeldung nur nach aktiver Bestätigung beider Dokumente verarbeitet wurde.
 
-Der Registrierungsendpunkt verwendet zusätzlich ein CSRF-Token, das als verstecktes Formularfeld ausgegeben und bei POST-Anfragen geprüft wird. Nach erfolgreichem Versand der Bestä\-ti\-gungs-E-Mail wird das Token erneuert, sodass derselbe Formular-POST nicht ohne erneutes Laden der Seite wiederverwendet werden kann. Rückmeldungen werden mit \texttt{htmlspecialchars} ausgegeben, um schädliche Interpretation von HTML aus Eingaben zu verhindern.
+Der API-Endpunkt für Registrierungen verwendet zusätzlich ein CSRF-Token, das als verstecktes Formularfeld ausgegeben und bei POST-Anfragen geprüft wird. Nach erfolgreichem Versand der Bestä\-ti\-gungs-E-Mail wird das Token erneuert, sodass derselbe Formular-POST nicht ohne erneutes Laden der Seite wiederverwendet werden kann. Aus den Rückmeldungen wird HTML-Syntax herausgefiltert, um schädliche Interpretation von HTML aus Eingaben zu verhindern.
 
 Die Registrierung wird über ein Double-Opt-In abgesichert. Das Formular in \texttt{index-de.php} beziehungsweise \texttt{index-en.php} ein 256-Bit-Token und speichert einen SHA-256-Hash davon in der Datenbank. Anschließend wird eine E-Mail mit dem Klartext-Token im URL-Parameter eines Bestätigungslinks an die angegebene E-Mail-Adresse versendet. Für den Mailversand wird PHPMailer mit einem SMTP-Zugang des Do\-main-Post\-fachs verwendet. Betreff und Nachrichtentext sind serverseitig vorgegeben, damit das Formular nicht als Mailversender verwendet werden kann. Die SMTP-Zugangsdaten liegen wie die MySQL-Zugangsdaten in Konfigurationsdateien im geschützten Verzeichnis \texttt{config}.
 
@@ -57,13 +84,13 @@ Unit-Tests und Tests auf einem Emulator prüfen unter anderem Controllerzuständ
 
 \section{Backup}
 
-Der Zugriff auf die MySQL-Instanzen bei United Domains ist nur aus dem Webspace heraus möglich. Externe Software wie das MySQL-Kommandozeilenpro\-gramm können nicht verwendet werden, um ein automatisiertes Backup einzurichten. Dabei handelt es sich um ein sinnvolles Sicherheitsfeature, das auch nicht durch einen PHP-Endpoint umgangen werden sollte.
+Der Zugriff auf die MySQL-Instanzen bei United Domains ist nur aus dem Webspace heraus möglich. Externe Software wie das MySQL-Kommandozeilenpro\-gramm können nicht verwendet werden, um ein automatisiertes Backup einzurichten. Dabei handelt es sich um ein sinnvolles Sicherheitsfeature, das auch nicht durch einen API-Endpoint umgangen werden sollte.
 
 Für manuelle Backups steht PHPMyAdmin zur Verfügung. Bis zum Abschluss der Wirksamkeitsstudie wird damit wöchentlich manuell ein Backup durchgeführt. Die SQL-Skripte, die dabei für jede Datenbanktabelle entstehen, werden mit AES-256 verschlüsselt als ZIP-Datei bei Infomaniak abgelegt. 
 
 \section{Infofeed und mehrsprachige Nachrichten}
 
-Der Nachrichtenendpunkt liefert alle Datensätze aus \texttt{messages} sortiert nach Erstellungszeitpunkt und ID. Jede Nachricht besitzt einen deutschen und einen englischen Text. Die App wählt die aktuell eingestellte Sprache und speichert IDs dauerhaft ausgeblendeter Nachrichten.
+Der API-Endpunkt für Nachrichten liefert alle Datensätze aus \texttt{messages} sortiert nach Erstellungszeitpunkt und ID. Jede Nachricht besitzt einen deutschen und einen englischen Text. Die App wählt die aktuell eingestellte Sprache und speichert IDs dauerhaft ausgeblendeter Nachrichten.
 
 Zusätzlich speichert die App IDs bereits bekannter Nachrichten für die Benachrichtigungslogik. Eine periodische WorkManager-Aufgabe ruft den vollständigen Feed ab, filtert bekannte und dauerhaft ausgeblendete IDs und erzeugt höchstens eine allgemeine Benachrichtigung, wenn neue Inhalte vorhanden sind. Danach markiert sie alle erhaltenen IDs lokal als bekannt. Netzwerkfehler und Serverfehler ab 500 führen zu einem Retry.
 
@@ -80,7 +107,7 @@ Jeder Backend-Request erhält eine zufällige Request-ID, die als HTTP-Header zu
 Auch HTTP-Clientfehler zwischen 400 und 499 können datensparsam protokolliert werden. Es werden werden Statuscode, Komponente und Request-ID gespeichert, aber nicht der Request-Payload. Die geschützte Fehlerdatenbank kann bei Serverausnahmen außerdem Exception-Texte enthalten.
 
 \section{Deployment und Verteilung}
-Der produktive Build verwendet die Application-ID \path{de.eachandevery.cuelens}. Endpunkte, Datenschutzerklärungs-URLs und Sperrzeiten werden im Build festgelegt. Die finale APK auf der Studienwebseite als \texttt{cuelens.apk} ausgeliefert.
+Der produktive Build verwendet die Application-ID \path{de.eachandevery.cuelens}. API-End\-punkte, Datenschutzerklärungs-URLs und Sperrzeiten werden im Build festgelegt. Die finale APK auf der Studienwebseite als \texttt{cuelens.apk} ausgeliefert.
 
 Die Webseite enthält eine sprachneutrale Auswahlseite sowie deutsche und englische Installationsanleitungen mit Screenshots. Nach erfolgreichem Double-Opt-In verweist die Bestätigungsseite direkt auf die Installationsanleitung.
 
