@@ -1,0 +1,2702 @@
+[
+  {
+    "asset_path": "evalset/ashtray/ashtray_0431.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "bc2edbe54bfbf733f10e663fa53d65eab9cb4ee9b2923c03ddbad41d784137cc"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0116.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "22cfaf523258af6a4801119ab78602f37d547f2c70f4ba96d7b3906bf24464b5"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0095.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "e2cfa7b4defd1c9bad05a7d079e45e3076ed293a6cbeeea257174a9392f01040"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0435.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "3b6c0a6095db6e77083e1e570d923450773bf862968422555c26ab63614deb95"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0158.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "0131e4b0a8f12c889f74ee58aa54699a7831bda3897deebadb2bad7691bf97fe"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0119.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "265ea98072777db2063d2be47cd52062b8836795c876f85b556bdb4300ea0b31"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0439.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "c034f8450528ae3c8034895b7bb98addc8e45c26f1c407f225c6fcccc968e2ce"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0476.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "b185a2e9010775a07a33dc647cad5ca26be8b212c6fa1b889967c125ff77e8b3"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0290.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "9a1ef589d26ea140d59411d4ede76e2ab8cc591750d973f8978c9919ed99feed"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0010.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "acc875394737359988b980bf31b4fb0748d4d4b0400c54fb9de9eb65c6003870"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0154.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "36e332567c8a3c66c410bb277e51f652f996d061c92e67ba68eb32a72f59bb9e"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0481.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "da4eece2a8a287674c68b559e36671d36deb0c89727a26ff8af05fbad247cba0"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0061.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "c35cec465350fc22a93d82b29db8b5303d32769056f1cb03beee902816c0eccc"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0430.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "2528b72c221b955f7f0c21ceccd68a54fa610b77621cca7b0d072f9d75745947"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0334.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "4afa0e1cb519a75e0cb2f370f594dd532c829c4d34f72a4c6db6127cd73e0497"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0408.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "4feeef556867702984ecf06e38237834c18967184b4b2c2808f9f0414d2eff21"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0496.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "b3f1ac2706b8b046b8fe6d9ed154d0c1112927cb93fb4a737874c94a1b367021"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0269.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "a9318b691765edc60d8276421dacbc950db9b7d70d5f4e6b17e2b2ae30755329"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0323.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "37e5ba2db69aaf0346462a4986caf2808d0abf9e8df0c52850131bbacf726d9d"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0003.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "5503c0b20ce0ca260abcf1a98a81417973afbafa9d36a9d59864ae4ff574409a"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0195.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "e8bc8cea34800725b3ab03a5b75244f9908ebbb4f16d6c3094da5c561e66cdc3"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0257.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "e4f7d13bc3f22dff2c5815368c06b10bb4c6f9c98901509d84a37b0415fa8896"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0245.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "0ab47518d4b932270ff77622719cf2cffdbc3c07b0f9b643313ea756e8750625"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0448.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "663a506cb2209c13f434f1460128e4bd780cf3835335bc2fed2cb3debd8e331f"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0237.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "1b5b14790d0298079099c2cc31c30ad20009c040e427c5bb2f4e133241d048ae"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0022.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "9b35d8d8f4ce25aea522b37613e9c6dd7126616040fb0f30553860e6e7ef9787"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0128.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "8fa45ab008faa28d9e4e00acdbf9ab7414c03e17e2634f6ec63a2fc279cee3f1"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0489.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "f3845d71fc8e315bf4d2a9f381701192bfd1f7ccf9184a65655452eec234d9a0"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0259.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "ae4a6d0849ad0d061b899591334716abc0fc42711931d5dc23ad2ee71235fa38"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0224.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "a3651c9492eef04f698018b7250dc047aceffb1d4d8b779b656874e0dbd1f752"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0414.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "04a3fa0c6f3cd4b214b83c00c89a99d7fe12b70f3f75dfebbe3806cb42fd5905"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0311.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "c27532d85c765ee7751b9d46d2a0b223d0cf621864966657fcfb637e507354bb"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0193.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "87c1877f51cf28351381559c1e398a99971c2e234cc4373edc72e594f6ec1a20"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0049.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "442e544fa6c2232494a402821bc2682c9a6af92a5ed4b9c4e7bf41a696eb6fc5"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0354.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "6a421c0870db613ee6a93b232611f9880adea85fec7fcb7cfc61a92e10f102d8"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0035.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "8b595d7eb9e678cc06a2b41aeaed817ee081f522b92f64448a0979851da40e4c"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0175.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "9a015eb415828a232a0c8ac919781d6f39ea3e231c21382f716049efd4df165c"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0219.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "2c4be88541989ad06c16bc48ffc2748671463adb947da395489f71a0a41a0073"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0055.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "751c4287acabf2d6ae1e1b3990fb5e2acd2541545a9e36e4fba9bbfb03e0460c"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0288.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "9de4c2deaac27a02b161b8a837c75ba9e91bd284b4cace155ace8f675e535ba7"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0424.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "382f42ef2b015cec3fe4c5acaf7988508fb7934d3fdfc02ad46e7ba240330125"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0444.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "b21a70a524994ea0e0f56057e999db8f719a2e0bfe14040303e3a222c227b6a9"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0204.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "56497e16968a9575f3628ed2dbd972807894b76c01e74a570961cea3e2f9bb49"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0192.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "e4969b859c4b408d9e5ea51ee95d1e5530b731c3e43163e7e5a6670e57b2f803"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0004.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "ab48e10d1002b2bdc533518c30a32a355ec3936ff18671cd8a7df1f127572165"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0091.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "2b5783f85a6b9da2449413df4572440719682b33596380395100515d4435c958"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0160.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "b6192fe77dad6fee0d30471523a775d0e0c07ea45414607fa4d7acce3b3c6ac6"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0006.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "d00d3bc7417e2c924b86931ffd33d2f55ada810c9be90c4231b58a71c6876a25"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0271.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "8119dcdfc4ac4fb621f645816eff90a3818325f7cd779e72c458af8d05d4d1af"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0320.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "5bfe343e22858383adca2e0b6beb48a8bd53e3230f599197ed8a72303e629ebc"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0045.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "98ad5a3b80795007560c9a73b0388f75161f68a1b1d92b107fd1762baf6c0644"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0356.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "7c3ce1c8704acb528f9a93b13662699373bca2e6c370a4214250f43ef5875e5c"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0097.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "89585dedddf7dd13d6093fb49f2d0f22e982196e6953c1ce734ec650ec2f30bd"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0359.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "068a61c8a295bfb6839d4167c04c4ba132ca0f2549b5af6b08626dc0ef56a8cd"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0085.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "056f2be6b5f704876907f6fa21f14cd110c52bad02810a48b1c427e76d92041e"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0372.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "316d0f30f270253c6a320ca2b0063b0b42a0801609761805d1d18028c611ef6b"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0437.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "af28538fef193f721635dcdac6b65a59ebda646e8f433badd4383a2701c45b94"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0207.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "732240652b9d3ff8465117af4d09d4e52f3ffab7a8337a7a03a1bf9a77cf3141"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0275.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "489d1f8612be9d0c6371cfc6e7ec44250123a29f5b6f3164831d429ad8c2ebc7"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0494.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "1d846e984f9ca98f289816a242126c3a99fba17684a2b4c8dc52636f8c5660c2"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0384.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "6239a79c98161134ece962f80532b8d59f9857cbd36439352f77c5c400facb56"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0056.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "cea1758191c1d5a6c5d723e29f7e776a9084526a21cdb2a9cd04d84bbb73883a"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0470.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "104440f447bf3a1e17dc7e332c8071c961a5f15449fdfefd727975148e95a5c7"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0427.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "a3259f27c38d5358306ddaae4bec2358e758b0e41190534a86922042f41bd0ac"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0471.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "b1ca0855e3ec5a31bac3f83eaf9396bfc3101194def0f8186e3aa706ed160428"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0120.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "1a441e357cdb1ea036039d50b1adb5e46fb3a8c569d2a3ff158f572318713543"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0038.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "f2cd342364da8594412ee4cc079e0895ddb6291b640bde275e1bb2f8c84a15c3"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0227.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "0ec184ddeb123de8460185018cddd7cc2f365d9a153b5862751ed7d5f79f0b22"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0161.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "0add3b94f9cab3b9b663e7adb21c51dd9efc6290c3cb260cb945bee3b5640e7e"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0088.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "9766bdc06af49bf5651756726378a72bf09ea0b8af4e75f61b0003acca743872"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0143.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "6699af681556d441c3798570b786f4777d271e1bc8640642db6c7686e7997dab"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0310.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "d74ae981ef253157104a5d40c6f86458272a60e7f9855600627c006893eb89ba"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0170.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "e74d2ad6f7616f94e0b6e6c26963190baa3a173aad27f6b2abf98f4c08e5b870"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0300.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "3c0d0a1d80372886157a746fe3f340269f1072accb6f01edcea7b1cc892c76e3"
+  },
+  {
+    "asset_path": "evalset/ashtray/ashtray_0460.png",
+    "label": "ashtray",
+    "technical_label": "ashtray",
+    "sha256": "3d5bc9bca1551ddb2d308d968dc6b19393ceeefffea1095130e902fba570a4ac"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0431.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "dc5b7ed6d3589f4724dacac6bba60ee49155e095d128e7f427b8930f635d311d"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0116.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "6362d3861b1970414e77bbccd287da31da0912a56d53add2cad8dcebf11ef1a4"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0095.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "ae19b83ddb64202dcfbacebaea6cf593cab6d5d3ac12d5a4a0030a48c8a05cd9"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0435.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "8835c3f51071fdbd37f9bf71cdec8a718e6751fe8d92920c3fa611737b261644"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0158.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "d0cebcbd849745581e533a6c59b3d2fb0b89ca5622ff9898732a835387ef2e86"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0119.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "39b2b85237416d1ae4836006b3f70dee31f7877ecd57c31b22e0a92fe1f220c3"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0439.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "16c663a1da1bc4b63249c214edfdf6c16ef1d64e873d8f1387d45a16c3855735"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0476.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "255fc5020202396b475ad0497c9de96ee62fd974b5aedd1c9f17ead3ca831906"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0290.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "331ccc728af81573bb14a677d79fc43cb710adfaf0d35070dc4901cc505e03d3"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0010.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "8870b393504d0e03aa852a2d71eb80e8cab7d6928a5fa0a30ff75268c0a5bbd7"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0154.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "6bfc3d0789d485385e220a48317b04da25154db18e21c46695c45af73ddbe145"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0481.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "23f03e3ed9d8a4ace1cf6607b787daccb5e8d0ad83999c265f2ec5697c7ac86b"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0061.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "256e13742927d1d28e3c1a12bd6c3faa828bb90fa98ff047ae7e818f3714eea1"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0430.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "509d3bb496143cdcf6013fbbd9f7794d496aec5341732ebdfd4e5c6c9692a975"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0334.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "7909930562eba352325f08d375c6d7054ea6a0e7301370e75aff34dc1dc8c27e"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0408.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "3e73d48a9013ade7f2e482a422915bc0a5d025d6ef1354ac86143938c94c49df"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0496.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "eecd0609de650141a07141edac5846c25643b22a6da50198d152f409b9ff3f96"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0269.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "56e23baa1aac1c1a0e3cae86bdc0b6d2b255a273271bcf8a8c81559beb174693"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0323.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "3e1f1df0453a596472c509275f098b6d6691bb968134235d4bd1b236fc9f3a36"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0003.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "59c75eb59b530361976b886bd24e39000b82255d150e06a9c8e63bd42f21cdcb"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0195.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "01fd15c9e65264a4edefda899d9e55eed1f33555807538a434638205e5e79a97"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0257.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "a1709f6f596197aef001380fe9833a6496f6a3fc5762794d3eed8af18c37fe05"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0245.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "bee87156f1d3a2d8923b256ee31817f67cee24874d2bd8b6192e17bee1984a19"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0448.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "d6efa8850b88f6704db587fe507b37f5d0acac9d0fdffe8e0afd8138df710b8b"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0237.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "e5df5ecea0ff5de2fbfeafed3eab9a14cd7e0d7cfdbe78c1a6a3392cce6461e6"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0022.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "f00abf4f2947603c55a5ede1a3ed862e65c358230a593c0e079716ce0be0f45b"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0128.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "f183da12bb74c1babb5c25dad7ad7ebfdf21f8aef18edc353dccc76fb8823987"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0489.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "7092b10d2663d5c1a1ee626193209bd9e478194af0f3be78b1a777d306180547"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0259.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "3bddcf457e7fecb0eb48842c38013965a7c0931f21ac98f7ab779f43384df966"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0224.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "c002a919500a807e5aaa0841815bdd205a9b2f939544efe09b525efa11276747"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0414.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "b1ccaeab436a8847b811c41976eea2fba842332939fb1a6ce21ce386d612a087"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0311.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "9f42c5d38d1acaae2f4651d8afc4aadbe0afd9bdb857f42fe96dc12e1ef16cfb"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0193.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "429ce800cd19e8960129c4d90ec715b071293e7c019e2399a1aa9cec7e3920c0"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0049.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "efde746df87481d05cf1669a5c0402cd3c2b2765ce1b383955e99f8feccc3c22"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0354.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "b8e187ba003adb911260204eab34ba08476a6ec57a1fe9919ad0c201f0dd345b"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0035.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "a1aa877969aa093562cb655a3b2d7cd6c9c7b064f497bab6f431540cfed573d3"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0175.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "de6a2456a62eb5dec11a4b5575ead9b789bac83fcd166a063684838a0636612d"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0219.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "fbe756b00440e833ed78ac887b212fb01e7e21ce72b78787015c6e43b725e13b"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0055.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "d4e610068385d3c059cca580ae3fe5904aea2249d37ce6abad5c82156c37b371"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0288.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "7a70081d0e7966847762ec7e1b993a404e96b557a84546cb5d0b32d9978d9829"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0424.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "baf5fbf2a1a14b90ef8198c41ce24e6e2e93595583135bbf36b68b7c6eb18b25"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0444.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "8a156c4e00191e0c99d69b10ec94787203e254133bbd3a60614970d707ad610a"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0204.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "f2bf60bb5ac2d8c5cbe55df5c579549cf7a450015113aac574c42068b1be8c78"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0192.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "1667019e9402570313345e7a60b1f1ac9424a88c9b560b470e3103c9ee28b6bc"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0004.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "ee2c8ed90f74fa88c55819c590292212955d707d8d7243e10012230733b7fdc2"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0091.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "a58dfe45630de4d3fd81648021ecb4f2ebf5c2a83c43f6c92142ec27c74d3611"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0160.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "0538d480f0d02128a7b289d02f9baa1dcd204704cf81f5ea887cbe2d424923c1"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0006.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "52c9ac39a42f88fcda218789cdc75aba02ce001bb7ca3ce5ba96ecf5dd28e4f6"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0271.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "0f2db5ecf70c221f9ee5ed362c5ccdeba045ab9d1270b5d1c2daf9e3b228cf59"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0320.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "fdecdbe106505984d5e9b501a1510495f26290d953af6b5e9e3f9945d3a0f134"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0045.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "a88c4ed4dc209a56cb89d3b0b248165b78a7c39addf9ff8b5e5c1f855084d1e2"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0356.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "16b5f51aa06cae47d20aa3a4f512a6c1e023397e5c113ee1a3456a484d83a2b1"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0097.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "7c5e16c1fc4ea0100b6359a641dd88feccb02fb5d51055be032817856b0abf42"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0359.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "72651ac9cbc879965f6edf301eda0ceb880cd15e0b8e5f0a82dff0109254e058"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0085.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "738e3c25f2dc2133e11045daf72d9f513e6bcdbec9dbbe9b93bddcaa559530f6"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0372.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "f23bb1c75b98040624b29cc3d9ec1ea9a0b45630ae1776581ffd7132ebada182"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0437.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "44cb5db23fdc570d3af01e41248904b9f8a57544cda67d4d27015d8eadadf7d1"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0207.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "62223eb2ffa67cb154f313d704db22d9796a1aef438c0e9b89e8a14c2fc8177d"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0275.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "5d81c2db6e562a5c2de5a378dfc542b0fe6b5a8ecff94308d96ae5ff26c43a0c"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0494.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "88e474a2c9b3f0a476599454080b71d78dd70ca895b1a2a288abe651d7f995a0"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0384.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "6091c9634f910190c88b6c0a2106d2b91045c5ad2fdfbb0771df8d4668802ddd"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0056.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "4b474df05c1887efd9cc445fe4a984fc5e861d9a726d356faed03e2666d63f19"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0470.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "4fffbd8c0123b62f51f17491c020bcdcccf613ec4e3cc96ecc9729a17d58f864"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0427.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "295e29dc507f520ce93a391128c5ddab11dd3a4f4220d1df9d54ff29dc7280e7"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0471.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "8bcb159cb83a70846aa20fce4c5fe9f771a53409b847724b2793ed93ba5dd170"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0120.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "06298f23d6c57e06bf48ad4473f7d4442cf8a7d62e717cadbd9ecf085d99c0da"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0038.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "6e31603e67b7c81a4d08c2fe715e520053ed844fed95c7c6afb3a67ebf795873"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0227.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "b2a7f4319c888bb2bd4b5457c517f34bf7c8ce0b6b5be492d960d7315217d7ff"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0161.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "734cea419cfb82171a6506355758e91bdc4a332fd5d6f568bae1c04f7d613e21"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0088.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "868da3adb50035b583e640df40aaf76e40478c821e1c02a685afafb2f91c53b2"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0143.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "dd093a69daff5ae075ec43924d4d673665702612217fbf4565cbf7b00766ec68"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0310.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "5cd8805b383c1d6d0226b372bc64ab46404cb46a4657de9fed0316c831bd62c5"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0170.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "cdf1e49f560915c9ea486069bbed0c0e49d281668d21f999ca31430db402af9e"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0300.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "f215267bdc3432a33a4f7e7004196f60c7a4ec80972e9a6dd5634318e2e87e26"
+  },
+  {
+    "asset_path": "evalset/cigarette/cigarette_0460.png",
+    "label": "cigarette",
+    "technical_label": "cigarette",
+    "sha256": "95af09bb89d55c20fe6ca1b731357f6c487efd4c73da494da922277f244802a1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0431.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "b30d790b68c56e77e42f1df2955ec4050a34c7a7a8b99ef250b79073006591e9"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0116.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "de80403af78af693dbe4fd65a10765b20574f218583df2908c5a67fc1b12150a"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0095.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "5ffe2ce000149e2979db25ec7b8b13e9785119e1f147556b552785496e2be5c1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0435.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "62ac007e1a2fb6525fd89b66ba13745e63fc1a825f7aa918000feefb5b4a6150"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0158.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "c26e72762b1582a93d96d1cddc102b5b362b39723f67183014579e7add0b71e1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0119.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "aac35a35ba1b8ae2eb1c21c2a1c02234dc60dc4c6ea1441209aea017a8f7a02d"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0439.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "9339864261f24329d18d11219503ff5da0b673891814a22faf6aa60455b3f952"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0476.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "361edc9bc3e349684cede0ed3d2d8df23528ac9479ef29c104d76b2fd9b7fa6a"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0290.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "32e21fa709b88d12afd20ebc9d8f0ca1872cb6e6b3779629cd7acef0c3516e9b"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0010.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "ad96f5f994eba68e4f5c0b2e54a194785e97d938dfd6b33f213c7240957576c1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0154.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "5ee859d2bc73d287bc01c5a888a2b2b61e6b1f9347dfa1efd65b552db679d54a"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0481.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "8a81fbb0e814b538c88830a3ce1c46b3a922ddc636960a0620062640f6e6c612"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0061.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "64c50e292ed51419810c2ffd6274974cdaa0e4e6b5b5cc452c349dc52944e040"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0430.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "df19f03076b9a23b18d517cf19ce63e77ea024995cfd2bb955f236830b555d31"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0334.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "0b49533cd177c701c2229019cb16d09a55422801f3bf9af38d2fdafa29969bd1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0408.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "91eb8be4909a4fe415bf1d7046fb86a5c345ed641a1a06b4b5e61702f3e9a8c7"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0496.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "d85d8eddbf4af89cbb8ec08948eae3ffc379c55d08fac2a90a79e7e111370d34"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0269.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "d18e4bfcdff22439429323b184f74adf4dc119b4c1a1edd88656db8a715ecc8d"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0323.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "93d3f39b6cace4f8f6b5dd97c8f1f45fbff572661bb5506e3670ed4c9034627b"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0003.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "b1d3090b2516b06ce34ee1871392fb13737fe47ef0a0696a04bbbac4605eaed1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0195.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "339ff46a2ed0c611c2341909bc8fae3c9861002d60123c41bb9bd21421b87134"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0257.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "848a8b35a458f4decead0449a0534ef4d011dd0990d749fd3229cf5d24cefea0"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0245.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "23a2307e842977db86a010cbc316ecb59921b473c3b63a118e2e5c2a34568850"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0448.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "0e416378fc534e1c2a3bf39736b305f01cfce93e100781dd226259ffa1abd637"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0237.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "deab526d640cf998f3648e135aeb2336ddf731f58e61e1d0f2e52cb6a43b3153"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0022.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "2628ea91fea89bd13df9b710d872e1f7d1abe4e9ec673f671059e567e0e65ef9"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0128.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "afa12d97f09e4ba556b57fe656757a74739394072c1fc72ede0ae163575d0aa7"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0489.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "bbda73304b53d4f5e31a1d971c5ce735cfea0a514801d5787d78d07b6561d140"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0259.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "cff79ca6b257d5f1743792afa5039028cb039f25c3ee129257547cfe6a0870d7"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0224.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "27c4d6447b4820fcd98f1a507869db722387d8774409e858b9a95e977fef60a3"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0414.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "27b527c8442d33b8a61071eabfba40b77ebcac2f0755d0b28303bb5f6a8822e7"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0311.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "5edd9837f2a743d52f859b28b1730652627f86ade16b8c973208692c2bbf6163"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0193.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "b6dbd3eba6977c8eb773aba5bf53a48dd66ff0ec36f13f7ac41f49caef1d8934"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0049.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "66dd7d145c1f1ea33b1f21e0fc5f29e576c00f5fde10a62d327ddb2c05b807b6"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0354.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "967cbea6572ea745cf300d9d76d96fbb7a4da5a8ffa07b4efb3518afbb9e511b"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0035.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "b151e0d203f2b109225075abff13bb2d266d69f14b03dab7851219d420d92bcb"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0175.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "4b8ee8aac039eaa1f21596d274a5a5e769c47a80672e6a19471a895cf67135af"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0219.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "84721c5506578f9571e6874064501f0fbb861aad4326eeb2dd5f124a6d8d45bb"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0055.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "6256d7063930c7a922c66f654248918f05eaa1b3f683edd2a800ed16c912f2f5"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0288.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "980e049bb8a56dac4c24b4c01aa019fe4099396210c9e270db252226923cfba1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0424.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "bbdd0a358f1f22aee6f3069f8507ad4044bd4e0d474b441eaeffc89a04ce395b"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0444.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "19e3e11fd41ce44335970a065c393471873428132e91a574963829dd2c29dd7f"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0204.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "1adc1e8f8812a615a70faa92436593960c7004addd33b208928d094591dae5df"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0192.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "37546a57e90773a29288a1447fe58692e57acf6f33c8c53f31c84bb68a134db0"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0004.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "aaf3eebfb2c48446424f9722d78f3b3a4ba6261c9c60c72c05b8d576d1304ea1"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0091.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "147e624a25e69d17b424a5026d5153cbee9e5459e2b614638fad5d3a9732c590"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0160.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "b7fb62d42a7f12899cb03db420325b2d71d44c45b12f6dce5f2c75455d9b1f78"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0006.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "241f24569236974aa0d93ed93a3ad7457e40565f7b775b38dbcfd4bba07559b4"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0271.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "c6db5ef3b5a85f4b0d2195fca65d49511cf4376ae4de6081948d95ebe7e4b838"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0320.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "49682db75e9537819c6522e2e65823268c31688f72d3620c0e0caa07baffdf9d"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0045.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "108e9d38e0acd1186aa11581b88b0f27ae716a5b9bd727895321d72f593daeaf"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0356.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "7c1d9e5e2b4126d25b9fd56d43d9f48f736195ffc95766589b10667195e19e65"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0097.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "545b231f425f3370ae80231089156e80dd69bf67379c643fc4260ae02d1ab54d"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0359.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "148aacfd1374ec1e576c8c5c61bb1515031b21b5aefdbdaeeb8355ef80f7b29b"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0085.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "6fe44c33e43b23f3139be04fb5bec32b3103684312342ca6ca2f1ca5a47a7bff"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0372.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "d76a52ab31fc55ac00e6e0bf455579fa9306d574b3575470c5f4d721731c8dbb"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0437.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "27ed323ff523dce3e265263d17719057c83fc23406910f9eef4c09d030bed4be"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0207.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "5c903098e663b5c53250beaac697812f24bc2e0a5e1df2ad1fe83a49decf1865"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0275.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "310ac385ea1ebceda9e07ef1167829792b6f3df80f94dcb3a1c21e0ecf5f911a"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0494.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "59149f25d1561e1b08fe538b70a3e8d16de22e7e3375765fce6edbeb1e52dd5f"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0384.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "c3258152dd595278b10e7c441594f181a4012374f7d2df5c780cc353e8a7751d"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0056.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "ae4fdfee24830bc8d3654314cbe1fe2d3cb338a672a8a3f8a4587d60783fe57c"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0470.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "93cf325ca9f825202a8870350a958db7e1fcbf60a95b2b6cd8f4f672f9a9e620"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0427.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "8ca455d487bdc852c52cbfa64c5f7aec6cf62584fdd62e380d4fbacf4ac737a7"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0471.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "e800c32f1a8bff3a30b4ac57dd4c3c65cb8d7c2a92407ca1faf9c289a09597db"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0120.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "0c749db819789ff6b6b8d5187470d5fae6699101b92ba87aa26f51942029b03f"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0038.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "2336e0fe9d49bae779d4c99c67ea09590563eb25757961630403a538d2b696b2"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0227.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "09ee2c4f0c8d311c0130b19ff4f64159be54597a884dcd1ce00c33e0fa8eb06d"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0161.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "c5efe3975f94c95c63a54d94794484580d6ad597c034ef15c315f77104b8744b"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0088.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "442ada77a895d562cdf4adfc8b152efef0459605e9dd8a65edccd11860f79585"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0143.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "bb355866c87ec0541a3b80954ec5ac731581c0f47c1e15b29272356ce693553e"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0310.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "e22c18b7250a4fb8f469ee8501f4ad83066b93ec576d0495b1a4b1b21bd95d76"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0170.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "3effc6dab44b795cfc465a7420d70b9d763475e08fbc1c68b6d4e70d8ff149c5"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0300.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "ec313d9df41d8d56be63db26cb4116fa953a484f1275efced7534dc044174810"
+  },
+  {
+    "asset_path": "evalset/cigarette_pack/cigarette_pack_0460.png",
+    "label": "cigarette pack",
+    "technical_label": "cigarette_pack",
+    "sha256": "fe08dacaa294d9f792df7c5b57eb53fe7491bd374a4b049fc28ac2bae7378c6a"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0431.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "f0b08fe00cfb2dcc2383e5d9ad97ef61765db212f4f3f05e5c2169d000e26320"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0116.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "e7b402a510df150340639a382442ef9ea7172a924c06ed662db3af5bf06c117c"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0095.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "ad835ffb7e00e0b518d55ea898856fa1be5f1ef8de8a0bfcb90b1b423a3ca86c"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0435.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "3527babf12d00164dc985179d355a5a2c087b98031f734d06b4768a7ec1940b9"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0158.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "100ce8e32f2ff434d3ca0291dee0cb2711d7a952236fc2e61dc65638054748e5"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0119.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "542426f6c4e4b2a6ad64eb9ef272afbf7bedaf5a6304cace501185bffaa4010a"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0439.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "57f0057f4127079a467bb5e600a8ff7ee275ce7cd801079716a6533ac9802fe5"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0476.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "c6ac4ab64bd1915add41a25af1b867c860ae8040debd0546c08462b94bf31a60"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0290.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "1017065cae56c66a81a6fc53ba400b3b7ef126cfca8449c52d956a1ef31400c7"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0010.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "2a4b69e3ba8d0d7f19370b7b3873901d335e652d2e6474d94eb91fabf2a6ea47"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0154.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "afbaf3aceb987f1127b124877d7a72dea90dc534ce53e79e12722d487f2e011b"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0481.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "cedfd4a36c9a5e4ff0b5c3637352afefefa49d57c22cc27f3f01442bfe320b0b"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0061.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "269072466c6286e378c0894c3e442b59f8a5fb3d644c39402cb9111f90147533"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0430.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "8a5404c8bd863aeeb2c181b9dc6b08d2378b4ea1f693483f99952f1df74dfa56"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0334.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "35f428115b78c2a66fcb65891d6d6c6696a661751e67ed0a78624e920fe3434c"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0408.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "082ac4f4af8a37103d2c0e5e7364e60dbaad831860db5b9c5e8d3fad4194b429"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0496.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "1c42908f2f59f073b4b1240b98f865ee251aa16b3e58cfce5ab741f4b560e3da"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0269.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "130a2aa6f5df584cfab54d72bde52a90317cb8bf57ffd512e4c21827437364c3"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0323.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "ebca83d32b629b9f2f52a465053f0f5ce43b778aa92ad6919be290110dc01feb"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0003.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "fa0e53b7b9698fd63cf124d5baf5df58d572a3b60520e535de7ec10b545c21a8"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0195.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "caf92c331fe1ff3fcd826574c1e6f666347f1d9d16a5d347494cc3b6029ef5ac"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0257.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "99b9eb0e16b8633e26de5fb92759c3213f7d730267028245b18b9368fdab429d"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0245.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "886c41b2c1012e3f3da4cbafe64347b0743ca9ace88c00c745a62bbb6795ef62"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0448.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "f02d9b9a0582d32cf2488625a87fa10ae78023754eb0b2d757f1f137d0bef2cc"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0237.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "71e9a4bb96d8ab05bdd520674ebc7b0e3ad97a0e0773b1980491d10bae022de1"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0022.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "166db921864caa5cd30a71a763faebc99511fc152f3c0979d91fdc7a8a116a64"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0128.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "d0008f909ce454d92b3d4e73f5fd546fd44a33eeba781b47c5ee67423a3e16a1"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0489.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "cd3ca89618f5f0cc945b5f67c90d40319572ea35e2770f39405a0e9d7be39414"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0259.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "195a141311223f313c6e5370555369f5884d4f4848f21dc01cbfd29749d05044"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0224.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "14022bd614424bc5f1a5e267b9992b8f37f7ee706043583925ca611625d8524a"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0414.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "f3d5fd4c2556b837439cf778efbb09f91d70abd54b5d376785127bc669038726"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0311.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "cca920239aeecc7a83e54458093fba711d5a46b661c0d51cce81009c720b1796"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0193.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "ba04598a443ffa6f42718825edb089a39e53cfd8465c8c2e2d443888f44c8ffc"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0049.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "6bae99a9f6324b1caa82a6f021c6511639546d5938c4e1aae0be295d7d4910ae"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0354.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "2291c9ee64b0d39b3dc3cc2834865f18d497974c832871430a2add9a6175595d"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0035.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "fb526e3bfbc7cd2eca2299b428d655a609dc6c6d147acf5b06b45cc207ab4105"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0175.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "f79c13bbc527471a32af125786443e10e77e4d44871f295916c849198a37801c"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0219.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "128bc8e3beb79947c653ffa2e29124cb1ecbe78d5ed1f118a75c42358dac64cd"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0055.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "2b1a5ea49f4323ea5ec2f5e15756c0cd6dcb6f946c32b07556d9ba89676e8b4c"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0288.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "41f402a634f3df19fefb5854dc2fb835270a9eedeb4f98a5a7771f36d997d4cc"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0424.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "144cd37c1813f30825dd481728ce30e23d84de95b1db5e9dedc7699840d1ca87"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0444.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "c9fac82bcd3bfa5fcadc9455a346f62ad96e8f303153fc33cedbc2186b9ac6f1"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0204.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "08e755a022bcb29a94476f11baa99206308c6e66749da2a47553cda3290f99f1"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0192.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "bf64fbd87e39d7a27622aac95863017868563de2ca0c2d1b411ae669322d493f"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0004.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "579804394172470d26ada6e3ec8a61d6a8ecd074b78fe5b662f3d69b53134b46"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0091.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "6a0d7c370f858234a02e8072fc239a3887c584654bfcb4dca84fc25be65876f4"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0160.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "88c91748b599fab2fcacf80a9fd93a116a900e72450f91800eeacc154574c4eb"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0006.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "f68afd606d08715b9b3ad6ca7d0b7f18ad809d147d0005c96f19120c040a5fc5"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0271.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "16354f3102230916957ffce4585736f427a6eb893b25a7892235ea36dc5895c0"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0320.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "2ed3dc1ffd3bdce26e2864496ca2f069d93e3e25d2547c46d7c5d605e7a9c2eb"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0045.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "50806e85ccb19e8300236bc53a7847ef627736b4bdbb6874d7279955b59b6761"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0356.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "f5679776ab0ea8aaa028db05e4d1302872c95aeb0965c6c565d197c34e2a36e1"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0097.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "ce09506b781b314c648aaae44450490fac8d1ab43813e07ebf6a955f26f3cb62"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0359.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "38c1ca173dd6b51f421fc58c6d5e60219aa7f58bd811218a23975a418b5d0e6a"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0085.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "a18cdaa94c72e84533fe798eebfc0e815e592bf22ff7e5d04b2de64dca954de9"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0372.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "138c3ec4cdb31469b9d6aba54d518e6e7dae1366cbe748fa4c25ed634aca0c72"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0437.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "c7f2e1c06d16fc8c56edda9e94703fbcb8c3994de639dffdebfe46134a42b68b"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0207.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "b9e5bd9936f4f252a80ab3d563abd1c3b5c3f7b9579645f34e3c8443595cb3c9"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0275.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "4aef7dd51de4e53d06113d618bc1e6bf9397f49a076c33e955cb59845a83b002"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0494.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "d97db22142fb051691d04e8599353bc976cae1db3d07adee963cbc1477d341a2"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0384.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "9ca556708edaf4cfdf167d380ac57d6257ae72b53736a22caaf529550bd88980"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0056.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "62ecce4bfb613f1708822bc112bc8db0071e81867576d21926fce4714e7ea516"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0470.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "c7764c66eb6758cafb83b79cc6f71198daa99ffa6e133d8208218c4468114737"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0427.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "3332131e47aaf0398fed789d48db64d540ca705313d53255f721c377ade27585"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0471.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "8acc435e9045e53d8bb27f2b9a41b46a1f00ff4aff045c7cf928922820226454"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0120.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "c4f37c0185fb95db55a697709220f67279afe1a1b8dbd5faea775a9db7124996"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0038.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "640e30b7b3b91194068507501b552ff9a9e6ac5c8c34ad61ee5d9ab97a0c537a"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0227.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "847f44286f36e968063b492f3fd2fb02eb16f520108cde43d7f61c222e184155"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0161.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "e2a4e12a1121beefb3f86a8451b41d5755969b6c98cc75b43f73f0e15d6eeb52"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0088.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "0783c77e3f0e883ca8b106877acae3f46243bf723942e70f271ff5e49dd95a54"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0143.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "0e4d48a0ac1889ec1f390a852166d64949bf5115a25e16357b88fb752d25199a"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0310.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "dda0d56b1a1196fa4a3f6af1d85751565238dd7d69b3a724b2c91fcd334ba200"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0170.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "14395fd23c8ba6d608944d7d77e2119d93c186d428f954b2a7bd83e72257ba13"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0300.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "79263bf8f09ca6d2f3a2d493c5259d82dff96dc136662a44e8c08e1d815d8db7"
+  },
+  {
+    "asset_path": "evalset/people_smoking/people_smoking_0460.png",
+    "label": "people smoking",
+    "technical_label": "people_smoking",
+    "sha256": "5dc6c51530231cfff3d4dead4bae52f4f610afd32972bc53b2c79882292f69f1"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0431.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "415f2611117e644143b96d22263875cd4af1d44dbc30e9e225e5c1798d2787b6"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0116.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "bf6dbc5e7487da3ac30472593e865ead0391582019bcfa3be65a69f43cfff10c"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0095.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "ce6a913d848547d9534fd2b43c503c9630698fa979d4607b026bb96c54280761"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0435.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "9be9be821359aa6f4d61504980559329b3743a3fd138a258f6c5098e1dad667e"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0158.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "dc5a62ee6c96503ad7ba921963432471dc37d0523a8413f8fb289939e2806d57"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0119.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "f8da7d2d0269233541b4cf85992566ce9f87c64afc097f228a5b0507f2fd4400"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0439.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "086671d694bd3f59cdb89e1b5d8c291fc0b3f7e21acffbedbc6f0d74725eb60d"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0476.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "93958e036585ad95a7b2d4eba43a41fb6fe12f72af133be933a4ee93ed6e5de6"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0290.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "b9ba5a46aa91a4eb7176f75052ee507f1749331bf8a0b0aa0d54ddd9f766342f"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0010.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "1e0997a9e5d816a1a236fa2f2e6825e915d00d39189ac2566fbb7e55a4893cb6"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0154.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "c3e401d9a62a7a985c8da0f65de798c0d58eeb109b504a597055a841737c1579"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0481.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "2b423e2301a6df2211aa4a5510ae8c49fc64785f4923acbadff5cc4076d268c3"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0061.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "aada35edf335d155c7daa2dbd2ed98e4480b446164526a4f8b13b21b68a54ed9"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0430.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "b8ded6f7062d5ea8d096f6cea65eaa1e7998ce71799c5f2d2956d2c24faa1ffd"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0334.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "6d275976f51cd09a031afab5478d3d1fc2ee8da436ef5b6348354cc6022d7192"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0408.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "20007ac10db6378444639cebe8950970f0c2c8470fc856481fd0c47d483f1ded"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0496.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "4b3fe814b64a8b2a2cbb78203aa591dbc5be6e418b1ef3b589acdd31c51e4ab2"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0269.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "3ce863ac5f237ab1ec7da78d27ea79810ffe0f0f3b3cdf6451d93ff82d27b85d"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0323.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "52f0dc272dc836812109d7381551778c72fef969b6fd17da559800f4e848bd86"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0003.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "8d5a6e9fe81b6638dcde9793d6f107d5ac10ef7e7bc63861f15fe2d70d97cf99"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0195.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "f0a48cebdc7faeb0e48256df1095be139d170bb2146c34acb9bc8a3a9e71ad8b"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0257.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "18b01723403b180cdd94eae235bc3435103b912d0e2ac6875eb03d3cf750e8a7"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0245.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "7a442cf4c164daff7f49eb05f8ddcea6707d3bb24daa215b9c29645ab2e40004"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0448.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "5b99212208bf2ef2af8fc3f8ae7587267eeab68d8587e9bb9be7ffec82c48de3"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0237.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "4135cf04e7893623c96c2f829e7e20c3ae81757412c3b457cf5d54f1c82097ce"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0022.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "bcb1185fff5a1712579a917a3cd6944636f047fd30a980baf1a28a46e8d8c316"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0128.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "059abc04ded51329a7431d564122b0d3a2559710bc0311948b0714d5b5684444"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0489.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "5dec886e9da472095ac9ffb5f72e270eb458d80c3846b06ac81a64cff81ef213"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0259.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "49d009f625805c246b4e7b68c9e98a3d5eb1f610be8a2065dca8e4a8743d075a"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0224.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "e074110749e76bc9b9257d6ac1f05429d9d6ce2789fb54e1da0319bbb51bf0d7"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0414.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "dc7d84b4e23cafbb7e7a91b448b8687a94c9f9c0a59a5aa177f13a2653c8b177"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0311.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "925762d49b559954f4279e74aa149e48882702e38f66ff0a2bc15d698b0120d1"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0193.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "abed5984986ba27976b00b41d4dd96bbfebee4bf560edf258466fe6cbe58995a"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0049.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "bd3be9157cf0a0b335395a425bad8eb1dc763414844b26bfc1b5b0d2b8c3386a"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0354.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "bd427b804d5af338c0baefd523ed229250454d21ee3cae9ae6144d3a61dd9b86"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0035.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "570252183be1228c5833fc41f746af6fda5997fae9cbb33c247d039ba5e8f6a3"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0175.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "9d095dfc5799f28116b30d94240ef24984b9549db6af5bb2b914dbf45f471d90"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0219.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "564a6c387c39b7881462738b8b9836563cce8fbf5c5f03eec38c9d80c8eff9e3"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0055.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "bf9d03f1ae677418b0f9861e8ae9563ce8752324e8efb74d7025e66d50d70f1b"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0288.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "e149ede810d520a2485297ad56c63b560fb08b2bbc69c1bdf0b05e360c571eab"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0424.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "b89ce56b2fa52919d9d73093b724761f24c6724bbd181c08baf91c8561129214"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0444.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "8b36cbef78c21287a623931bc665f6cd86f0ddf59c8df4e80be68f5e583e7350"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0204.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "4c6f322b634085d9fd11a3e4e3001753c13ec0194449a1759367ae7ed6afc4c7"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0192.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "db88f3d62df8e5fbc8be8d98a07e32b415387cad14985385251762d0c6c47e4e"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0004.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "5a8ed1665be3514b0fd397e19e6d70a42cb3819e03a18c120044ad3a25b9b5ac"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0091.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "295fa3fb2d96d29f3da607fdf009d4385a655d3d70a232bd78d70aea5f36f856"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0160.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "2e84ae4df9d052584a07dfe0db0e5d3e786e71b46fb15071d109a5ab39038017"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0006.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "5041b9c5c391cf30b1546ce4dabc8ed5c8bc26a3afc68db0a9385f845fb73c4b"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0271.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "508ab488bb5bdf340ceaa34e0d37d75bda623d68388ef7526eab33b56a443be3"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0320.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "771194df8bea774eda2f49c52beca2e46e1402d27c8689ac6d8b2b6cd0699185"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0045.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "fc4bc046b5a43bd20bfd5b74249c22ae4ba8ca6056dcc360e3ca0fecbf4d6abd"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0356.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "018d19ef1856bcc36fa8a2189fd7b5d3a5dc1ce7df0f84c0e585d42139877c41"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0097.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "12e81393eb39c552f549d1a350a361203cf956e245f3ae79cbbfb167bc30098d"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0359.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "eddc1f33c72bc0b50b9e606580e684b1a56b95f206a1202c2bc5efaee1f70932"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0085.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "af4e124c892bcb7e588280fde6b38fbbde6ea4f4de2af656bae096411325cbff"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0372.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "fd20742e059d0579572835ca992ba145c059c9c894da844c8d2cf5a788d6bd27"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0437.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "9cb1d31a52750263c5a0b67f785765a1cf36148a3cb41a6e604bfecf15e90dd1"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0207.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "efd6ed02581ad3e93b7e85c50af7f30570e0be3542c405327c283456e699fdfb"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0275.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "d6b525cd648ec79a8ae6065fb68031a6567b50d78a28a670831c39e1a8e23d3a"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0494.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "03b002d2449cb44da4896eb01f62d4eeeebe7358c597f47c46a0d3ac19d1395b"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0384.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "030760fed57b77d5b53d2a44c2306ed34bea333b75f49b71e886fec6ae97e7f9"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0056.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "7a96d49402ca9a584f3a9b7f3ce8f990b9725d8d876abcedf7c77162fc3b6a6e"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0470.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "d5a04a9ae8a451c9af067f14079cc37ab7fceb5ae004ceb3d508675c5361493b"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0427.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "72eab65d6d59bfa328ac229307f26bf472c7411a8433857056dd9d83fa1ddf87"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0471.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "44df788cc13f08309d60529ef0924f5505ac6ce1cc729801b9a5d5336688eaf2"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0120.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "fec33c680f0098621731b7f1e469c498acd3fe2cd9a4cd24cfde23710de2e448"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0038.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "105a8edf64400d4884cf391d20e7f1fd96f78c8076f6eb535fd0804c48147900"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0227.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "e3755a046bdce4f5e77ce6fa26b73359bd32d351dda637779f2c871dad7ffcd9"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0161.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "9482b317e79d44616b9ca370606a046415d254e95d259048e19e59a92c5583d4"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0088.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "a811d2481861cf196156be1ea4a1a6b51bb6ecccd4af3b607f8e715b516c7d7c"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0143.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "526db680b58dd57b968fc5b63d667ce8d5174402d8c2a898ee647bb24a7c123b"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0310.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "f982aad08ab9d57df04d78ba42e8b15adf7d55f256ff24d11e65b9379932e2d2"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0170.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "515a032f4b6c2e846bcee88cd0727aa94a571778db9af5a3454dc7ee66247e01"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0300.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "e65576520e62225dfb5830c01468fe81b0d312a1c95c82c82e26323db5c1c464"
+  },
+  {
+    "asset_path": "evalset/smoke/smoke_0460.png",
+    "label": "smoke",
+    "technical_label": "smoke",
+    "sha256": "59ab3e9f67e5158b23fdc32fe0bdbabe220732e5ceac1113d3e6433298dd12bb"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0431.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "9029dc5ed7a220d62ebd2641038a38a209b610cc0764bd14285baf2c819b4150"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0116.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "68b2384a3036c789d5e463119e48df6f4247a1fe0b125732a54664c1c73945e0"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0095.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "b882ce91d048a3d9e38d87269b203dafcba2e3ae827fc8fb2577a85b03211041"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0435.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "b1a5af4d0fcaa5e37075dd893a32e8bfa892767122424581c50c38c214cbf7f6"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0158.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4664a62b9fb7499436febe94c38ecf8b54c5711e6bd547b28779fd84a59c09fa"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0119.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "057a71d1c037fd0ad28ca8993551bf3fe373051918ede4f2c7a801c4aecc8967"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0439.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "de87b93060d80e5a4b81c107978ed0fa7baff0ee1396bb9853e0cea81d379329"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0476.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "3f5d23f1b08c20f1aec27def7a8bd723ebca5014d387a4c02fa1f6bcd1644553"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0290.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4b275575765a78a7c78e56e562804a88addbe4767db0f414a1f68818f9fba168"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0010.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "37359464e692a3cb75edadb156c54af9615123b208a70703c20800f3cb529073"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0154.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "74a34fd8273810cafd3408415fa248a74473f77266953e7172f3315beb6d80b3"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0481.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "92721e1b3eff7646ba702fb77a46e560606927dcddb76acfdd1fc4ab32cf3108"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0061.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "fe3697b6e57ee05b790d15e5c75b59c15c666d526dc4d8384d99045b1b4e4ec6"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0430.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "1855f6b4a41ada06748a36229a6fa5520a4c113f14747fbf245f58f87903dda2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0334.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "8c69a664215b223bf7fb8c97c141af3522ddf00c9fecb723fa735000626d713f"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0408.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "040859172b28b46cbe70f48a01defa93949a1463a43134bd1813dd810291debe"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0496.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4d68d4ee42f77ecc55560c32f84cf9981777819d0c21b5d5e685b910fb328889"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0269.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4eccccc96f759d78a0779d3635ec7b24f458bdc15fd86cf98d4f18007732f20a"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0323.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "8c3107f8be3bd969b7bb5412d502860d5adb3ad9817034a85ecd41d1353ca423"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0003.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "cf9e4e3a4f7d400298cfb892fd0f847818097e271db12702f5ffc40c3ccd4c1a"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0195.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "094b930ccfdb1edec1c8f90bcbf9da8e79ad59393d273e5a908469feeb3c2f06"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0257.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "7c940fd144167b59d6151869fb4e70776b4c14c3e2804344055f9119cc65dc10"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0245.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "a966dc2bf0fed4049e94f4e31378ab8c196dd971b1babc9a26abf806270d3200"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0448.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "48bb5349cd3cdabac06537dff4a3819678da19261c8b1bc84c9164f12bf9b4cd"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0237.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "a351a0cc4534acf609101776b13ff1d70791109561701ad5329f01258e0db50c"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0022.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "bb444dccc47dc49d6b7cd3f760f13894b8514e12cf9834042a4943b1cf01d074"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0128.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "948d4f91a0f914bc8a40c936414e3d44d36aa9b16b3c99a37d801c47f114a4c2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0489.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "d6d527de46d91830ec8343e3bdb37d006aa7e6748852108713775ddd88e0db6c"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0259.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "d4cf286cf1b4afcf5ebbb8ccfe2160629a3111fc15bbe2d4e4d7a843410282c4"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0224.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "5468c32c28d3c9ba6440bae5fc9907ec22157c2e1448d2493d473c6214d5b80f"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0414.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "576fdc528cff2856bbedec098df8bfd2a07400265e7ae3c9572ed2e76c39a55f"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0311.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "2c7d5ac68c8c4c59d288c68d2194b19503012367d272791cda3f7db830535663"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0193.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "f0597b1b410b5cb776458d2211871f4fc925264fcf31617416901e26c4e770fc"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0049.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "2955c30eddb5ebeed2ea45c18f24b74744e296c904ce001eb0b4494d672890d2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0354.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "ea4377d8d6b7bd2dd0810e6a870efe2211b1c11381707e48e5d906c07cb916d3"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0035.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4d97f2bd83e9aa22704295c7cd2339a09c589b0f9b07f24bde08d465f259e799"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0175.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "6c5984b2a4dd0e25c215b2df8a7288224aed722b891e4ed4b81a0fae6cda4b6e"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0219.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "0a7a805afc8b80e3569c17c0af97109aa2d5b81c950cd03ed36174a1af7892b2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0055.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "35810350fa9f62c63e920618991b0fe2d39e0164f3221b34e19df1c6aaf55c86"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0288.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "5ebe0edeae389dce0b8af8c757528c576fb9a3e4cd08f70f4b0a03507fe8f15b"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0424.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "6915d7669228cbabfa69b9ce11b46057fbfe22470c15f8ee7e373e9edf9017df"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0444.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "9b9904f3fe935e1e25ed5ba7a7a47e31f97bc398acf265f3b52dea002d3311b9"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0204.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "264ae01b4f5cb35b103236578f944db49a48fc279e162cc787960e2b2aefcda0"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0192.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "43cb7494722b3e78062987db85199312b54590e3225ca5d097cbffcbcf2ede93"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0004.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "e09e78e64d8c94ffbce3f289988f35bcf908d9326d5efe4a5637fb4200d38949"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0091.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "ebfa627a05ef8297c822d9f158920ed203d1140a7bf0e3991cbd342387abc2be"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0160.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "82ce35953efdfd3b51f76e45469e0a0b69fd9dc131d0488658cd92672e6d94a3"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0006.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4e9b5e045b7eef1359b7cf7f78e90668fc08a7f5017adc8d2e77eb29830d8d4f"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0271.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "39fbc28b13333c52819bfe360f8bf28923c5d957e61a0660856b7fd91281f49f"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0320.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "8681ee2dd721d213b077468b13428e39972ffa02930bbc75764181ae358f56f2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0045.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "212fa7ed23c909fe117e456024d0293a75e59fb814f3b0a3041ba4956fdfd720"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0356.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "2a4e249ae2c9d6d943ecb6552a9901985084189816c0cc4a075f1f22bc16cd91"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0097.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "1f216b98b70b9f43804641248a021df3bbb0e891fdbd21f5dfedda8c806e7978"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0359.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "72fb825b9d73d187919e012e33955e39f72dfef18485d00c489a8c2ebf7cb297"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0085.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "b2c12dd5f0216529037e090c2f603fc26ce2e557db5d3b8b11ae079cf55a61a6"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0372.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4f054db9083954c6a2c0e3705a8ac9691b70488cae10a1cdfae92a4c8715d90d"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0437.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "6365fcecbf60629d981cf42a21c767c8540e165d76a3c083aac00d07367ad66c"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0207.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "b72450467292c22779fd0f596dd73714c54da98ba92bad634b53da0c8bf418d3"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0275.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "6bdca93ddd7844a01af1d7d1cea88c7564377738aa9efe6edad7e3517d7c6315"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0494.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "93ef1162dbefd2583d7d88646f3fd8c604e4ab25d5b9e77893f05da03ec06ea0"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0384.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "0b726b7c0d0d273e865c413e660db2d65abb67bf71ff6f7036a0ee4eebb7b55b"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0056.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "5ada7205c69d504018d1790cd2339e68afb854f753a4081940fde14f1c2d19c2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0470.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "d89feccf677dbc421d9fe04d37e354a526fdf2cb7aacb6c2755197a3eaed6059"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0427.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "4049bf704f7345c1cd927d57ebdfa5bbfda8eb56daf8f34349bdd210f1aaa700"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0471.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "49a5726529e332e07e1469cac834a61b5eaea71f9f839860c69e1969cc1cbd42"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0120.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "6eb039b49ada4117b547fb50c6845261ebfc5782ae0ac219b8b76ff9e0d9cf33"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0038.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "7577f676cfeb28668356bb0482a591fb6cdab29cea303bb3342faff37786f578"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0227.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "3358e6057a387af421f96fa57f7f21d6ffeb3d25f2bacdf9bea712ef51c562f2"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0161.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "b1d674c0478f4519172edc11bffdb8bb7dbe270d0b177bdc4058ebd41e2c885a"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0088.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "e66f81bcdd7a58d341715be657db89946e1cf7ebd22cc7bd386c6adf3ea04872"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0143.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "7a2f909d0acf8a5c73d45ebe388b18510a1ebd43f6c77f995122535923b97c61"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0310.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "08e9301faee18287e2fad6fa3b93a493bdb66c0901b8353f83256b8a7372e2b7"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0170.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "6055d92cae94891dccae92882192ad8cbdc569a9a4bda2cc77d179d5ffd335d7"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0300.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "a031d4b841817cbcc47432476bbf3bb898d84874047a024e7a0d964d60521296"
+  },
+  {
+    "asset_path": "evalset/negative/negative_0460.png",
+    "label": "negative",
+    "technical_label": "negative",
+    "sha256": "bd1b1e79e63b5e6601e5f30882d3289bee6f1b205992b8baf0fdd37b6f3ce623"
+  }
+]
