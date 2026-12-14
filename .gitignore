@@ -1,5 +1,6 @@
 *~lock~*
 *Zone.Identifier
+*.swp
 
 # Local Android build state
 AI_PoC/.gradle/
@@ -9,8 +10,5 @@ AI_PoC/app/build/
 # Generated or large image/model artifacts
 images/
 data/
-AI_PoC/app/src/benchmark/assets/eval_manifest.json
-AI_PoC/app/src/benchmark/assets/evalset/
-AI_PoC/app/src/main/assets/models/*.tflite
 training/image_models/artifacts/
 .DS_Store
