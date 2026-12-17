@@ -3,69 +3,121 @@
 %%
 %% Berliner Hochschule für Technik --  Abschlussarbeit
 %%
-%% Kapitel 3
+%% Kapitel 6
 %%
 %%
 
-\chapter{Evaluation geeigneter KI-Modelle}
-\section{Technische Grundlagen der KI-gestützten Reizerkennung}
+\chapter{Planung und Durchführung der Wirksamkeitsstudie}
 
-In der Android-App können Bilddateien oder Aufnahmen der Smartphone-Kamera verwendet werden. In diesen Bildern muss die App erkennen, ob und welche rauchbezogenen Objekte oder Szenen enthalten sind. Dies erfordert ein technisch anspruchsvolles Klassifikationsmodell.
+Anders als unter Laborbedingungen variieren in einer Alltagsstudie Nikotinstatus, Motivation, Stress, Umgebung und Smartphone-Nutzung. Die Wirksamkeitsstudie muss den Laborvergleich einerseits möglichst nachbilden und andererseits im Alltag durchführbar sein. 
 
-Der Laborstudie kann eine für die Klassifikation nutzbare Datenstruktur entnommen werden. Ein Auslöserreiz wird mit zwei möglichen Antworten kombiniert, die je nach Testbedingung entweder wiederum Bilder oder kurze Texte sein können. Das lässt sich das als Relation zwischen Bild, Bedingung, Antwort und Distraktor modellieren. Ein Bild kann beispielsweise die Kategorie \enquote{Rauch}, das Label \enquote{paffen}, einen Distraktor wie \enquote{Packung} und die Bedingung \enquote{Cue Labeling} enthalten.
+\section{Alltagstauglichkeit}
 
-Bei der Klassifikation durch ein statistisches Modell wird eine Kategorie vorhergesagt, etwa ob ein Bild eine Zigarette, Rauch, ein Feuerzeug oder keinen relevanten Reiz enthält. Die Anzahlen der korrekt erkannten Klassen (True Positives, TP) und der korrekt nicht klassifizierten Eingaben (True Negatives, TN) sowie deren zahlenmäßige Verhältnisse zueinander werden als Sensitivität oder Recall, Präzision, Spezifität und F1-Score zur Bestimmung der Genauigkeit eines Classifiers ermittelt. Diese Werte helfen bei der Nutzenbewertung einer KI für einen konkreten Zweck. In der CueLens-App kann ein falsch positiver Treffer (False Positive, FP) dazu führen, dass ein Rauchreiz oder Label angeboten wird, obwohl das Bild keinen relevanten Reiz enthält. Das kann irritieren und die Akzeptanz beeinträchtigen. Ein falsch negativer Treffer (False Negative, FN) verhindert dagegen eine mögliche Intervention. 
+Um die Wirksamkeitsstudie alltagstauglich zu gestalten, muss es möglich sein, ohne besondere Hilfsmittel daran teilzunehmen. Den allermeisten Personen steht ein Smartphone zur Verfügung. Es ist deshalb das naheliegende Gerät für die Studienaufgaben. Tablet-PCs sind wegen des größeren Displays und der vergleichbaren Ausstattung mindestens genauso gut geeignet. Für die Speicherung und Verarbeitung der Studiendaten gibt es eine große Auswahl kostenfreier und kostenpflichtiger Angebote. Mit aktuellen Technologien kann eine mobile App datenschutzkonform, sicher und trotzdem einfach und schnell entwickelt werden. Es wird eine Architektur für das Gesamtsystem mit Datenbankmanagement, Webservice, Geschäftslogik und Benutzeroberfläche entworfen. Ein iterativer, agiler Entwicklungsplan wird gezeichnet, verfolgt und immer wieder überprüft und angepasst. Serverskripte und für Android und iOS spezifische Quelltexte können dann mithilfe von KI generiert werden.
 
-Für eine Reizklasse gilt:
+Nur wenige Bedingungen können und sollen aus der Laborstudie unverändert in der Wirksamkeitsstudie nachgestellt werden. Ein Grund dafür ist, dass die Veröffentlichung für einige Details nur Beispiele enthält. Als Herkunft der Bilder mit Auslöserreizen werden die International Smoking Image Series (ISIS, \cite{zhengPicturesLibrarySmoking2020}) oder istockphoto.com genannt. Abgesehen von wenigen Bildbeispielen werden die ausgewählten Bilder aber nicht gezeigt. Im Rahmen der Einzelarbeit für eine Master-Thesis kann auch mit den Teilnehmenden kein fMRT-Scan durchgeführt werden. Dazu kommt der Anspruch an die Alltagstauglichkeit, der diese Methode auch ausschließt. Ein weiterer Unterschied ist die räumliche Entfernung zu den Teilnehmenden, die keine Überprüfung des Rauchverhaltens vor oder während der Studienaufgaben zulässt. Nicht zuletzt wurde im Labor ein statistisch signifikanter Unterschied nur bei einer sehr kleinen Stichprobe mit 23 Teilnehmenden festgestellt, die 47 Jahre oder älter waren. Die vorliegende Arbeit schließt deshalb gezielt Teilnehmende einer höheren Altersgruppe ein.
 
+\section{Akquise von Teilnehmenden}
+
+Es werden 68 bis 85 Personen aus Deutschland und der Schweiz, die zehn oder mehr Zigaretten pro Tag rauchen und 30 Jahre alt oder älter sind, als Teilnehmende in die Studie eingeschlossen. Ohne bereits auf einen Pool von Probanden und Probandinnen zurückgreifen zu können, stellt die Akquise eine aufwendige Aufgabe dar. In Suchthilfeeinrichtungen können Rauchende gezielt angesprochen werden. Den Teilnehmenden wird eine Aufwandsentschädigung gezahlt. Motivation für die Teilnahme sollte aber die Untersuchung der Forschungsfrage sein. Studienplattformen bieten Zugang zu einer großen Anzahl an der Teilnahme interessierter Personen und die Möglichkeit, Teilnehmende nach Einschlusskriterien zu filtern. Die möglichen Filterkriterien, wie beispielsweise die Anzahl gerauchter Zigaretten pro Tag, sind dabei von der jeweiligen Plattform vorgegeben und stimmen nicht immer mit den eigenen überein.
+
+\section{Zielsetzung und Studienlogik}
+
+Die wichtigste Variable ist das Rauchverlangen der Teilnehmenden auf einer Skala von 0~bis~100. Diese Skala wurde gewählt, weil sie intuitiv anwendbar und durch ein Standardsteuerelement in einer Smartphone-App repräsentiert werden kann. Sie erlaubt eine feinere Abstufung als die im zugrunde liegenden Laborversuch verwendete fünfstufige Skala. Für den Vergleich mit der Laborarbeit kann eine lineare Umrechnung erfolgen. Der dort berichtete Mittelwertunterschied~\textDelta{} von 0,1 Punkten auf einer Skala von 1 bis 5 entspricht auf der hier verwendeten Skala einem Unterschied von
 \begin{align}
-	\text{Sensitivität / Recall}\quad R &= \frac{TP}{TP+FN},\\[5pt]
-	\text{Spezifität}\quad S &= \frac{TN}{TN+FP},\\[5pt]
-	\text{Präzision}\quad P &= \frac{TP}{TP+FP},\\[5pt]
-	\text{Accuracy}\quad A &= \frac{TP+TN}{TP+TN+FP+FN},
+	\Delta &= 0{,}1 \times 25 = 2{,}5
+\intertext{Punkten. Die umgerechnete Standardabweichung \texorpdfstring{s\textsubscript{D}}{} der paarweisen Differenzen beträgt}
+	s_D &= 0{,}3279 \times 25 = 8{,}1968.
 \end{align}
-\vfill
-\pagebreak
+Die Teilnehmenden werden jeweils direkt im Anschluss an die Studienaufgaben nach ihrem Rauchverlangen gefragt. Damit ist die Wirksamkeitsstudie auf einen kurzfristigen Effekt ausgerichtet. Eine mögliche statistische Signifikanz wäre daher nicht automatisch mit einem klinisch bedeutsamen Nutzen gleichzusetzen.
 
-\begin{align}
-	F_1 &= \frac{2PR}{P+R} \notag \\[5pt]
-	    &= \frac{2TP}{2TP+FP+FN}.
-\end{align}
+\section{Studiendesign}
+Geplant ist eine Wirksamkeitsstudie mit Primärdatenerhebung und Within-Subject-Design. Alle Teilnehmenden erhalten die gleichen Aufgaben, die sowohl Cue Matching als auch Cue Labeling einschließen. Eine mobile App führt die Teilnehmenden über einen Zeitraum von bis zu zwei Wochen durch 20 Studiensituationen. In jeder Studiensituation werden fünf Bilder mit Auslöserreizen gezeigt. Die Teilnehmenden ordnen jedem Bild entweder ein anderes rauchbezogenes Bild zu (Cue Matching), oder sie wählen eine passende Beschreibung des gezeigten Auslöserreizes (Cue Labeling). Nach der Aufgabenbearbeitung wird das aktuelle Rauchverlangen auf der Skala von 0~bis~100 abgefragt. Es sind insgesamt 50 Zuordnungen im Cue Matching, 50 Zuordnungen im Cue Labeling und 20 Selbstberichte zum Rauchverlangen vorgesehen.
 
-Entscheidungen können zusätzlich in einer Konfusionsmatrix intuitiv dargestellt werden. 
+Die App erlaubt das Bearbeiten der Studienaufgaben in Zeitabständen von drei Stunden. Dadurch werden unmittelbar aufeinanderfolgende Selbstberichte vermieden. Gleichzeitig ermöglicht es die Integration der Wirksamkeitsstudie in den Alltag der Teilnehmenden. Die Zeitvorgabe zur Erledigung der Aufgaben beträgt zwei Wochen. Bei täglich drei durchgeführten Studiensituationen sind aber bereits nach sieben Tagen alle Aufgaben bearbeitet. Optional können Benachrichtigungen an die Erledigung der Aufgaben erinnern.
 
-On-Device-Klassifikation begrenzt die Modellgröße, den Energieverbrauch und die Rechenzeit. Für die technische Evaluation sind daher neben Klassifikationsmetriken auch Speicherbedarf, Energieverbrauch und Inferenzzeit sowie Kompatibilität mit dem Betriebssystem relevant. Ein Modell, das auf einem Entwicklungsrechner hohe Genauigkeit erreicht, wäre trotzdem ungeeignet, wenn es auf realen Smartphones zu langsam, zu groß oder zu instabil ist.
+\section{Teilnahme}
 
-Für jede der sechs Klassen wird ein vorbereiteter Datensatz mit 500 Bildern erzeugt. Die Quelldateien liegen zunächst mit einer Kantenlänge von 512 Pixeln vor und werden für Training und Test auf 224 mal 224 Pixel vereinheitlicht.
+Für die Teilnahme an der Wirksamkeitsstudie werden Teilnahmevereinbarungen mit Privatpersonen getroffen. Teilnehmende müssen deutsch oder englisch lesen können, über ein Android-Endgerät mit Internetzugang verfügen, zwischen 30 und 65 Jahre alt sein, mindestens zehn Zigaretten pro Tag rauchen und dauerhaft in Deutschland oder der Schweiz leben. Außerdem darf jede Person nur einmal teilnehmen, und es müssen 20 Selbstberichte abgegeben werden. 
 
-\section{Vorbereitende Schritte}
-Die KI-gestützte Reizerkennung wird in einem eigenständigen Android-Prototyp untersucht. Das Modell soll ein Bild genau einer von sechs fachlich definierten Klassen zuordnen. Diese Klassen heißen \texttt{ashtray}, \texttt{cigarette}, \texttt{cigarette pack}, \texttt{people smoking} und \texttt{smoke}. Für die praktische Verwendung ist außerdem eine Negativklasse \texttt{negative} erforderlich.
+Während das Sprachverständnis bereits die Anmeldung per E-Mail-Adresse und das Endgerät die Teilnahme per Android-App überhaupt erst ermöglichen, ist der gewöhnliche Aufenthaltsort vor allem in Fragen wichtig, die den Schutz der Daten der Teilnehmenden betreffen. Das Alter und der Rauchstatus werden mittels Selbstauskunft überprüft. Eine vorsätzlich falsche Selbstauskunft ist gemäß §~123~BGB beziehungsweise Art. 28 OR vertragswidrig. Insofern auffällige Selbstberichte müssen nicht von der Auswertung ausgeschlossen, können aber als Ausreißer interpretiert werden. 
 
-Die Evaluation vergleicht eine allgemeine ML-Kit-Baseline mit zwei angepassten neuronalen Netzen. Die Baseline zeigt, welche Leistung ohne eigenes Training durch ein allgemeines Klassifizierungssmodell erreichbar ist. MobileNetV3Small wurde als ressourcenschonende Architektur für mobile Geräte gewählt. EfficientNet-Lite0 dient als zweites, ebenfalls auf Edge-Geräte ausgerichtetes Modell.
+Die Teilnahme über die Studienplattform Prolific \cite{prolific} setzt die Sprachkenntnisse und das Endgerät gleichermaßen voraus, weil Anmeldung und Teilnahme mittels des gleichen Anmeldeformulars und der gleichen Android-App durchgeführt werden müssen. Das Alter und das Land des Wohnsitzes werden anhand eines Passes, Führerscheins oder Visas verifiziert \cite{prolificVerificationOnboardingGuide2026}. Der Rauchstatus ist wiederum eine reine Selbstauskunft. Der einzige für diese Wirksamkeitsstudie relevante Rauchstatus ist \enquote{Current smoker, at least 5 cigarrettes per day}. Die Teilnahme via Testable \cite{testable} erfolgt für diese Wirksamkeitsstudie ausschliesslich auf der Grundlage von Selbstauskünften.
 
-Das Skript \path{split_dataset.py} erzeugt einen klassenweisen Split von 70~\% Training, 15~\% Validierung und 15~\% Test. Die resultierende Datei \path{dataset_split.json} speichert für jedes Bild den relativen Pfad, das Label und einen SHA-256-Hash der Datei. Das Persistieren des Splits ist Voraussetzung für vergleichbare Modelltests. Die Modelle Mobile\-NetV3\-Small und EfficientNet-Lite0 sowie die ML-Kit-Baseline werden anhand derselben Testbilder bewertet.
+Die einmalige Teilnahme mittels Android-App kann praktikabel anhand von Namen und Bankverbindungen beziehungsweise anhand individueller Prolific-IDs überprüft werden. Zusätzlich gibt es bei Prolific und Testable entsprechende Projekteinstellungen.
 
-Dieselbe Vorverarbeitung der Android-App kann beide Modelle versorgen. Sie korrigiert bei Bildern aus einer URI zunächst die EXIF-Orientierung. Anschließend wird der größte mittige quadratische Ausschnitt gebildet und auf 224 mal 224 Pixel skaliert. Aus den Pixeln werden RGB-Werte im Bereich von 0 bis 255 erzeugt. MobileNetV3Small transformiert diese Werte auf den Bereich von -1 bis 1, EfficientNet-Lite0 auf 0 bis 1.
+Die Ausweisprüfung und ein klinischer Test des Kohlenmonoxid-Gehalts im Atem oder des Cotiningehalts im Blut wären effektiver, um Teilnahme, Alter beziehungsweise Rauchstatus zu überprüfen. Im Rahmen dieser Masterarbeit wären diese Maßnahmen nicht verhältnismäßig.
+ 
+	Nach abgeschlossener Teilnahme an der Wirksamkeitsstudie wird eine vereinbarte Aufwandsentschädigung an die Teilnehmenden gezahlt. Für Anmeldungen per E-Mail ist eine Zahlung von 15 Euro beziehungsweise 15 Schweizer Franken (CHF) vorgesehen. Die Teilnahme über Prolific wird durch eine Bonuszahlung dem tagesaktuellen Umrechnungskurs entsprechend in Britischen Pfund (GBP) entschädigt. Für die Teilnahme bei Testable wird eine Entschädigung von 17 US-Dollar (USD) gezahlt.
 
-\section{ML-Kit-Baseline}
-Die ML-Kit-Baseline verwendet das allgemeine Standardmodell zur Bildklassifizierung. Dessen Ausgabelabel stimmen nicht mit den sechs CueLens-Klassen überein. Deshalb wird eine einfache {\linebreak}Schlüsselwortabbildung eingesetzt. Die Begriffe wie \texttt{cigarette}, \texttt{tobacco}, \texttt{smoking} und \texttt{smoke} werden den Zielklassen zugeordnet. Die Klasse des Rauchreizes wird nur oberhalb einer Konfidenzschwelle von 0,5 vorhergesagt. Greift keine Abbildung, wird \texttt{negative} vorhergesagt. Mit dieser Baseline wird geprüft, ob ein allgemeines Modell ohne studienspezifische Trainingsdaten bereits verwertbare Signale liefern kann.
+\section{Datenschutz}
 
-\section{MobileNetV3Small mit Transfer Learning}
+Bevor die in der Wirksamkeitsstudie erhobenen Daten ausgewertet werden können, müssen sie durch die Teilnehmenden an den Studienverantwortlichen übermittelt werden. Dieser Übertragungsweg für die besonders schützenswerten Gesundheitsdaten ist ein kritischer Punkt, an dem rechtliche sowie technische Aspekte vor allen anderen betrachtet werden müssen. Der verantwortungsbewusste Umgang mit den Studiendaten ist dabei die wichtigste Grundlage. Die rechtlichen Bestimmungen zur Übertragung, Speicherung und Weitergabe der erhobenen Daten sind dann formal und nachweisbar einzuhalten. Zwei wichtige Beispiele sind die Informationspflicht gegenüber den Personen, deren Daten erhoben werden sollen, und das Prinzip der Datensparsamkeit. Eine Übertragung über Landesgrenzen, insbesondere über die Grenzen der EU hinaus, muss ebenfalls berücksichtigt werden.
 
-Das Modell MobileNetV3Small verwendet einen auf ImageNet \cite{deng2009imagenet} trainierten Backbone ohne ursprünglichen Klassifikationskopf. Nach Datenaugmentation und Skalierung folgen globales Average Pooling, eine Dropout-Schicht mit einer Rate von 0,2 und eine Softmax-Ausgabe für die sechs CueLens-Klassen. Zunächst bleibt der Backbone eingefroren, während der neue Klassifikationskopf mit Adam und einer Lernrate von \(10^{-3}\) trainiert wird. Dafür sind höchstens zwanzig Epochs vorgesehen. Early Stopping beobachtet den Validierungsverlust mit einer Geduld von fünf Epochs und stellt die besten Gewichte wieder her.
+Für die Wirksamkeitsstudie werden personenbezogene, gesundheitsbezogene Daten erhoben. Diese Daten werden auf Servern in der EU gespeichert und in die Schweiz übertragen. Die Gesetze der beiden Rechtsordnungen sind ähnlich, und die grenzüberschreitende Übertragung ist unproblematisch, wenn die Informationspflichten gegenüber den Teilnehmenden eingehalten werden.
 
-In einer zweiten Phase werden die letzten 25 Schichten des Backbones freigegeben. Das Fine-Tuning verwendet eine reduzierte Lernrate von \(10^{-5}\) und höchstens fünfzehn weitere Epochs. Dieses zweistufige Verfahren schützt die vortrainierten Merkmale zunächst vor großen Gradienten und erlaubt anschließend eine begrenzte Anpassung an die Rauchreizklassen.
+Der Artikel 1 der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung, DSGVO) nennt den Schutz der Grundrechte natürlicher Personen bei der Verarbeitung personenbezogener Daten sowie den Verkehr personenbezogener Daten in der Europäischen Union als Gegenstand und Ziele. Das schweizerische Bundesgesetz über den Datenschutz (Datenschutzgesetz, DSG) nennt in Artikel 1 den Zweck, die Grundrechte von natürlichen Personen, über die Personendaten bearbeitet werden, zu schützen. Der wichtigste konzeptionelle Unterschied zwischen beiden Gesetzen ist das grundsätzliche Verbot der Verarbeitung personenbezogener Daten, außer bei Vorliegen bestimmter Bedingungen, in der DSGVO und die ausdrückliche Erlaubnis bei Vorliegen bestimmter Bedingungen im DSG. Die Bedinungen sind größtenteils gleich, sodass beide Gesetze den gleichen Effekt haben.
 
-Nach dem Training wird das Keras-Modell auf dem Testsplit ausgewertet und als Float32- sowie Int8-TFLite-Datei exportiert. Für die vollständige Integerquantisierung werden die ersten 200 Trainingsbilder als repräsentativer Datensatz verwendet.
+Das vorliegende Dokument enthält keine personenbezogene Daten von Studienteilnehmern.
 
-\section{EfficientNet-Lite0 als Merkmalsextraktor}
+In Art. 5 DSGVO und Art. 6 DSG ist festgelegt, dass nur die für einen eindeutigen Zweck erforderlichen minimalen Datenmengen erhoben werden dürfen, dass die betroffenen Personen die Erhebung nachvollziehen können müssen, und dass die personenbezogenen Daten nur für die Dauer der zweckentsprechenden Bearbeitung gespeichert werden dürfen. 
 
-Auf den Feature-Vektor des Modells EfficientNet-Lite0 folgen ebenfalls Dropout mit 0,2 und ein Softmax-Kopf für sechs Klassen. Das Backbone dieses Bausteins im älteren TF1-Hub-Format kann nicht über \texttt{tensorflow\_hub.KerasLayer} feinjustiert werden und bleibt deshalb eingefroren. Ausschließlich der CueLens-Klassifikationskopf wird trainiert. Dadurch handelt es sich hierbei um Transfer Learning durch Feature Extraction und nicht um ein Fine-Tuning des Backbones.
+Für die Wirksamkeitsstudie werden Name, E-Mail-Adresse, Alter, ungefähre Anzahl gerauchter Zigaretten pro Tag, 20 Selbstberichte zum Rauchverlangen und Zahlungsverbindungen der Teilnehmenden erhoben. Die E-Mail-Adresse wird mittels Double-Opt-In-Verfahren verifiziert. Für die Teilnahme via Prolific oder Testable werden die IDs der jeweiligen Plattform erhoben, und Name, E-Mail-Adresse und Zahlungsverbindung werden nicht benötigt.
 
-Das Training nutzt ebenfalls Adam, kategorische Kreuzentropie, höchstens zwanzig Epochs, Early Stopping und die Wiederherstellung der besten Validierungsgewichte. Auch dieses Modell wird als Float32- und Int8-TFLite-Variante exportiert.
+Weiterhin müssen die Teilnehmenden vor der Teilnahme in die Verwendung ihrer personenbezogenen Daten (Art. 6 DSGVO, Art. 6 DSG) beziehungsweise ihrer Gesundheitsdaten (Art. 9 DSGVO, Art. 6 DSG) einwilligen. Sie haben nach Art. 7 DSGVO beziehungsweise Art. 30 DSG das Recht, ihre Einwilligung zu widerrufen. Die bis zum Zeitpunkt eines Widerrufs erhobenen Daten dürfen aber weiterhin verwendet werden. Der Nachweis der Einwilligung wird gemäß Art. 7 DSGVO beziehungsweise Art. 6 DSG aufbewahrt. Dabei wird bei deutschen Teilnehmenden die dreijährige regelmäßige Verjährungsfirst nach § 195 BGB und bei Schweizer Teilnehmenden die Frist von zehn Jahren nach Art. 127 OR berücksichtigt.
 
-\section{Android-Benchmark}
+In Art. 13 DSGVO und Art. 19 DSG ist vorgesehen, dass betroffenen Personen zum Zeitpunkt der Erhebung ihrer personenbezogenen Daten der Name und die Kontaktdaten des Verantwortlichen mitgeteilt werden. In der Wirksamkeitsstudie heißt der Verantwortliche Stefan Berger und ist unter der E-Mail-Adresse datenschutz@each-and-every.de kontaktierbar. Weiterhin müssen den Teilnehmenden der Zweck und die Rechtsgrundlage der Verarbeitung, die Kategorien der personenbezogenen Daten, die Empfänger der Daten und die Übertragung der Daten in die Schweiz beziehungsweise nach Deutschland mit Angemessenheitsbeschluss gemäß Art. 45 DSGVO beziehungsweise Art. 16 DSG mitgeteilt werden. 
 
-Das Android AI Proof of Concept für das KI-Feature der CueLens-App kann MobileNetV3Small Float32, MobileNetV3Small Int8, EfficientNet-Lite0 Float32, EfficientNet-Lite0 Int8 und die ML-Kit-Baseline nacheinander ausführen. Der Wechsel des Modells erfordert dadurch keine Änderung der Bedienoberfläche oder der Auswertungslogik.
+Im Anhang \ref{datenschutzerklaerung} befindet sich die Datenschutzerklärung, die für die Teilnehmenden erstellt wurde. Die Zustimmung und der Zeitpunkt der Zustimmung werden in der Datenbank gespeichert. Die Android-App fordert zur erneuten Zustimmung zur Datenschutzerklärung auf, wenn an dem Dokument wesentliche Änderungen vorgenommen wurden und das entsprechende Flag in der Datenbank deshalb zurückgesetzt wurde. 
 
-Vor der Messung führt jedes Modell eine Aufwärminferenz aus, die nicht in die Statistik eingeht. Für jedes Testbild werden Gerätehersteller, Gerätemodell, Android-Version, Modell-ID, Soll- und Ist-Klasse, alle sechs Scores, Laufzeit und Korrektheit gespeichert. Aus den Einzelzeilen erzeugt die App klassenweise One-vs-Rest-Konfusionsmatrizen sowie eine binäre Matrix \enquote{Rauchreiz / kein Rauchreiz}. Berechnet werden Sensitivität, Spezifität, Präzision, F1, Accuracy, mittlere Laufzeit und das 95-Prozent-Perzentil der Laufzeit.
+Die technischen Komponenten, die für die Wirksamkeitsstudie verwendet werden, müssen nach Art. 25 und 32 DSGVO beziehungsweise Art. 7 und 8 DSG so ausgelegt und eingestellt werden, dass die Datenschutzgrundsätze eingehalten werden. Der Datenaustausch erfolgt ausschließlich über verschlüsselte HTTPS- oder SFTP-Verbindungen. Bei Zugriffsberechtigungen für Quelltext sowie Daten und Funktionen der App und des Servers wird das Prinzip der geringsten Privilegien angewandt. Die App überträgt maximal 20 Selbstberichte.
+
+Alle mit dem Anmeldeformular und der Android-App erhobenen Teilnahmedaten werden über den Webspace-Anbieter united-domains GmbH auf einem Anwendungsserver in Deutschland gespeichert, und es wird eine Sicherungskopie beim Webspace-Anbieter Infomaniak Network AG in der Schweiz gepflegt. Es wurde mit united-domains und Infomaniak jeweils eine Vereinbarung über die Verarbeitung von Daten gemäß Art.~28 DSGVO beziehungsweise Art. 9 DSG getroffen. 
+
+Für das Within-Subject-Studiendesign müssen die 20 Berichte derselben App-Installation zusammengeführt werden können. Zu diesem Zweck berechnet der Server aus dem lokal gespeicherten App-Token eine stabile Teilnehmerkennung. Die Berichtstabelle enthält damit keine unmittelbar identifizierenden Angaben wie Name, E-Mail-Adresse oder Bankverbindung, aber eine Kennung, anhand derer die Berichte derselben App-Installation zugeordnet werden können. Die Selbstberichte bleiben dadurch personenbezogene Daten. Kontakt- und Zahlungsinformationen werden für die Überprüfung der Teilnahme und Abrechnung der Auf\-wandsentschädigung benötigt. 
+
+Eine Registrierungsdatenbank enthält die für Anmeldung, Teilnahmeprüfung und Abrechnung erforderlichen direkten Identifikatoren. Eine zweite Datenbank enthält die pseudonymisierten Selbstberichte mit Studienbedingung und Angaben zum Rauchverlangen. Eine Fremdschlüsselbeziehung zwischen Registrierung und Selbstberichten besteht nicht. Dadurch sind pseudonymisierte Selbstberichte und die Teilnehmenden identifizierende Daten strikt voneinander getrennt.
+
+Prolific und Testable besitzen eigene Datenschutzerklärungen. Beide Plattformen stellen Studien\-ergebnisse und demografische Daten pseudonymisiert zur Verfügung und verlangen den gesetzeskonformen Umgang mit diesen Daten durch Forschende. \\
+\cite{prolific_researcher_terms, testable_processing_data}
+
+\section{Urheber- und Markenrecht}
+
+Bei der Präsentation von Auslöserreizen und der Klassifizierung von Bildern müssen die Rechte der Eigentümer der Dateien, der abgebildeten Personen und der Inhaber der abgebildeten Marken beachtet werden. Die einfachste Methode, mit der diese Rechte gewahrt bleiben, ist die Verwendung selbst erstellter Bilder ohne erkennbare Personen und Marken.
+
+Die Bilder für Cue Matching und Cue Labeling werden entweder mit einer Kamera selbst erstellt oder durch KI generiert. Dabei wird darauf geachtet, dass die Bilder frei von urheberrechtlich und markenrechtlich geschützten Inhalten und erkennbaren Personen sind.
+
+Innerhalb der App können eigene Bilddateien und Kamerabilder verwendet werden. Diese Bilder werden ausschließlich für die Klassifizierung und direkt anschließendes Cue Matching oder Cue Labeling verwendet. Danach werden sie ver\-worfen und nicht gespeichert. Insbesondere werden durch die App keine Bilder an jegliche Empfänger übermittelt.
+
+Der Name \enquote{CueLens} wird nicht in Markenregistern eingetragen. In deutschen (\cite{dpma-register}), schweizerischen (\cite{ige-swissreg}), europäischen (\cite{euipo-esearch-plus}) und globalen (\cite{wipo-patentscope}) Markenregistern sowie im Play Store von Google \cite{google-play} wurden zum Suchbegriff \enquote{CueLens} keine bestehende Einträge gefunden.
+
+\section{Einschluss, Rekrutierung und Teilnahmeprüfung}
+
+An der Wirksamkeitsstudie dürfen Personen mit gewöhnlichem Aufenthalt in Deutschland oder der Schweiz teilnehmen. Um für die Auswertung nutzbare Daten zu erhalten, müssen die Teilnehmenden zwischen 30 und 65 Jahre alt sein, derzeit mindestens zehn Zigaretten pro Tag rauchen, Deutsch oder Englisch lesen können und ein Android-Smartphone oder Android-Tablet mit Internetzugang besitzen. Sie müssen sich bereit erklären, die App im Studienzeitraum zu verwenden und insgesamt 20 Selbstberichte abzugeben. Jede Person darf nur einmal teilnehmen.
+
+Die Rekrutierung erfolgt über Online-Plattformen, thematisch passende Online-Communities sowie Flyer oder Aushänge in Apotheken, Arztpraxen und Beratungsstellen. Es werden Adresslisten aus dem Suchthilfeverzeichnis der Deutschen Hauptstelle für Suchtfragen \cite{dhs-suchthilfeverzeichnis} und aus dem Suchtindex der Schweizerischen Koordinations- und Fachstelle Sucht \cite{infodrog-suchtindex} extrahiert. Die Adressen werden händisch auf die zur Verfügung stehende Anzahl der gedruckten Flyer reduziert. 294 deutsche und 133 Schweizer Einrichtungen werden angeschrieben. An die Adressen werden E-Mails mit der Webadresse der Studiendokumentation, der Datenschutzerklärung und des Flyers sowie Briefe mit dem gedruckten Flyer versendet. Die Sendungen enthalten jeweils die Bitte, den Flyer sichtbar auszuhängen und auf Wunsch zu vervielfältigen. Der Flyer ist im Anhang \ref{flyer}, die Studiendokumentation im Anhang \ref{studieninformation} und die Datenschutzerklärung im Anhang \ref{datenschutzerklaerung} zu finden.
+
+Der Dienst WebStamp der Schweizerischen Post kann verwendet werden, um anhand einer CSV-Adressdatei selbstklebende adressierte Frankierungen erstellen zu lassen. Die Flyer werden dann per Hand kuvertiert. Jede E-Mail muss im Textformat und gezielt an eine bestimmte Einrichtung versendet werden, die Intention der Wirksamkeitsstudie klar kommunizieren und den vorgesehenen Nutzungszweck der jeweiligen E-Mail-Adresse berücksichtigen.
+
+Zusätzlich können über Prolific rekrutierte Personen ihre Prolific-ID statt einer E"~Mail-Adresse zur Anmeldung verwenden. Die Wahl des Registrierungskanals verändert die experimentelle Durchführung nicht. In beiden Fällen gelten dieselben inhaltlichen Einschlusskriterien. Es ver\-schiebt jedoch die Prüfung der Einschlusskriterien und die technische Umsetzung der Pseudonymisierung auf die Studienplattform.
+
+\section{Maßnahmen zur Verbesserung der Rekrutierungserfolge}
+
+Mehrere Studienmethodische Arbeiten zu Rekrutierung und Retention betonen verständliche Kommunikation, geringe Teilnahmebelastung, Mehrkanal-Rekrutierung, laufende Barrierenanalyse und die Einbindung der Zielgruppe als praktische Voraussetzungen für verwertbare Studien\-ergebnisse \cite{parker2024press2protocol,klompstraChallengesStrategiesEffective2025,anastasiRecruitmentRetentionClinical2024}.
+
+Für bereits angemeldete Teilnehmende wird ein freiwilliges Feedbackformular vorgesehen. Es fragt den Akquisekanal ab und enthält ein Freitextfeld für allgemeine Hinweise. Die Angaben sind anonym und keine Voraussetzung für die Vergütung.
+
+Als nicht monetärer Bonus für die Werbung eines weiteren Teilnehmenden wird ein Zugang zu den Studienergebnissen nach Abschluss der Wirksamkeitsstudie vorgesehen. Zusätzlich wird eine Einordnung der eigenen Rauchverlangen-Werte im Gesamtvergleich angeboten. Die reguläre Auf\-wandsentschädigung bleibt davon unberührt. \cite{anastasiRecruitmentRetentionClinical2024,klompstraChallengesStrategiesEffective2025}.
+
+\section{Ablauf der Teilnahme}
+
+Der Studienbetrieb folgt dem Grundsatz der Datensparsamkeit. Für Organisation und Abrechnung werden E-Mail-Adresse, Wohnsitzland und Bankverbindung der Teilnehmenden gespeichert. Für die Sicherung der Datenqualität werden Alter und Rauchstatus verarbeitet. Die wissenschaftliche Auswertung erfolgt anhand der Selbstberichte zum Rauchverlangen und der experimentellen Bedingung. Fortschrittsinformationen werden so weit wie möglich lokal bei den Teilnehmenden gespeichert.
+
+Eine Studiensituation besteht aus vier Schritten. Zuerst prüft die App, ob der vorgesehene Zeitabstand zur vorherigen Situation eingehalten wurde und ob die App-Nutzung für die verknüpfte E-Mail-Adresse freigegeben ist. Im zweiten Schritt präsentiert sie die Bilder von Auslöserreizen. Dann wird das Cue-Matching beziehungsweise das Cue-Labeling ausgeführt. Bei Cue-Matching ist vor der Auswahl ein kurzer Countdown vorgesehen, damit der Zielreiz zunächst betrachtet wird. Zum Schluss muss das aktuelle Rauchverlangen auf der Skala von 0 bis 100 angegeben werden. Nach 20 verwertbaren Selbstberichten ist die Teilnahme vollständig.
+
+Die Teilnahme ist freiwillig und kann jederzeit abgebrochen werden. Ein Abbruch führt zu keinen Nachteilen. Da die Aufwandsentschädigung an eine vollständige und verwertbare Teilnahme gebunden ist, wird sie nur ausgezahlt, wenn die Teilnahmebedingungen erfüllt sind und alle erforderlichen Selbstberichte vorliegen. Für Teilnehmende aus Deutschland sind 15,00 Euro und für Teilnehmende aus der Schweiz 15,00 Schweizer Franken vorgesehen. Teilnehmende können sich bei technischen Problemen an den Studienverantwortlichen wenden, um die Ursachen zu beheben und gegebenenfalls einen angemessenen Aufschub für die Übermittlung der Berichte zu gewähren.
+
+\section{Installations- und Supportkonzept}
+Die Installation einer direkt verteilten APK ist für manche Zielgruppen eine zusätzliche Hürde. Sicherheitswarnungen können Misstrauen auslösen. Die zweisprachige Anleitung reduziert diese Hürde, ersetzen aber keine barrierearme individuelle Unterstützung.
+
+Bei Supportanfragen werden zunächst App-Version, Bearbeitungsschritt und die clientseitige Fehlermeldung erfasst. Serverseitige Request-IDs und operative Meldungen ermöglichen eine technische Einordnung.

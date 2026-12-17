@@ -4,21 +4,30 @@
 \input{../analysis/app/output/numbers.tex}
 \input{../analysis/testable/output/numbers.tex}
 
-\section{Auswertungsstrategie und gerichtete Hypothese}
-Die mehrtägige App-Studie und die über Prolific rekrutierte, browserbasierte Testable-Erhebung untersuchen den Vergleich von Cue-Labeling mit Cue-Matching. Wegen der unterschiedlichen Zeitabstände und Aufgabenabfolgen werden beide Erhebungen getrennt ausgewertet. Die statistische Untersuchungseinheit ist jeweils die Person, nicht der einzelne Selbstbericht.
+\section{Zwei unterschiedliche Ergebnisse der Wirksamkeitsstudie}
 
-Für jede vollständig teilnehmende Person $i$ werden die zehn Matching- und die zehn Labeling-Werte zunächst gemittelt. Der zentrale Kontrast lautet
-\begin{equation}
- D_i=\overline{Y}_{i,L}-\overline{Y}_{i,M},\qquad
- \widehat{\Delta}=\frac{1}{n}\sum_{i=1}^{n}D_i.
-\end{equation}
-Negative Differenzen bedeuten geringeres Rauchverlangen nach Labeling. Jede Person erhält dasselbe Gewicht. Der Ein-Stichproben-$t$-Test der Personendifferenzen gegen null ist rechnerisch identisch mit einem gepaarten $t$-Test der beiden Personenmittelwerte.
+Die Teilnehmenden der Wirksamkeitsstudie haben die Studienaufgaben entweder in CueLens, der Android App, über mehrere Tage oder auf der Studienplattform testable.org innerhalb zwei Stunden durchgeführt. Dadurch sind zwei Ergebnismengen unter unterschiedlichen Studienbedingungen und in unterschiedlichen Dateiformaten entstanden. Beide Erhebungen werden getrennt ausgewertet.  
 
-Die Forschungsfrage richtet sich auf geringeres Rauchverlangen nach Cue-Labeling. Diese Erwartung wurde aus dem Laborbefund von Tabibnia et al. abgeleitet \cite{tabibnia_cuelabeling_2026}. Bereits das Exposé vom 10.~Mai~2026 sieht in Abschnitt~6.3 eine einseitige Fallzahlplanung mit \texttt{pwr.t.test}, \texttt{type="paired"} und \texttt{alternative="greater"} für eine positiv ausgedrückte Reduktion vor. Für die hier verwendete Differenz Labeling minus Matching kehrt sich das Vorzeichen um. Deshalb wird ein linksseitiger Test mit
-\begin{equation}
- H_0:\mu_D\geq 0\qquad\text{gegen}\qquad H_1:\mu_D<0
-\end{equation}
-bei $\alpha=0{,}05$ verwendet; in R entspricht dies \texttt{alternative="less"}. Die zuvor zweiseitige Testable-Auswertung wird entsprechend ersetzt. Diese Anpassung erfolgt nach Kenntnis der Testable-Ergebnisse und ist keine nachträgliche Präregistrierung; die Testable-Auswertung bleibt explorativ. Die App-Auswahlregeln und die gerichtete Testentscheidung wurden vor der hier berichteten Berechnung des App-Effekts festgelegt.
+Untersucht wird der Vergleich von Cue-Labeling mit Cue-Matching. Die statistische Auswertung erfolgt auf der Ebene der Personen. Für jede der \(n\) vollständig teilnehmenden Personen \(i\) werden zunächst jeweils der Mittelwert \(\overline{R}_{i,\mathrm{M}}\) der zehn Rauchverlangen"~Werte der Cue"~Matching"~Bedingung und der Mittelwert \(\overline{R}_{i,\mathrm{L}}\) der zehn Rauchverlangen"~Werte der Cue-Labeling-Bedingung ermittelt. Aus den personenbezogenen Mittelwerten werden die individuelle Differenz
+\begin{align}
+	D_i &= \overline{R}_{i,\mathrm{L}}-\overline{R}_{i,\mathrm{M}} \label{eq:idiff} \\
+\intertext{und anschließend die mittlere Differenz}
+	\overline{D} &= \frac{1}{n}\sum_{i=1}^{n}D_i
+\end{align}
+gebildet. Negative Differenzen bedeuten geringeres Rauchverlangen nach Cue-Labeling. 
+
+Die Forschungsfrage der Wirksamkeitsstudie ist auf geringeres Rauchverlangen nach Cue"~Labeling als nach Cue-Matching gerichtet. Diese Erwartung wurde aus den Ergebnissen der Laborstudie von Tabibnia et al. abgeleitet. Die Nullhypothese \(H_0\) zum Erwartungswert \(\mu_D\) der individuellen Differenzen lautet
+\begin{align}
+	H_0 &: \mu_D\geq 0.
+\intertext{Die zugehörige Alternativhypothese lautet}
+	H_1 &: \mu_D<0.
+\end{align}
+
+Die Nullhypothese wird mit einem linksseitigen t-Test für verbundene Stichproben auf einem Signifikanzniveau von \(\alpha = 0{,}05\) geprüft. Das entspricht in R dem Aufruf 
+
+\begin{center}
+    \lstinline[language=R,basicstyle=\ttfamily]| t.test(R_L, R_M, paired = TRUE, alternative = "less")|.
+\end{center}
 
 Berichtet werden die mittlere Differenz, ihre Standardabweichung $s_D$, der einseitige $p$-Wert und die standardisierte Differenz $d_z=\widehat{\Delta}/s_D$. Zusätzlich wird zur Darstellung der Schätzunsicherheit ein \emph{zweiseitiges} 95\,\%-Konfidenzintervall angegeben:
 \begin{equation}
@@ -27,11 +36,81 @@ Berichtet werden die mittlere Differenz, ihre Standardabweichung $s_D$, der eins
 Dieses Schätzintervall ist kein zweiseitiger Hypothesentest. Seine Nullüberdeckung ist nicht das Entscheidungskriterium des einseitigen Tests bei $\alpha=0{,}05$. Der Test setzt unabhängige Personendifferenzen und eine hinreichende Angemessenheit der Normalverteilungsannahme für diese Differenzen voraus. Ohne zusätzliche Ausgangsmessung beschreibt der Kontrast einen Unterschied zwischen Bedingungen, keine direkt gemessene Abnahme gegenüber einem individuellen Ausgangszustand.
 
 \section{Auswertung der mehrtägigen App-Studie}
+
+	\section{Vorbereitung der Auswertung}
+
+Aus der Datenbanktabelle \texttt{self\_reports} wurden per Datenexport alle Zeilen in einer CSV"~Datei mit dem Namen \texttt{self\_reports.csv} gespeichert. Jede Zeile der Datei enthält den App-Token-Hash für die Gruppierung nach Teilnehmenden, die Bedingung Cue-Matching oder Cue"~Labeling, den Rauchverlangen"~Wert und ein Flag für die Unterscheidung zwischen echter Studienteilnahme und Testdatensatz. Listing \ref{lst:filter} enthält das R-Skript zur Vorbereitung der Daten für die Auswertung. 
+
+\begin{codebox}
+\begin{lstlisting}[
+    language=R,
+    basicstyle=\ttfamily\color{black}\small,
+    keywordstyle=\color{bhtBlue}\bfseries,
+    identifierstyle=\color{black},
+    escapeinside={(*@}{@*)},
+]
+(*@\codezahl{1}@*)daten <- subset(
+		read.csv(
+			 "self_reports.csv", 
+			 header = FALSE, 
+			 col.names = c("pseudonym", "bedingung", "wert", "test")
+		), 
+		test == 0
+)
+
+(*@\codezahl{2}@*)daten <- subset(daten, ave(wert, pseudonym, FUN = length) == 20)
+
+(*@\codezahl{3}@*)write.csv(daten, "self_reports_complete.csv", row.names = FALSE)
+\end{lstlisting}
+\end{codebox}
+\begingroup
+\captionof{lstlisting}{Filterung der Selbstberichte}
+\label{lst:filter}
+\endgroup
+
+In der mit \schritt{1} markierten Zeile wird die CSV-Datei eingelesen, die Spalten werden benannt und Testdaten herausgefiltert. Bei \schritt{2} werden ausschließlich vollständige Teilnahmen mit zwanzig Selbstberichten berücksichtigt. In der mit \schritt{3} markierten Zeile werden schließlich die vorbereiteten Daten in eine separate Datei gespeichert.
+
+\pagebreak
+
+Im nächsten Schritt kann die vorbereitete Datei zeilenweise ausgewertet werden. Listing \ref{lst:ttest} enthält den R-Code für den einseitigen gepaarten t-Test.
+
+\begin{codebox}
+\begin{lstlisting}[
+    language=R,
+    basicstyle=\ttfamily\color{black}\small,
+    keywordstyle=\color{bhtBlue}\bfseries,
+    identifierstyle=\color{black},
+    escapeinside={(*@}{@*)},
+]
+(*@\codezahl{1}@*)daten <- read.csv("self_reports_complete.csv")
+
+(*@\codezahl{2}@*)mittelwerte <- with(daten,
+  tapply(wert, list(pseudonym, bedingung), mean)
+)
+
+(*@\codezahl{3}@*)t.test(
+  mittelwerte[, "CUE_LABELING"],
+  mittelwerte[, "CUE_MATCHING"],
+  paired = TRUE, alternative = "less"
+)
+\end{lstlisting}
+\end{codebox}
+\begingroup
+\captionof{lstlisting}{Einseitiger gepaarter t-Test}
+\label{lst:ttest}
+\endgroup
+
+In der mit \schritt{1} gekennzeichneten Zeile wird die im vorherigen Schritt vorbereitete Datei eingelesen. 
+
+Die Anweisung \schritt{2} berechnet den Mittelwert der Rauchverlangen-Werte pro Person und Bedingung. Dabei entsteht eine Matrix mit einer Zeile pro teilnehmender Person und jeweils einer Spalte für die Bedingungen Cue-Labeling und Cue-Matching. In den Spalten für die beiden Bedingungen befinden sich die in der Gleichung \ref{eq:idiff} für die individuelle Differenz aufgeführten Komponenten \(\overline{R}_{i,\mathrm{L}}\) und \(\overline{R}_{i,\mathrm{M}}\).
+
+In der Anweisung \schritt{3} werden die Mittelwerte in einem t-Test verglichen. Durch die Angabe \texttt{paired = TRUE} werden nur jeweils die Mittelwerte derselben Person miteinander verglichen. Die Angabe `alternative = "less"` bewirkt, dass die gerichtete Alternativhypothese \(H_1: \mu_D < 0\) geprüft wird.
+
 \label{sec:app-auswertung}
 \subsection{Analysestichprobe und Datenqualität}
-Der Export \texttt{self\_reports.csv} enthält \AppRawRows{} Zeilen ohne Kopfzeile. Seine vier Spalten enthalten die Teilnehmerkennung, die Studienbedingung, den Craving-Wert und eine Testkennzeichnung. Zunächst werden alle \AppTestRows{} Zeilen mit Testkennzeichnung~1 ausgeschlossen. Die verbleibenden \AppNonTestRows{} Berichte gehören zu \AppNonTestIds{} Kennungen. Anschließend werden ausschließlich Kennungen mit genau zehn Cue-Matching- und zehn Cue-Labeling-Einträgen berücksichtigt. So verbleiben \AppN{} vollständige Teilnahmen mit \AppCompleteRows{} Berichten. Die übrigen \AppIncompleteIds{} Kennungen umfassen zusammen \AppExcludedRows{} Berichte, ausschließlich nach Matching, und gehen nicht in den Bedingungsvergleich ein. Fehlende Werte werden nicht imputiert; es erfolgt kein Ausschluss aufgrund der Richtung oder Größe einer Personendifferenz.
+Der Export \texttt{self\_reports.csv} enthält \AppRawRows{} Zeilen ohne Kopfzeile. Seine vier Spalten enthalten die Teilnehmerkennung, die Studienbedingung, den Rauchverlangen-Wert und eine Testkennzeichnung. Zunächst werden alle \AppTestRows{} Zeilen mit Testkennzeichnung~1 ausgeschlossen. Die verbleibenden \AppNonTestRows{} Berichte gehören zu \AppNonTestIds{} Kennungen. Anschließend werden ausschließlich Kennungen mit genau zehn Cue-Matching- und zehn Cue-Labeling-Einträgen berücksichtigt. So verbleiben \AppN{} vollständige Teilnahmen mit \AppCompleteRows{} Berichten. Die übrigen \AppIncompleteIds{} Kennungen umfassen zusammen \AppExcludedRows{} Berichte, ausschließlich nach Matching, und gehen nicht in den Bedingungsvergleich ein. Fehlende Werte werden nicht imputiert; es erfolgt kein Ausschluss aufgrund der Richtung oder Größe einer Personendifferenz.
 
-Alle berücksichtigten Craving-Werte liegen im zulässigen Bereich von 0 bis 100. Der Export enthält weder Alter noch Zeitstempel oder eindeutige Situationsnummern. Eine Altersgruppenanalyse, die Prüfung der dreistündigen Mindestabstände und eine unabhängige Erkennung mehrfach übertragener Situationen sind anhand dieser Datei nicht möglich. Die Vollständigkeitsprüfung bezieht sich daher auf die Anzahl der exportierten Einträge je Kennung und Bedingung. Die Prüfung der Teilnahmevoraussetzungen ist nicht aus diesem Export rekonstruierbar. Die \AppN{} vollständigen Teilnahmen liegen unter dem im Exposé angestrebten Umfang von 68 auswertbaren Personen.
+Alle berücksichtigten Rauchverlangen-Werte liegen im zulässigen Bereich von 0 bis 100. Der Export enthält weder Alter noch Zeitstempel oder eindeutige Situationsnummern. Eine Altersgruppenanalyse, die Prüfung der dreistündigen Mindestabstände und eine unabhängige Erkennung mehrfach übertragener Situationen sind anhand dieser Datei nicht möglich. Die Vollständigkeitsprüfung bezieht sich daher auf die Anzahl der exportierten Einträge je Kennung und Bedingung. Die Prüfung der Teilnahmevoraussetzungen ist nicht aus diesem Export rekonstruierbar. Die \AppN{} vollständigen Teilnahmen liegen unter dem im Exposé angestrebten Umfang von 68 auswertbaren Personen.
 
 \subsection{Ergebnisse}
 Das mittlere personenbezogene Rauchverlangen beträgt nach Matching \AppM{} Punkte (SD \AppSDM{}) und nach Labeling \AppL{} Punkte (SD \AppSDL{}). Die mittlere Differenz Labeling minus Matching beträgt \AppDiff{} Punkte (SD der Differenzen \AppSDDiff{}; zweiseitiges 95\,\%-KI [\AppLower{}; \AppUpper{}]). Der einseitige gepaarte Vergleich ergibt $t(\AppDF)=\AppT$, $p=\AppP$ und $d_z=\AppDz$. Die Daten liefern somit keinen statistisch signifikanten Nachweis geringeren Rauchverlangens nach Cue-Labeling.
@@ -41,7 +120,7 @@ Bei \AppNegative{} Personen liegt der Mittelwert nach Labeling niedriger, bei \A
 \section{Explorative Auswertung der Testable-Erhebung}
 \label{sec:testable-auswertung}
 \subsection{Analysestichprobe und Datenqualität}
-Von den 68 Ergebnisdateien der Testable-Studie besitzt eine keine Teilnehmerkennung, da sie aus einem Testlauf stammt; eine andere Sitzung enthält einen zusätzlichen Craving-Wert und keinen Bericht für eine vorgesehene Trial-Zeile. Beide gehen nicht in die Hauptanalyse ein. Diese umfasst \TestableN{} Personen mit jeweils zwanzig eindeutig zugeordneten und gültigen Berichten, insgesamt 1320 Messwerte. Alle erfüllen die im Trial-File implementierten Screening-Grenzen von mindestens 30 Jahren und mindestens zehn Zigaretten pro Tag. Das mittlere Alter beträgt \TestableAge{} Jahre (Spannweite 30--67), die angegebene tägliche Zigarettenzahl im Mittel \TestableCigs{} (Spannweite 10--25). Die obere App-Altersgrenze von 65 Jahren war im Testable-Screening nicht umgesetzt.
+Von den 68 Ergebnisdateien der Testable-Studie besitzt eine keine Teilnehmerkennung, da sie aus einem Testlauf stammt; eine andere Sitzung enthält einen zusätzlichen Rauchverlangen-Wert und keinen Bericht für eine vorgesehene Trial-Zeile. Beide gehen nicht in die Hauptanalyse ein. Diese umfasst \TestableN{} Personen mit jeweils zwanzig eindeutig zugeordneten und gültigen Berichten, insgesamt 1320 Messwerte. Alle erfüllen die im Trial-File implementierten Screening-Grenzen von mindestens 30 Jahren und mindestens zehn Zigaretten pro Tag. Das mittlere Alter beträgt \TestableAge{} Jahre (Spannweite 30--67), die angegebene tägliche Zigarettenzahl im Mittel \TestableCigs{} (Spannweite 10--25). Die obere App-Altersgrenze von 65 Jahren war im Testable-Screening nicht umgesetzt.
 
 \subsection{Ergebnisse}
 Die personenbezogenen Mittelwerte des Rauchverlangens betragen nach Matching \TestableM{} Punkte (SD \TestableSDM{}) und nach Labeling \TestableL{} Punkte (SD \TestableSDL{}). Die mittlere Differenz Labeling minus Matching ist \TestableDiff{} Punkte (SD der Differenzen \TestableSDDiff{}; zweiseitiges 95\,\%-KI [\TestableLower{}; \TestableUpper{}]). Der einseitige gepaarte Vergleich ergibt $t(65)=\TestableT$, $p=\TestableP$ und $d_z=\TestableDz$. Damit liefern auch diese Daten keinen statistisch signifikanten Nachweis geringeren Rauchverlangens nach Labeling.
@@ -50,7 +129,7 @@ Bei 32 Personen ist der Mittelwert nach Labeling niedriger, bei 32 höher; bei z
 \begin{figure}[htbp]
  \centering
  \includegraphics[width=\linewidth]{individuelle_differenzen.png}
- \caption{Personendifferenzen des Cravings (Labeling minus Matching) bei 66 vollständigen Testable-Teilnahmen}
+ \caption{Personendifferenzen des Rauchverlangens (Labeling minus Matching) bei 66 vollständigen Testable-Teilnahmen}
  \label{fig:testable-paired}
 \end{figure}
 

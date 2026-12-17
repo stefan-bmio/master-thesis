@@ -44,6 +44,53 @@
 \usepackage{xltabular}
 \usepackage{booktabs}
 \usepackage{caption}
+\captionsetup[lstlisting]{
+	position=bottom,
+	aboveskip=4pt,
+	belowskip=6pt
+}
 \usepackage{changepage}
 \setlength{\parskip}{6pt}
 \usepackage{textgreek}
+\usepackage{tikz}
+\newcommand{\schritt}[1]{%
+    \tikz[baseline=(zahl.base)]{
+        \node[draw, circle, inner sep=1pt,
+              minimum size=1em,
+              font=\footnotesize
+	] (zahl) {#1};
+    }%
+}
+
+\newcommand{\codezahl}[1]{%
+    \rlap{%
+        \makebox[\linewidth][r]{%
+            \tikz[baseline=(zahl.base)]{
+                \node[
+                    draw,
+                    circle,
+                    inner sep=1pt,
+                    minimum size=1.5em,
+                    font=\footnotesize
+                ] (zahl) {#1};
+            }%
+        }%
+    }%
+}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{breakable}
+
+\definecolor{codebackground}{RGB}{240,244,248}
+\newtcolorbox{codebox}{
+    colback=codebackground,
+    colframe=codebackground,
+    boxrule=0pt,
+    arc=0pt,
+    boxsep=0pt,
+    left=7pt,
+    right=5pt,
+    top=2pt,
+    bottom=3pt,
+    breakable
+}

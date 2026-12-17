@@ -15,35 +15,91 @@ Die CueLens-App wird für die Betriebssysteme Android und iOS entwickelt. Als En
 
 Die grundlegende Funktionalität der App stellt moderate Anforderungen an die Endgeräte. Bilddarstellungen im Vollbild und Buttons mit Grafik oder Text sind auf allen gängigen Smartphones möglich. Auch die gängigen Displaygrößen sind für den vorgesehenen Zweck akzeptabel. Tablets sind mindestens genauso gut geeignet wie Smartphones.
 
-Die Downloadgrößen des Android-Packages (APK) und des iOS-Archivs (IPA) betragen jeweils circa 50 MB, wenn nur die Grundfunktionen der App enthalten sind. Der Payload aller 20 Übertragungen von Selbstberichten beträgt insgesamt weniger als 200 KB. Info-Nachrichten und Formulare bestehen aus JSON und Text. Wissenschaftliche Selbstberichte enthalten im Wesentlichen UUID, Craving-Wert und App-Version. Bilder werden nicht übertragen. Eine mobile Datenverbindung reicht technisch aus, für Installation und größere Dokumentdownloads wird dennoch WLAN empfohlen.
+Die Downloadgrößen des Android-Packages (APK) und des iOS-Archivs (IPA) betragen jeweils circa 50 MB, wenn nur die Grundfunktionen der App enthalten sind. Der Payload aller 20 Übertragungen von Selbstberichten beträgt insgesamt weniger als 200 KB. Info-Nachrichten und Formulare bestehen aus JSON und Text. Wissenschaftliche Selbstberichte enthalten im Wesentlichen UUID, Rauchverlangen-Wert und App-Version. Eine mobile Datenverbindung reicht technisch aus, für Installation und größere Dokumentdownloads wird dennoch WLAN empfohlen.
 
-Der lokale Persistenzbedarf ist ebenfalls gering. Die App speichert den Studienfortschritt, den nächsten erlaubten Startzeitpunkt und die zufällig erzeugte Reihenfolge der Cue-Matching-Auf\-gaben. Diese Datenstruktur besteht aus wenigen Ganzzahlen, Zeitstempeln und einer kommagetrennten Indexliste.
+Der Speicherplatzbedarf ist ebenfalls gering. Die App speichert den Fortschritt bei der Bearbeitung der Studienaufgaben, den nächsten erlaubten Startzeitpunkt und die zufällig erzeugte Reihenfolge der Cue-Matching-Auf\-gaben. Diese Datenstruktur besteht aus wenigen Ganzzahlen, Zeitstempeln und einer kommagetrennten Indexliste.
 
 \section{KI-Funktionalität}
 
-Das KI-Feature stellt deutlich höhere Ansprüche an Rechen- und Speicherkapazität. Eigene Bilder sollen im Sinne des Datenschutzes und des Schutzes der Urheberrechte nicht an Dritte und auch nicht an eigene Cloud-Anwendungen übermittelt werden. Stattdessen soll ein Classifier innerhalb der App die Bildklassifizierung vornehmen. Vortrainierte Classifier-Modelle sind mehrere hundert MB groß und erhöhen die App-Downloadgröße entsprechend. Mit dem Modell MobileCLIP S2 dauerte die Klassifizierung eines Bildes in einem Test ungefähr fünf Sekunden auf einem Preis-Leistungs-Smartphone. Es wurden 750~GB Arbeitsspeicher beansprucht, und die Präzision blieb unter den Erwartungen. Ein eigens für diesen Zweck trainiertes Modell würde alle diese Werte verbessern.
+Das KI-Feature stellt deutlich höhere Ansprüche an Rechen- und Speicherkapazität. Eigene Bilder sollen im Sinne des Datenschutzes und des Schutzes der Urheberrechte nicht an Dritte und auch nicht an eigene Cloud-Anwendungen übermittelt werden. Stattdessen soll ein Classifier innerhalb der App die Bildklassifizierung vornehmen. Google stellt mit dem ML Kit \cite{google_mlkit} ein Software Development Kit bereit, das unter anderem genau diese Bilderkennung in Android-Apps ermöglicht. Mit dem Image Labeling API \cite{google_mlkit_image_labeling} kann auf ein vortrainiertes KI-Modell mit über 400 Klassen zugegriffen werden. Die für die CueLens-App vorgesehen Klassen sind darin nicht eingeschlossen. Es muss deshalb Modellgewichte eigens für diesen Zweck nachtrainiert werden. Dateien, die derartige Gewichte enthalten sind unter 15 MB groß. Die Bilderkennung steigert auch den Gesamtbedarf an Arbeitspeicher des Geräts. Während der Ausführung der App bleibt dieser unter 200 MB.
 
-In Bezug auf die Android-Version sind die Anforderung des KI-Features ebenfalls moderat. Es wird in jedem Fall LiteRT und somit mindestens das SDK-Level 23 benötigt \cite{google_litert_android_2026}. Die produktive CueLens-App verwendet als minimale Plattform Android 7.0 beziehungsweise API-Level 24. Sie wird gegen das aktuelle Android-SDK 36 kompiliert und auf dieses Ziel-SDK ausgerichtet. Mit dieser Untergrenze stehen die für die Implementierung benötigten Sicherheits- und Hintergrundmechanismen zur Verfügung, insbesondere Android Keystore, AES-GCM, DataStore und WorkManager. Ältere Android-Geräte können die App nicht installieren.
+In Bezug auf die Android-Version sind die Anforderung des KI-Features ebenfalls moderat. Es wird in jedem Fall LiteRT und somit mindestens das SDK-Level 23 benötigt \cite{google_litert_android_2026}. Die produktive CueLens-App verwendet als minimale Plattform Android 7.0 beziehungsweise API-Level 24. Sie wird gegen das aktuelle Android-SDK 36 kompiliert und auf dieses Ziel-SDK ausgerichtet. Ältere Android-Geräte können die App nicht installieren.
 
 Das Deployment Target der Apple-Anwendung liegt bei iOS beziehungsweise iPadOS 17.0. Die Implementierung wurde so angelegt, dass dasselbe App-Target sowohl auf iPhone als auch auf iPad betrieben werden kann.
 
 \section{Lokaler Speicher und Gerätesicherheit}
 
-Das App-Token wird mit einem 256-Bit-AES-Schlüssel im GCM-Modus verschlüsselt. Dieser Schlüssel wird über den Android Keystore verwaltet. Die Funktion steht auf allen unterstützten Geräten grundsätzlich zur Verfügung, kann aber durch Herstellerimplementierung, Gerätezustand oder eine beschädigte Schlüsseldatenbank beeinträchtigt werden. Kann der Schlüssel nicht mehr geladen werden oder schlägt die Authentizitätsprüfung fehl, verwendet die App das Token nicht und erfordert einen Supportvorgang.
+Das App-Token wird mit einem 256-Bit-Schlüssel im Verfahren \enquote{Advanced Encryption Standard} (AES) verschlüsselt. Der Schlüssel wird über den Android Keystore verwaltet. Die Funktion steht auf allen unterstützten Geräten grundsätzlich zur Verfügung, kann aber durch Herstellerimplementierung, Gerätezustand oder eine beschädigte Schlüsseldatenbank beeinträchtigt werden. Kann der Schlüssel nicht mehr geladen werden oder schlägt die Authentizitätsprüfung fehl, verwendet die App das Token nicht und erfordert einen Supportvorgang.
 
-Fortschritt, nächste Freigabezeit, Aufgabenreihenfolge, ausstehender Craving-Wert und Abrechnungscode werden in privaten App-Einstellungen gespeichert. Der benötigte Speicherplatz ist im Verhältnis zu Bildern und Programmbibliotheken vernachlässigbar. Die Android-Sicherung und die allgemeine Datenextraktion sind deaktiviert, damit diese Werte nicht in reguläre Geräte- oder Cloudbackups aufgenommen werden.
+Fortschritt, nächste Freigabezeit, Aufgabenreihenfolge, ausstehender Rauchverlangen-Wert und Abrechnungscode werden in privaten App-Einstellungen gespeichert. Der benötigte Speicherplatz ist im Verhältnis zu Bildern und Programmbibliotheken vernachlässigbar. Die Android-Sicherung und die allgemeine Datenextraktion sind deaktiviert, damit diese Werte nicht in reguläre Geräte- oder Cloudbackups aufgenommen werden.
 
-Das App-Token wird unter iOS im Keychain gespeichert, der Studienfortschritt in einer atomar geschriebenen und vom Backup ausgeschlossenen Datei im App-Container. 
+Das App-Token wird unter iOS im Keychain und der Studienfortschritt in einer vom Backup ausgeschlossenen Datei im App-Container gespeichert.
 
 \section{Hintergrundarbeit und Energiesparmechanismen}
 
-Eine periodische WorkManager-Aufgabe prüft, ob neue Info-Nachrichten vorliegen. Die Aufgabe ist auf einen Intervall von 24 Stunden mit einem Flexfenster von sechs Stunden und eine vorhandene Netzwerkverbindung eingestellt. Bei vorübergehenden Netzwerkproblemen verwendet sie exponentielles Backoff. Das Betriebssystem bestimmt den tatsächlichen Ausführungszeitpunkt und kann die Prüfung wegen App-Standby oder Energiesparmodus verschieben.
+Eine periodische Hintergrundaufgabe prüft, ob neue Info-Nachrichten vorliegen. Die Aufgabe ist auf einen Intervall von 24 Stunden mit einem Flexfenster von sechs Stunden und eine vorhandene Netzwerkverbindung eingestellt. Bei vorübergehenden Netzwerkproblemen verwendet sie exponentielles Backoff. Das Betriebssystem bestimmt den tatsächlichen Ausführungszeitpunkt und kann die Prüfung wegen App-Standby oder Energiesparmodus verschieben.
 
-Erinnerungen an die nächste Studiensituation werden als einmalige, eindeutige Aufgaben über WorkManager geplant. Auch diese Aufgaben sind nicht sekundengenau. Die App prüft beim Ausführen erneut die gespeicherte Freigabezeit. Wird ein Worker zu früh gestartet, wird er für die verbleibende Zeit neu eingeplant. Damit kann eine Erinnerung verspätet, aber nicht vor Ablauf der Sperrzeit angezeigt werden.
+Erinnerungen an die nächste Studiensituation werden als einmalige Aufgaben geplant. Auch diese Aufgaben sind nicht sekundengenau. Die App prüft beim Ausführen erneut die gespeicherte Freigabezeit. Wird ein Worker zu früh gestartet, wird er für die verbleibende Zeit neu eingeplant. Damit kann eine Erinnerung verspätet, aber nicht vor Ablauf der Sperrzeit angezeigt werden.
 
 \section{Anforderungen des KI-Prototyps}
 
 Der getrennte KI-Prototyp verwendet ebenfalls mindestens Android-API Level 24. Die TFLite-Modelle werden als unkomprimierte Assets eingebunden, damit sie direkt speicherabgebildet werden können.
 
-Die Vorverarbeitung benötigt genügend Arbeitsspeicher, um ein ausgewähltes Bild zu decodieren, zu orientieren, quadratisch zuzuschneiden und auf 224 mal 224 RGB-Pixel zu skalieren. Hinzu kommen Modellgewichte, Interpreter und Zwischenaktivierungen. Die meisten gängigen Smartphones erfüllen diese Anforderung.
+Die Vorverarbeitung benötigt genügend Arbeitsspeicher, um ein ausgewähltes Bild zu decodieren, zu orientieren, quadratisch zuzuschneiden und zu skalieren. Hinzu kommen Modellgewichte, Interpreter und Zwischenaktivierungen. Die meisten gängigen Smartphones erfüllen diese Anforderung.
 
+\begin{table}[htbp]
+    \centering
+    \caption{Technische Anforderungen an Endgeräte}
+    \label{tab:technische-anforderungen-endgeraete}
+    \renewcommand{\arraystretch}{1.3}
+    \small
+    \begin{tabularx}{\textwidth}{
+        @{}
+        >{\raggedright\arraybackslash}X
+        ll
+        @{}
+    }
+        \toprule
+        \textbf{Anforderung}
+        & \textbf{Android}
+        & \textbf{iOS} \\
+        \midrule
+        Gerätetyp
+        & Smartphone, Tablet
+        & iPhone, iPad \\
+        Betriebssystem
+        & Android $\geq$ 7.0
+        & iOS/iPadOS $\geq$ 17.0 \\
+        Technische Mindestversion
+        & API-Level 24
+        & Deployment Target 17.0 \\
+        Internetzugang
+        & WLAN oder Mobilfunk
+        & WLAN oder Mobilfunk \\
+        Bildschirm
+        & Farbdisplay
+        & Farbdisplay \\
+        Eingabemöglichkeit
+        & Touchscreen
+        & Touchscreen \\
+        Persistenter Speicher
+        & ca.~50\,MB
+        & ca.~50\,MB \\
+        Arbeitsspeicher
+        & Gering
+        & Gering \\
+        Arbeitsspeicher für KI-Inferenz
+        & ca.~200\,MB 
+        & entfällt \\
+        Schlüsselspeicher
+        & Android Keystore
+        & iOS Keychain \\
+        Kamerazugriff
+        & Nicht erforderlich
+        & Nicht erforderlich \\
+        Dedizierte KI-Hardware
+        & Nicht erforderlich
+        & Nicht erforderlich \\
+        \bottomrule
+    \end{tabularx}
+\end{table}

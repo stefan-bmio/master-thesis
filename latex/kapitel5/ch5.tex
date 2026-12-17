@@ -9,7 +9,9 @@
 
 \chapter{Appentwicklung}
 
-Die folgenden Aspekte wurden bei der Gestaltung der App besonders berücksichtigt, um für eine positive Nutzungserfahrung zu sorgen.
+Bei der Entwicklung von CueLens wird ein agiler, iterativer Ansatz verfolgt. Ein erster technischer Durchstich besteht aus einer lauffähigen Android-App und einem lokalen API-Endpunkt. Darauf aufbauend werden die für die Wirksamkeitsstudie erforderlichen Features und Auswertungen hinzugefügt. Da es sich um ein Pilotprojekt handelt, kann bereits ein Minimum Viable Product (MVP) in einer produktiven Umgebung bereitgestellt werden. Erweiterungen aufgrund von Feedback der Benutzenden ist Bestandteil der Planung.
+
+Die folgenden Aspekte werden bei der Gestaltung der App besonders berücksichtigt, um für eine positive Nutzungserfahrung zu sorgen.
 
 \begin{tabularx}{\textwidth} {
   >{\raggedright\arraybackslash}p{3cm}
@@ -42,31 +44,31 @@ Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wiede
 
 Die Struktur des Softwaresystems orientiert sich an den Prüfaspekten der BSI TR-03161 für mobile Anwendungen, Web-Anwendungen und Hintergrundsysteme \cite{bsi_tr03161_mobile_2024,bsi_tr03161_web_2024,bsi_tr03161_backend_2024}. Die Richtlinie dient als Checkliste, um Datensparsamkeit, Eingabevalidierung, Transportabsicherung, Speichersicherheit, Fehlerbehandlung und den Umgang mit Drittanbieterbibliotheken nachvollziehbar zu dokumentieren.
 
-Die Android-App ist in Kotlin als native Anwendung mit Jetpack Compose umgesetzt. Die App verwendet eine einzige Activity und hält den Interaktionszustand innerhalb der Com\-pose-Ober\-fl"a\-che. Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der aktuelle Aufgabenindex, der Zeitpunkt der nächsten freigegebenen Studiensituation und der im Craving-Slider ausgewählte Zahlenwert. Der lokale Fortschritt wird mittels \texttt{SharedPreferences} persistiert. Gespeichert werden die Anzahl abgeschlossener Studiensituationen, der nächste erlaubte Startzeitpunkt, die zufällig erzeugte Reihenfolge der Cue-Matching-Aufgaben, das App-Token, ein ausstehender Craving-Wert und ein noch zu bestätigender Abrechnungscode.
+Die Android-App ist in Kotlin als native Anwendung mit Jetpack Compose umgesetzt. Die App verwendet eine einzige Activity und hält den Interaktionszustand innerhalb der Compose"~Oberfläche. Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der aktuelle Aufgabenindex, der Zeitpunkt der nächsten freigegebenen Studiensituation und der mit dem Slider ausgewählte Rauchverlangen-Wert. Mittels \texttt{SharedPreferences} wird der Fortschritt bei den Studienaufgaben lokal persistiert. Es werden die Anzahl abgeschlossener Studiensituationen, der nächste erlaubte Startzeitpunkt, die zufällig erzeugte Reihenfolge der Cue"~Matching"~Auf\-gaben, das App-Token, ein ausstehender Rauchverlangen-Wert und ein noch zu bestätigender Abrechnungscode gespeichert.
 
 Der Startbildschirm zeigt den Studienfortschritt, die verbleibende Sperrzeit und den Start des nächsten Durchgangs. Ein Durchgang besteht aus fünf Zuordnungsaufgaben und der anschließenden Angabe des aktuellen Rauchverlangens. Die ersten zehn Durchgänge verwenden Cue-Matching, die folgenden zehn Durchgänge Cue-Labeling. Auf jeden Durchgang folgt eine Pause von mindestens drei Stunden.
 
 Die Interaktion ist bewusst einfach gehalten. Beim Cue-Matching werden die beiden Bildoptionen links und rechts zufällig vertauscht. Zusätzlich wird nach der Präsentation des Cue-Bildes ein Countdown von vier Sekunden angezeigt, bevor die Antwortoptionen aktiv werden. Damit soll vermieden werden, dass Teilnehmende ohne Betrachtung des Zielreizes sofort eine Option antippen. Beim Cue-Labeling werden auch die beiden Wortoptionen zufällig angeordnet. Ein Tippen auf eines der beiden Bilder oder Wörter führt zur nächsten Aufgabe.
 
-Die Apple-Portierung wurde als eigenständige native Anwendung umgesetzt. Die Darstellungsschicht besteht aus SwiftUI-Views, deren Zustände durch ein zentrales App-Modell bereitgestellt werden. Abläufe wie Aktivierung, Persistenz und Netzwerkkoordination werden über dieselbe fachliche Trennung wie in der Android-Anwendung abgebildet, nutzen jedoch die nativen Apple-Frameworks.
+Die Apple-Portierung wurde als eigenständige native Anwendung umgesetzt. Die Darstellungsschicht besteht aus SwiftUI-Views. Abläufe wie Aktivierung, Persistenz und Netzwerkkoordination werden über dieselbe fachliche Trennung wie in der Android-Anwendung abgebildet, nutzen jedoch die nativen Apple-Frameworks.
 
-\section{Craving-Übertragung, Pseudonymisierung und Sicherheitskonzept}
+\section{Datenübertragung, Pseudonymisierung und Sicherheitskonzept}
 
-Die Craving-Selbstberichte werden als ganzzahlige Werte zwischen 0 und 100 geführt und erst nach Abschluss der fünf Aufgaben eines Durchgangs übertragen. Die App sendet den Wert als JSON-Payload per HTTP-\texttt{PUT} an \texttt{submit.php}. Zusätzlich enthält der Selbstbericht das lokal gespeicherte \texttt{app\_token} und die App-Version. Durchgangsindex und Studienbedingung werden im Backend aus dem bisherigen Studienfortschritt abgeleitet.
+Die Selbstberichte zum Rauchverlangen werden als ganzzahlige Werte zwischen 0 und 100 erfasst und erst nach Abschluss der fünf Aufgaben eines Durchgangs übertragen. Die App sendet den Wert als JSON-Payload per HTTP-\texttt{PUT} an \texttt{submit.php}. Zusätzlich enthält der Selbstbericht das lokal gespeicherte \texttt{app\_token} und die App-Version. Durchgangsindex und Studienbedingung werden im Backend aus dem bisherigen Studienfortschritt abgeleitet.
 
 Vor der ersten Übertragung eines Selbstberichts ist eine Aktivierung erforderlich. Dafür sendet die App die E"~Mail-Adresse aus der Registrierung an \texttt{activate.php}. Der Server prüft, ob diese Adresse in der Tabelle \texttt{register} vorhanden ist, die Einwilligungen und das Double-Opt-In bestätigt sind und noch kein App-Token ausgegeben wurde. Bei gültiger Registrierung erzeugt der Server ein zufälliges UUID-v4-App-Token, gibt dieses an die App zurück und setzt in \texttt{register} den Zeitstempel \texttt{app\_token\_issued\_at}. Weder das App-Token noch dessen Hash werden in der Registrierungsdatenbank gespeichert.
 
 Aus dem App-Token wird ein Pseudonym für die Selbstberichte in Form eines SHA256-Hash gebildet. Dieses Pseudonym wird in \texttt{self\_reports} gespeichert und erlaubt es, mehrere Selbstberichte derselben App-Installation zusammenzuführen. In der Berichtstabelle befinden sich keine Informationen, mit denen Teilnehmende direkt identifiziert werden können.
 
-Bei Übertragung des zwanzigsten Craving-Werts erzeugt der Server einen UUID-v4-Abrech\-nungs\-code, speichert ihn in der Tabelle \texttt{compensation\_code} und gibt ihn an die App zurück. Die App speichert diesen Code lokal, bis sie ihn mit einem separaten \texttt{PUT} bestätigt hat. Der Server setzt dabei \texttt{confirmed\_at} und antwortet mit \texttt{HTTP 204}. Der Abrechnungscode muss von der registrierten E-Mail-Adresse bestätigt werden.
+Bei Übertragung des zwanzigsten Rauchverlangen-Werts erzeugt der Server einen UUID-v4-Abrech\-nungs\-code, speichert ihn in der Tabelle \texttt{compensation\_code} und gibt ihn an die App zurück. Die App speichert diesen Code lokal, bis sie ihn mit einem separaten \texttt{PUT} bestätigt hat. Der Server setzt dabei \texttt{confirmed\_at} und antwortet mit \texttt{HTTP 204}. Der Abrechnungscode muss von der registrierten E-Mail-Adresse bestätigt werden.
 
 Das Sicherheitskonzept folgt den Prinzipien der Datensparsamkeit und der Trennung von Verantwortlichkeiten. Produktive Übertragungen erfolgen ausschließlich über HTTPS. Unverschlüsselte Übertragungen sind nur in Staging-Umgebungen vorgesehen. Die Zugangsdaten für Datenbanken liegen in Konfigurationsdateien in einem durch eine \texttt{.htaccess}-Datei geschützten Ver\-zeichnis \texttt{config} und nicht im Repository. Die App fordert im Grundbetrieb nur die Inter\-net-Be\-rech\-ti\-gung an, speichert keine Namen, Zahlungsdaten oder Freitexte und deaktiviert die automatische An\-droid-Sicherung. Dadurch sollen App-Token, lokaler Studienfortschritt und ausstehende Übertragungszustände nicht in allgemeine Cloud- oder Gerätebackups gelangen.
 
-Serverseitig werden alle Requests aus JSON-Objekt gelesen. Der Craving-Wert wird als Ganzzahl validiert und auf den Bereich 0 bis 100 beschränkt. App-Token und Abrechnungscode müssen dem UUID-Format entsprechen. Für Datenbankzugriffe wird PDO mit deaktivierter Emulation vorbereiteter Statements verwendet. Zustandsänderungen bei Aktivierung, Selbstbericht und Abrechnungscode werden als Transaktionen und mit Prepared Statements ausgeführt. Produktives Logging enthält keine E"~Mail-Adressen, App-Tokens, Craving-Werte, Serverantworten oder personenbezogene Angaben. Fehlermeldungen an Clients bleiben generisch.
+Serverseitig werden alle Requests aus JSON-Objekt gelesen. Der Rauchverlangen-Wert wird als Ganzzahl validiert und auf den Bereich 0 bis 100 beschränkt. App-Token und Abrechnungscode müssen dem UUID-Format entsprechen. Für Datenbankzugriffe wird PDO mit deaktivierter Emulation vorbereiteter Statements verwendet. Zustandsänderungen bei Aktivierung, Selbstbericht und Abrechnungscode werden als Transaktionen und mit Prepared Statements ausgeführt. Produktives Logging enthält keine E"~Mail-Adressen, App-Tokens, Rauchverlangen-Werte, Serverantworten oder personenbezogene Angaben. Fehlermeldungen an Clients bleiben generisch.
 
-Vor einem Selbstbericht persistiert die App den ausstehenden Craving-Wert lokal. Wenn vor der Serverantwort ein Fehler auftritt, wird derselbe Selbstbericht erneut übertragen. Nach erfolgreicher Antwort entfernt die App den ausstehenden Wert, erhöht die Anzahl bestätigter Situationen und setzt die nächste Sperrzeit. Enthält die Antwort den Abschlussstatus, speichert die App den Abrechnungscode und bestätigt nur diesen Code erneut, falls die Bestätigung fehlschlägt. Das Backend kann damit die meisten kurzzeitigen Verbindungsabbrüche handhaben. 
+Vor einem Selbstbericht persistiert die App den ausstehenden Rauchverlangen-Wert lokal. Wenn vor der Serverantwort ein Fehler auftritt, wird derselbe Selbstbericht erneut übertragen. Nach erfolgreicher Antwort entfernt die App den ausstehenden Wert, erhöht die Anzahl bestätigter Situationen und setzt die nächste Sperrzeit. Enthält die Antwort den Abschlussstatus, speichert die App den Abrechnungscode und bestätigt nur diesen Code erneut, falls die Bestätigung fehlschlägt. Das Backend kann damit die meisten kurzzeitigen Verbindungsabbrüche handhaben. 
 
-Das Anmeldeformular \texttt{index-de.php} beziehungsweise \texttt{index-en.php} erhebt E-Mail-Adres\-se, Name, IBAN, BIC, Alter und durchschnittliche Anzahl gerauchter Zigaretten pro Tag. Die HTML-Felder nutzen für Alter und Zigarettenanzahl die Attribute \texttt{min}, \texttt{max} und \texttt{step}. Zusätzlich ersetzt \texttt{index.js} die generischen Validierungsmeldungen des Browsers durch passendere Hinweise. Diese clientseitige Prüfung dient sowohl der Benutzerführung als auch der Überprüfung der korrekten Nutzung des Webformulars. Es werden die in PHP vordefinierten Filterkonstanten \texttt{FILTER\_VALIDATE\_EMAIL} und \texttt{FILTER\_VALIDATE\_INT} verwendet. Anschließend werden die für Alters- und Konsumwerte zulässigen Grenzen und die Zustimmungen zu Studieninformation und Datenschutzerklärung erneut geprüft.
+Das Anmeldeformular \texttt{index-de.php} beziehungsweise \texttt{index-en.php} erhebt E-Mail-Adresse, Name, IBAN, BIC, Alter und durchschnittliche Anzahl gerauchter Zigaretten pro Tag. Die HTML-Felder nutzen für Alter und Zigarettenanzahl die Attribute \texttt{min}, \texttt{max} und \texttt{step}. Zusätzlich ersetzt \texttt{index.js} die generischen Validierungsmeldungen des Browsers durch passendere Hinweise. Diese clientseitige Prüfung dient sowohl der Benutzerführung als auch der Überprüfung der korrekten Nutzung des Webformulars. Es werden die in PHP vordefinierten Filterkonstanten \texttt{FILTER\_VALIDATE\_EMAIL} und \texttt{FILTER\_VALIDATE\_INT} verwendet. Anschließend werden die für Alters- und Konsumwerte zulässigen Grenzen und die Zustimmungen zu Studieninformation und Datenschutzerklärung erneut geprüft.
 
 Die Werte \texttt{studyinfo} und \texttt{dataprot} für die Einwilligungen in Studieninformation und Datenschutzerklärung werden ebenfalls in der Tabelle \texttt{register} persistiert. Damit ist technisch nachvollziehbar, dass die Anmeldung nur nach aktiver Bestätigung beider Dokumente verarbeitet wurde.
 
@@ -92,7 +94,7 @@ Für manuelle Backups steht PHPMyAdmin zur Verfügung. Bis zum Abschluss der Wir
 
 Der API-Endpunkt für Nachrichten liefert alle Datensätze aus \texttt{messages} sortiert nach Erstellungszeitpunkt und ID. Jede Nachricht besitzt einen deutschen und einen englischen Text. Die App wählt die aktuell eingestellte Sprache und speichert IDs dauerhaft ausgeblendeter Nachrichten.
 
-Zusätzlich speichert die App IDs bereits bekannter Nachrichten für die Benachrichtigungslogik. Eine periodische WorkManager-Aufgabe ruft den vollständigen Feed ab, filtert bekannte und dauerhaft ausgeblendete IDs und erzeugt höchstens eine allgemeine Benachrichtigung, wenn neue Inhalte vorhanden sind. Danach markiert sie alle erhaltenen IDs lokal als bekannt. Netzwerkfehler und Serverfehler ab 500 führen zu einem Retry.
+Zusätzlich speichert die App IDs bereits bekannter Nachrichten für die Benachrichtigungslogik. Eine periodische Hintergrundaufgabe ruft den vollständigen Feed ab, filtert bekannte und dauerhaft ausgeblendete IDs und erzeugt höchstens eine allgemeine Benachrichtigung, wenn neue Inhalte vorhanden sind. Danach markiert sie alle erhaltenen IDs lokal als bekannt. Netzwerkfehler und Serverfehler ab 500 führen zu einem Retry.
 
 \section{Anonymes Feedback und Kapazitätsgrenze}
 
@@ -102,19 +104,100 @@ Operative E-Mails an \texttt{cuelens-alert@each-and-every.de} weisen darauf hin,
 
 \section{Fehlerprotokollierung und Monitoring}
 
-Jeder Backend-Request erhält eine zufällige Request-ID, die als HTTP-Header zurückgegeben und für technische Meldungen verwendet wird. Serverfehler werden nach Möglichkeit in der Tabelle \texttt{error\_log} gespeichert. Die operative E-Mail enthält nur Ereignistyp, UTC-Zeitpunkt, Komponente, Request-ID und eine grobe Fehlerkategorie. Registrierungsadresse, App-Token, Craving-Wert, Feedbacktext, IP-Adresse und User-Agent werden nicht in die Benachrichtigung aufgenommen.
+Jeder Backend-Request erhält eine zufällige Request-ID, die als HTTP-Header zurückgegeben und für technische Meldungen verwendet wird. Serverfehler werden nach Möglichkeit in der Tabelle \texttt{error\_log} gespeichert. Die operative E-Mail enthält nur Ereignistyp, UTC-Zeitpunkt, Komponente, Request-ID und eine grobe Fehlerkategorie. Registrierungsadresse, App-Token, Rauchverlangen-Wert, Feedbacktext, IP-Adresse und User-Agent werden nicht in die Benachrichtigung aufgenommen.
 
 Auch HTTP-Clientfehler zwischen 400 und 499 können datensparsam protokolliert werden. Es werden werden Statuscode, Komponente und Request-ID gespeichert, aber nicht der Request-Payload. Die geschützte Fehlerdatenbank kann bei Serverausnahmen außerdem Exception-Texte enthalten.
 
 \section{Deployment und Verteilung}
-Der produktive Build verwendet die Application-ID \path{de.eachandevery.cuelens}. API-End\-punkte, Datenschutzerklärungs-URLs und Sperrzeiten werden im Build festgelegt. Die finale APK auf der Studienwebseite als \texttt{cuelens.apk} ausgeliefert.
+Der produktive Build verwendet die Application-ID \path{de.eachandevery.cuelens}. API-End\-punkte, Datenschutzerklärungs-URLs und Sperrzeiten werden im Build festgelegt. Die Veröffentlichung im Play Store von Google findet aufgrund zu hoher Anforderungen an manuelle Tests nicht statt. Die finale APK wird stattdessen auf der Studienwebseite als \texttt{cuelens.apk} ausgeliefert.
 
 Die Webseite enthält eine sprachneutrale Auswahlseite sowie deutsche und englische Installationsanleitungen mit Screenshots. Nach erfolgreichem Double-Opt-In verweist die Bestätigungsseite direkt auf die Installationsanleitung.
 
 \section{Externe Prolific-Schnittstelle und Validierung}
 
-Die Registrierung über Prolific erweitert die Systemarchitektur um eine externe Komponente. Nach erfolgreicher lokaler Formularvalidierung und Prüfung, ob die Prolific-ID in der konfigurierten Prolific-Studie vorkommt, wird die ID in der Registrierungsdatenbank statt einer E-Mail-Adresse gespeichert. Das Aktivierungsformular der Android-App akzeptiert ebenfalls Prolific-IDs. Der Studienabschluss nach Übertragung des zwanzigsten Selbstberichts efolgt nach Erhalt der operativen E-Mail manuell im Prolific-Portal für Forschende.
+User der Studienplattform Prolific haben mehrfach den Wunsch geäußert, bei der Registrierung ihre E-Mail-Adresse und Bankverbindung nicht angeben zu müssen. Diese Funktionalität entspricht dem Grundsatz der Datensparsamkeit zum Zweck des Datenschutzes, und das Prolific-API \cite{prolific-api} ermöglicht technisch den Abgleich der Prolific-ID der Teilnehmenden. Die Registrierung über Prolific erweitert die Systemarchitektur um eine externe Komponente. Nach erfolgreicher Prüfung wird die Prolific-ID statt einer E"~Mail-Adresse in der Studiendatenbank gespeichert. Das Aktivierungsformular der Android-App akzeptiert ebenfalls Prolific-IDs. Der Studienabschluss nach Übertragung des zwanzigsten Selbstberichts efolgt nach Erhalt der operativen E-Mail manuell im Prolific-Portal für Forschende.
 
-\section{Browserbasierte Testable-Studie}
+\section{iOS-Version der CueLens-App}
 
-Die Testable-Erhebung wird als eigenständige Umsetzung des Vergleichs zwischen Cue Matching und Cue Labeling ausgewertet. Sie unterscheidet sich hinsichtlich Zeitplan, Endgeräten und Aufgabenpräsentation von der mehrtägigen Durchführung in der mobilen App. Das Trial-File enthält 20 abwechselnde Cue-Matching- und Cue-Labeling-Blöcke mit je fünf Bildaufgaben und anschließendem Craving-Selbstbericht. Damit sind wie auch in der App 50 Aufgaben je Bedingung und zehn Selbstberichte je Bedingung vorgesehen. Der Slider reicht von 0 bis 100 in Einerschritten und ist auf 50 voreingestellt. Zwischen den Blöcken sind fünfminütige Pausen anstelle der dreistündigen Pausen. Die Teilnehmenden werden aufgefordert, in der Pause etwas anderes zu tun, einen Alarm einzurichten, um den nächsten Block nicht zu verpassen und die Pausentätigkeit kurz zu beschreiben. Die Testable-Studie gibt es nur auf Englisch.
+Mehrere bereits registrierte Teilnehmende konnten die Bearbeitung der Studienaufgaben nicht beginnen, weil die Android-App auf ihren Apple-Geräten nicht installiert werden konnte. Auf\-grund der erheblichen Nachfrage wird eine iOS-Version entwickelt. Zu diesem Zeitpunkt ist die Entwicklung der Android-Version bereits weit fortgeschritten, und eine Portierung einschließlich automatisierter Tests nach iOS kann durch einen KI-Coding-Agent in mehreren Schritten schnell und zuverlässig erfolgen. Eine Veröffentlichung im App Store von Apple findet aufgrund von Beschränkungen für Apps zur medizinischen Forschung an Menschen nicht statt.
+
+\section{Browserbasierte Studie bei testable.org}
+
+Ebenfalls zur Akquise weiterer Teilnehmender wird die Studienplattform Testable genutzt. Die Testable-Erhebung wird als eigenständige Umsetzung des Vergleichs zwischen Cue Matching und Cue Labeling ausgewertet. Sie unterscheidet sich hinsichtlich Zeitplan, Endgeräten und Aufgabenpräsentation von der mehrtägigen Durchführung in der mobilen App. Das Trial-File enthält 20 abwechselnde Cue-Matching- und Cue-Labeling-Blöcke mit je fünf Bildaufgaben und anschließendem Selbstbericht zum Rauchverlangen. Damit sind wie auch in der App 50 Aufgaben je Bedingung und zehn Selbstberichte je Bedingung vorgesehen. Der Slider reicht von 0 bis 100 in Einerschritten und ist auf 50 voreingestellt. Zwischen den Blöcken sind fünfminütige Pausen anstelle der dreistündigen Pausen. Die Teilnehmenden werden aufgefordert, in der Pause etwas anderes zu tun, einen Alarm einzurichten, um den nächsten Block nicht zu verpassen und die Pausentätigkeit kurz zu beschreiben. Die Testable-Studie gibt es nur auf Englisch, da die Studienplattform nur in dieser Sprache zur Verfügung steht.
+
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.125]{app-screenshots/01-aktivierung}
+		\caption{Aktivierungsbildschirm}
+		\label{fig.Aktivierung}
+	\end{center}
+\end{figure}
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.125]{app-screenshots/02-cue-matching}
+		\caption{Eine Cue-Matching-Studiensituation}
+		\label{fig.CueMatching}
+	\end{center}
+\end{figure}
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.125]{app-screenshots/03-cue-labeling}
+		\caption{Eine Cue-Labeling-Studiensituation}
+		\label{fig.CueLabeling}
+	\end{center}
+\end{figure}
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.125]{app-screenshots/02-cue-matching}
+		\caption{Angabe des Rauchverlangen-Werts}
+		\label{fig.Rauchverlangen}
+	\end{center}
+\end{figure}
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.125]{app-screenshots/07-studienabschluss}
+		\caption{Abrechnungscode nach Studienabschluss}
+		\label{fig.Studienabschluss}
+	\end{center}
+\end{figure}
+
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.315]{01_Aktivierung.drawio.pdf}
+		\caption{Ablaufplan App-Aktivierung}
+		\label{fig.Aktivierung}
+	\end{center}
+\end{figure}
+
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.315]{02_Studienaufgaben.drawio.pdf}
+		\caption{Ablaufplan der Studiendurchführung}
+		\label{fig.Studiendurchführung}
+	\end{center}
+\end{figure}
+
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.315]{03_Studienabschluss.drawio.pdf}
+		\caption{Ablaufplan des Studienabschlusses}
+		\label{fig.Studienabschluss}
+	\end{center}
+\end{figure}
+
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.75]{cuelens_craving.drawio.pdf}
+		\caption{ER-Diagramm des Datenbankschemas \texttt{cuelens\_craving}}
+		\label{fig.cuelens_craving}
+	\end{center}
+\end{figure}
+
+\begin{figure}
+	\begin{center}
+		\includegraphics[scale=.7]{cuelens_signup.drawio.pdf}
+		\caption{ER-Diagramm des Datenbankschemas \texttt{cuelens\_signup}}
+		\label{fig.cuelens_signup}
+	\end{center}
+\end{figure}
+
