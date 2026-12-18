@@ -44,7 +44,7 @@
 \usepackage{xltabular}
 \usepackage{booktabs}
 \usepackage{caption}
-\captionsetup[lstlisting]{
+\captionsetup{
 	position=bottom,
 	aboveskip=4pt,
 	belowskip=6pt
@@ -55,8 +55,8 @@
 \usepackage{tikz}
 \newcommand{\schritt}[1]{%
     \tikz[baseline=(zahl.base)]{
-        \node[draw, circle, inner sep=1pt,
-              minimum size=1em,
+        \node[draw, circle, inner sep=0pt,
+              minimum size=.9em,
               font=\footnotesize
 	] (zahl) {#1};
     }%
@@ -70,7 +70,7 @@
                     draw,
                     circle,
                     inner sep=1pt,
-                    minimum size=1.5em,
+                    minimum size=1em,
                     font=\footnotesize
                 ] (zahl) {#1};
             }%
@@ -85,6 +85,18 @@
 \newtcolorbox{codebox}{
     colback=codebackground,
     colframe=codebackground,
+    boxrule=0pt,
+    arc=0pt,
+    boxsep=0pt,
+    left=7pt,
+    right=5pt,
+    top=2pt,
+    bottom=3pt,
+    breakable
+}
+\newtcolorbox{consolebox}{
+    colback=black!5,
+    colframe=black!5,
     boxrule=0pt,
     arc=0pt,
     boxsep=0pt,

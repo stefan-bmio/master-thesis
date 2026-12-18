@@ -9,3 +9,4 @@ t.test(
   mittelwerte[, "CUE_MATCHING"],
   paired = TRUE, alternative = "less"
 )
+
