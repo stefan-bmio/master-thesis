@@ -1,5 +1,6 @@
 package de.eachandevery.cuelens.prestudy
 
+import de.eachandevery.cuelens.LanguageSwitch
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -20,7 +21,6 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.KeyboardOptions
@@ -38,14 +38,14 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextFieldColors
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.setValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -514,9 +514,10 @@ fun HomeScreen(
         Spacer(modifier = Modifier.height(if (completionState.isCompleted) 24.dp else 12.dp))
         Button(
             onClick = onFeedback,
-            shape = RoundedCornerShape(4.dp),
-            colors = ButtonDefaults.buttonColors(containerColor = PreStudyPrimary),
-            modifier = Modifier.fillMaxWidth()
+            colors = ButtonDefaults.buttonColors(
+                containerColor = PreStudyPrimary,
+                contentColor = Color.White
+            )
         ) {
             Text(strings.feedback)
         }
@@ -896,9 +897,10 @@ fun EmailActivationScreen(
         Button(
             enabled = validIdentifier && !activationInProgress,
             onClick = { onActivate(identifierInput.trim()) },
-            shape = RoundedCornerShape(4.dp),
-            colors = ButtonDefaults.buttonColors(containerColor = PreStudyPrimary),
-            modifier = Modifier.fillMaxWidth()
+            colors = ButtonDefaults.buttonColors(
+                containerColor = PreStudyPrimary,
+                contentColor = Color.White
+            )
         ) {
             Text(if (activationInProgress) strings.activationRunning else strings.activate)
         }
@@ -917,35 +919,25 @@ private fun PreStudyScreenFrame(
         modifier = modifier
             .fillMaxSize()
             .background(PreStudyBackground)
-            .statusBarsPadding()
-            .navigationBarsPadding()
-            .padding(horizontal = 20.dp, vertical = 16.dp),
+            .navigationBarsPadding(),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.End
-        ) {
-            OutlinedButton(
-                onClick = onLanguageChange,
-                shape = RoundedCornerShape(4.dp),
-                colors = ButtonDefaults.outlinedButtonColors(contentColor = PreStudyPrimary),
-                modifier = Modifier.semantics {
-                    contentDescription = strings.languageSwitchDescription
-                }
-            ) {
-                Text(strings.languageSwitchLabel)
-            }
-        }
+        LanguageSwitch(strings, onLanguageChange, Modifier.align(Alignment.End))
         Column(
-            modifier = Modifier
-                .weight(1f)
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.Center,
-            content = content
-        )
+            modifier = Modifier.fillMaxWidth().weight(1f)
+                .padding(start = 20.dp, end = 20.dp, bottom = 16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center,
+                content = content
+            )
+        }
     }
 }
 

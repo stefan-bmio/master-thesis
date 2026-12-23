@@ -9,46 +9,116 @@
 
 \chapter{Appentwicklung}
 
-Bei der Entwicklung von CueLens wird ein agiler, iterativer Ansatz verfolgt. Ein erster technischer Durchstich besteht aus einer lauffähigen Android-App und einem lokalen API-Endpunkt. Darauf aufbauend werden die für die Wirksamkeitsstudie erforderlichen Features und Auswertungen hinzugefügt. Da es sich um ein Pilotprojekt handelt, kann bereits ein Minimum Viable Product (MVP) in einer produktiven Umgebung bereitgestellt werden. Erweiterungen aufgrund von Feedback der Benutzenden ist Bestandteil der Planung.
+Ein erster technischer Durchstich zu Beginn der Entwicklungsphase besteht aus einer lauffähigen Android-App und einem lokalen, in PHP geschriebenen API-Endpunkt. Darauf aufbauend werden die für die Wirksamkeitsstudie erforderlichen Features und Auswertungen hinzugefügt. 
 
-Die folgenden Aspekte werden bei der Gestaltung der App besonders berücksichtigt, um für eine positive Nutzungserfahrung zu sorgen.
+\section{Nutzungserfahrung}
 
+Ein Bestandteil der Planung sind Erweiterungen aufgrund von Feedback der Benutzenden. In der Tabelle \ref{tab:gestaltung} sind die Aspekte aufgeführt, die bei der Gestaltung der App besonders berücksichtigt werden, um für eine positive Nutzungserfahrung zu sorgen.
+
+\begin{table}[h]
+\centering
 \begin{tabularx}{\textwidth} {
-  >{\raggedright\arraybackslash}p{3cm}
+  >{\raggedright\arraybackslash}p{4.25cm}
   >{\raggedright\arraybackslash}X }
+  \toprule
+	  \textbf{Nutzungserfahrung} & \textbf{Gestaltungsregeln} \\
+  \midrule
 Verständliche Benutzerführung & schrittweise Erklärungen und Beispiele, \newline
-			      klare Gliederung und einfache Orientierung innerhalb der App, \newline
-			      kontrastreiche Hervorhebungen, \newline
-			      sichtbarer Bearbeitungsfortschritt, \newline
-			      keine Vorkenntnisse erforderlich \newline
-			      Nutzbarkeit auf Displays verschiedener Größen \\
-			      \noalign{\vskip 5pt}
-			      \hline
-			      \noalign{\vskip 5pt}
-Selbständige Nutzung & Bearbeitung der Aufgaben ohne Unterstützung möglich, \newline
-		     Zeitplan und Bearbeitungstempo individuell \newline
-		     Erinnerungen und Zeitvorgaben als Orientierungshilfen \\
-			      \noalign{\vskip 5pt}
-			      \hline
-			      \noalign{\vskip 5pt}
-Technische Unterstützung & Support per E-Mail \newline
-			 anonymes Feedback \newline
-			 bebilderte Installationsanleitung \\
+			        klare Gliederung und einfache Orientierung innerhalb der App, \\
+			      & kontrastreiche Hervorhebungen, \\
+			      & sichtbarer Bearbeitungsfortschritt, \\
+			      & keine Vorkenntnisse erforderlich, \\
+			      & Nutzbarkeit auf Displays verschiedener Größen, \\
+			      & Sprachauswahl zwischen Deutsch und Englisch \\
+			      \midrule
+Selbständige Nutzung & Bearbeitung der Aufgaben ohne Unterstützung möglich, \\
+		     & Zeitplan und Bearbeitungstempo individuell, \\
+		     & Erinnerungen und Zeitvorgaben als Orientierungshilfen \\
+		     \midrule
+Technische Unterstützung & Support per E-Mail, \newline
+			   anonymes Feedback, \\
+			 & bebilderte Installationsanleitung \\
+			 \bottomrule
 \end{tabularx}
+\caption{Gestaltungsregeln der CueLens-App}
+\label{tab:gestaltung}
+\end{table}
 
-Außerdem wird die Abhängigkeit von einer Internetverbindung minimiert. Bei der Installation der App werden alle benötigten Mediendateien heruntergeladen, und Selbstberichte können auch zeitversetzt übermittelt werden.
+Außerdem soll die Abhängigkeit von einer Internetverbindung minimiert werden. Bei der Installation der App werden alle benötigten Mediendateien heruntergeladen. Sollte vorübergehend keine Internetverbindung bestehen, können Selbstberichte auch zeitversetzt übermittelt werden.
 
-Die Quelltexte der Apps sind durch den KI-Coding-Agent Codex von OpenAI generiert. Quelltexte sind Kotlin-Code für die Android-App und Swift-Code für die iOS-App. Deklarative App-Konfi\-gu\-ra\-tionen in HTML und JSON für Übersetzungen und Farbschemen wurden ebenfalls generiert. Anforderungen an Quelltexte sind in Markdown-Dateien festgehalten. Die Datei \texttt{} für die Implementierung der Hauptanwendung ist durch ein webbasiertes KI-Modell von OpenAI (ChatGPT) generiert und befindet sich im Anhang \ref{codex-implementation.md}. Diese Datei und die Rückmeldungen des Coding-Agents in der Markdown-Datei \texttt{ASSUMPTIONS.md}, die sich im Anhang \ref{assumptions.md} befindet, dienten als Grundlage für die Codex-Prompts, die während der iterativen Entwicklung verfasst wurden. 
+Nach der Installation der App sind eine Beispiel-Studiensituation und die App-Aktivierung ver\-fügbar. Die Aktivierung mit einer registrierten E-Mail-Adresse oder Prolific-ID muss durchgeführt werden, bevor die regulären Studiensituationen durchgeführt werden können. Die Abbildung~\ref{fig:aktivierung} zeigt den Aktivierungsbildschirm. Abbildung \ref{fig:startbildschirm} zeigt den Startbildschirm der App nach erfolgter Aktivierung. Er zeigt den Studienfortschritt in Form eines Zählers der Studiensituationen, die verbleibende Zeit bis zum Ablauf des dreistündigen Zeitabstands in Stunden, Minuten und Sekunden sowie den Button zum Starten der nächsten Studiensituation. Dieser Button ist bis zum Ablauf des Zeitabstands deaktiviert. 
+
+\begin{figure}[h]
+	\begin{center}
+		\begin{minipage}[t]{.48\textwidth}
+			\centering
+			\includegraphics[scale=.08]{app-screenshots/01-aktivierung}
+			\caption{Aktivierungsbildschirm}
+			\label{fig:aktivierung}
+		\end{minipage}
+		\hfill
+		\begin{minipage}[t]{.48\textwidth}
+			\centering
+			\includegraphics[scale=.08]{app-screenshots/00-startbildschirm-sperrzeit}
+			\caption{Startbildschirm}
+			\label{fig:startbildschirm}
+		\end{minipage}
+	\end{center}
+\end{figure}
+
+Eine Studiensituation besteht aus fünf Zuordnungsaufgaben und der anschließenden Angabe des aktuellen Rauchverlangens. Die ersten zehn Studiensituationen bestehen aus Cue-Matching-Aufgaben. Anschließend folgen zehn Studiensituationen mit Cue-Labeling-Aufgaben.
+
+Die Interaktion ist bewusst einfach gehalten. Beim Cue-Matching werden die beiden Bildoptionen und beim Cue-Labeling die beiden Wortoptionen links und rechts zufällig vertauscht. Ein Tippen auf eines der beiden Bilder oder Wörter führt zur nächsten Aufgabe.
+
+\begin{figure}[h]
+	\begin{center}
+		\begin{minipage}[t]{.48\textwidth}
+			\centering
+			\includegraphics[scale=.1]{app-screenshots/02-cue-matching}
+			\caption{Cue-Matching}
+			\label{fig:matching}
+		\end{minipage}
+		\hfill
+		\begin{minipage}[t]{.48\textwidth}
+			\centering
+			\includegraphics[scale=.1]{app-screenshots/03-cue-labeling}
+			\caption{Cue-Labeling}
+			\label{fig:labeling}
+		\end{minipage}
+	\end{center}
+\end{figure}
+
+Nach jeder Studiensituation werden die Teilnehmenden aufgefordert, ihr aktuelles Rauchverlangen auf einer Skala von 1~bis~100 anzugeben. Abbildung \ref{fig:verlangen} zeigt den Bildschirm mit der Aufforderung, dem Slider zur Auswahl des Rauchverlangen-Werts, den ausgewählten Wert als Zahl und den Button zum Absenden des Selbstberichts.
+
+Nach Übertragung des zwanzigsten Selbstberichts zum Rauchverlangen erhält die App vom API-Endpoint einen individuellen Abrechnungscode. Der Startbildschirm zeigt ab diesem Zeitpunkt anstelle des Bearbeitungsfortschritts den Abrechnungscode und die Aufforderung, den Abrechnungscode per E-Mail einzusenden. Für die 
+
+\begin{figure}[h]
+	\begin{center}
+		\begin{minipage}[t]{.48\textwidth}
+			\centering
+			\includegraphics[scale=.08]{app-screenshots/06-rauchverlangen-25}
+			\caption{Cue-Matching}
+			\label{fig:verlangen}
+		\end{minipage}
+		\hfill
+		\begin{minipage}[t]{.48\textwidth}
+			\centering
+			\includegraphics[scale=.1]{app-screenshots/03-cue-labeling}
+			\caption{Cue-Labeling}
+			\label{fig:labeling}
+		\end{minipage}
+	\end{center}
+\end{figure}
+
+\section{Programmerstellung}
+
+Bei der Entwicklung von CueLens wird ein agiler, iterativer Ansatz verfolgt. Die Anforderungen der App werden zunächst im Dialog mit ChatGPT von OpenAI in einem Markdown-Dokument festgehalten. Der Coding-Agent Codex, ebenfalls von OpenAI, generiert die Quelltexte für die App dann nach Vorgabe dieser Anforderungen und hält Rückmeldungen in einem weiteren Markdown-Dokument fest (Spec-driven Development, SDD). Für die Android-App wird Kotlin-Code und für die iOS-App Swift-Code erstellt. Deklarative App-Konfigurationen für Übersetzungen und Farbschemen werden ebenfalls generiert. 
+
+Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der aktuelle Aufgabenindex und der Zeitpunkt der nächsten freigegebenen Studiensituation. Es werden außerdem die Anzahl abgeschlossener Studiensituationen, der nächste erlaubte Startzeitpunkt, die zufällig erzeugte Reihenfolge der Cue"~Matching"~Auf\-gaben, das App-Token, ein ausstehender Rauchverlangen-Wert und ein noch zu bestätigender Abrechnungscode gespeichert.
 
 Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wieder wird das Prinzip der Datensparsamkeit angewandt, damit der Schutzbedarf übersichtlich und klein bleibt. Das verschlüsselte Übertragungsprotokoll HTTPS schützt die Integrität und Vertraulichkeit der Daten. Vorhersehbare Fehlerfälle verdienen zusätzliche Aufmerksamkeit. Zum Beispiel können ungefilterte Fehlermeldungen zu Datenlecks führen. Durch hashbasierte Authentisierungscodes mit SHA-256 (HMAC-SHA-256) werden aus App-Tokens und einem geheimen Schlüssel die für den Within-Subject-Ansatz erforderlichen Pseudonyme erzeugt. Dadurch wird selbst bei einem Datenleck eine unerwünschte Identifizierung der Teilnehmenden durch Dritte erschwert. Der Verlust der Daten wird durch Backups, die ebenfalls verschüsselt aufbewahrt werden, verhindert. Ein zusätzlicher Schutzfaktor ist bei Backups die räumliche Trennung vom Datenbankserver.
 
 Die Struktur des Softwaresystems orientiert sich an den Prüfaspekten der BSI TR-03161 für mobile Anwendungen, Web-Anwendungen und Hintergrundsysteme \cite{bsi_tr03161_mobile_2024,bsi_tr03161_web_2024,bsi_tr03161_backend_2024}. Die Richtlinie dient als Checkliste, um Datensparsamkeit, Eingabevalidierung, Transportabsicherung, Speichersicherheit, Fehlerbehandlung und den Umgang mit Drittanbieterbibliotheken nachvollziehbar zu dokumentieren.
-
-Die Android-App ist in Kotlin als native Anwendung mit Jetpack Compose umgesetzt. Die App verwendet eine einzige Activity und hält den Interaktionszustand innerhalb der Compose"~Oberfläche. Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der aktuelle Aufgabenindex, der Zeitpunkt der nächsten freigegebenen Studiensituation und der mit dem Slider ausgewählte Rauchverlangen-Wert. Mittels \texttt{SharedPreferences} wird der Fortschritt bei den Studienaufgaben lokal persistiert. Es werden die Anzahl abgeschlossener Studiensituationen, der nächste erlaubte Startzeitpunkt, die zufällig erzeugte Reihenfolge der Cue"~Matching"~Auf\-gaben, das App-Token, ein ausstehender Rauchverlangen-Wert und ein noch zu bestätigender Abrechnungscode gespeichert.
-
-Der Startbildschirm zeigt den Studienfortschritt, die verbleibende Sperrzeit und den Start des nächsten Durchgangs. Ein Durchgang besteht aus fünf Zuordnungsaufgaben und der anschließenden Angabe des aktuellen Rauchverlangens. Die ersten zehn Durchgänge verwenden Cue-Matching, die folgenden zehn Durchgänge Cue-Labeling. Auf jeden Durchgang folgt eine Pause von mindestens drei Stunden.
-
-Die Interaktion ist bewusst einfach gehalten. Beim Cue-Matching werden die beiden Bildoptionen links und rechts zufällig vertauscht. Zusätzlich wird nach der Präsentation des Cue-Bildes ein Countdown von vier Sekunden angezeigt, bevor die Antwortoptionen aktiv werden. Damit soll vermieden werden, dass Teilnehmende ohne Betrachtung des Zielreizes sofort eine Option antippen. Beim Cue-Labeling werden auch die beiden Wortoptionen zufällig angeordnet. Ein Tippen auf eines der beiden Bilder oder Wörter führt zur nächsten Aufgabe.
 
 Die Apple-Portierung wurde als eigenständige native Anwendung umgesetzt. Die Darstellungsschicht besteht aus SwiftUI-Views. Abläufe wie Aktivierung, Persistenz und Netzwerkkoordination werden über dieselbe fachliche Trennung wie in der Android-Anwendung abgebildet, nutzen jedoch die nativen Apple-Frameworks.
 
@@ -127,27 +197,6 @@ Ebenfalls zur Akquise weiterer Teilnehmender wird die Studienplattform Testable 
 
 \begin{figure}
 	\begin{center}
-		\includegraphics[scale=.125]{app-screenshots/01-aktivierung}
-		\caption{Aktivierungsbildschirm}
-		\label{fig.Aktivierung}
-	\end{center}
-\end{figure}
-\begin{figure}
-	\begin{center}
-		\includegraphics[scale=.125]{app-screenshots/02-cue-matching}
-		\caption{Eine Cue-Matching-Studiensituation}
-		\label{fig.CueMatching}
-	\end{center}
-\end{figure}
-\begin{figure}
-	\begin{center}
-		\includegraphics[scale=.125]{app-screenshots/03-cue-labeling}
-		\caption{Eine Cue-Labeling-Studiensituation}
-		\label{fig.CueLabeling}
-	\end{center}
-\end{figure}
-\begin{figure}
-	\begin{center}
 		\includegraphics[scale=.125]{app-screenshots/02-cue-matching}
 		\caption{Angabe des Rauchverlangen-Werts}
 		\label{fig.Rauchverlangen}
@@ -165,7 +214,7 @@ Ebenfalls zur Akquise weiterer Teilnehmender wird die Studienplattform Testable 
 	\begin{center}
 		\includegraphics[scale=.315]{01_Aktivierung.drawio.pdf}
 		\caption{Ablaufplan App-Aktivierung}
-		\label{fig.Aktivierung}
+		\label{fig:ablauf-aktivierung}
 	\end{center}
 \end{figure}
 
@@ -181,7 +230,7 @@ Ebenfalls zur Akquise weiterer Teilnehmender wird die Studienplattform Testable 
 	\begin{center}
 		\includegraphics[scale=.315]{03_Studienabschluss.drawio.pdf}
 		\caption{Ablaufplan des Studienabschlusses}
-		\label{fig.Studienabschluss}
+		\label{fig:ablauf-studienabschluss}
 	\end{center}
 \end{figure}
 

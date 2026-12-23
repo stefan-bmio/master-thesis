@@ -1,5 +1,6 @@
 package de.eachandevery.cuelens.infofeed
 
+import de.eachandevery.cuelens.LanguageSwitch
 import android.content.Context
 import android.content.res.Configuration
 import androidx.compose.foundation.background
@@ -24,7 +25,6 @@ import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CheckboxDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -32,7 +32,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
@@ -59,75 +58,64 @@ fun InfoMessageScreen(
         modifier = modifier
             .fillMaxSize()
             .background(FeedBackground)
-            .statusBarsPadding()
-            .navigationBarsPadding()
-            .padding(horizontal = 20.dp, vertical = 16.dp),
+            .navigationBarsPadding(),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.End
-        ) {
-            OutlinedButton(
-                enabled = !state.isConfirming,
-                onClick = onLanguageChange,
-                shape = RoundedCornerShape(4.dp),
-                colors = ButtonDefaults.outlinedButtonColors(contentColor = FeedPrimary),
-                modifier = Modifier.semantics {
-                    contentDescription = strings.languageSwitchDescription
-                }
-            ) {
-                Text(strings.languageSwitchLabel)
-            }
-        }
+        LanguageSwitch(strings, onLanguageChange, Modifier.align(Alignment.End), enabled = !state.isConfirming)
         Column(
-            modifier = Modifier
-                .weight(1f)
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.Center
+            modifier = Modifier.fillMaxWidth().weight(1f)
+                .padding(start = 20.dp, end = 20.dp, bottom = 16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Text(
-                text = messageText,
-                color = Color.Black,
-                style = MaterialTheme.typography.bodyLarge,
-                textAlign = TextAlign.Center
-            )
-        }
-        Spacer(modifier = Modifier.height(16.dp))
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .toggleable(
-                    value = state.hidePermanently,
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center
+            ) {
+                Text(
+                    text = messageText,
+                    color = Color.Black,
+                    style = MaterialTheme.typography.bodyLarge,
+                    textAlign = TextAlign.Center
+                )
+            }
+            Spacer(modifier = Modifier.height(16.dp))
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .toggleable(
+                        value = state.hidePermanently,
+                        enabled = !state.isConfirming,
+                        role = Role.Checkbox,
+                        onValueChange = onHidePermanentlyChange
+                    ),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Checkbox(
+                    checked = state.hidePermanently,
                     enabled = !state.isConfirming,
-                    role = Role.Checkbox,
-                    onValueChange = onHidePermanentlyChange
-                ),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Checkbox(
-                checked = state.hidePermanently,
+                    onCheckedChange = null,
+                    colors = CheckboxDefaults.colors(checkedColor = FeedPrimary)
+                )
+                Text(
+                    text = strings.hidePermanently,
+                    color = Color.Black,
+                    style = MaterialTheme.typography.bodyMedium
+                )
+            }
+            Spacer(modifier = Modifier.height(16.dp))
+            Button(
                 enabled = !state.isConfirming,
-                onCheckedChange = null,
-                colors = CheckboxDefaults.colors(checkedColor = FeedPrimary)
-            )
-            Text(
-                text = strings.hidePermanently,
-                color = Color.Black,
-                style = MaterialTheme.typography.bodyMedium
-            )
-        }
-        Spacer(modifier = Modifier.height(16.dp))
-        Button(
-            enabled = !state.isConfirming,
-            onClick = onConfirm,
-            shape = RoundedCornerShape(4.dp),
-            colors = ButtonDefaults.buttonColors(containerColor = FeedPrimary),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            Text(strings.confirm)
+                onClick = onConfirm,
+                shape = RoundedCornerShape(4.dp),
+                colors = ButtonDefaults.buttonColors(containerColor = FeedPrimary),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Text(strings.confirm)
+            }
         }
     }
 }
