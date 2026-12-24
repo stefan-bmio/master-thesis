@@ -68,59 +68,61 @@ Nach der Installation der App sind eine Beispiel-Studiensituation und die App-Ak
 
 Eine Studiensituation besteht aus fünf Zuordnungsaufgaben und der anschließenden Angabe des aktuellen Rauchverlangens. Die ersten zehn Studiensituationen bestehen aus Cue-Matching-Aufgaben. Anschließend folgen zehn Studiensituationen mit Cue-Labeling-Aufgaben.
 
-Die Interaktion ist bewusst einfach gehalten. Beim Cue-Matching werden die beiden Bildoptionen und beim Cue-Labeling die beiden Wortoptionen links und rechts zufällig vertauscht. Ein Tippen auf eines der beiden Bilder oder Wörter führt zur nächsten Aufgabe.
+Die Interaktion ist bewusst einfach gehalten. Beim Cue-Matching werden die beiden Bildoptionen und beim Cue-Labeling die beiden Wortoptionen links und rechts zufällig vertauscht. Ein Tippen auf eines der beiden Bilder oder Wörter führt zur nächsten Aufgabe. Die Abbildung \ref{fig:studiensituationen} zeigt die Bildschirme für Cue-Matching und Cue-Labeling.
 
 \begin{figure}[h]
 	\begin{center}
-		\begin{minipage}[t]{.48\textwidth}
+		\begin{subfigure}[t]{.48\textwidth}
 			\centering
 			\includegraphics[scale=.1]{app-screenshots/02-cue-matching}
 			\caption{Cue-Matching}
 			\label{fig:matching}
-		\end{minipage}
+		\end{subfigure}
 		\hfill
-		\begin{minipage}[t]{.48\textwidth}
+		\begin{subfigure}[t]{.48\textwidth}
 			\centering
 			\includegraphics[scale=.1]{app-screenshots/03-cue-labeling}
 			\caption{Cue-Labeling}
 			\label{fig:labeling}
-		\end{minipage}
+		\end{subfigure}
+	\caption{Studiensituationen}
+	\label{fig:studiensituationen}
 	\end{center}
 \end{figure}
 
-Nach jeder Studiensituation werden die Teilnehmenden aufgefordert, ihr aktuelles Rauchverlangen auf einer Skala von 1~bis~100 anzugeben. Abbildung \ref{fig:verlangen} zeigt den Bildschirm mit der Aufforderung, dem Slider zur Auswahl des Rauchverlangen-Werts, den ausgewählten Wert als Zahl und den Button zum Absenden des Selbstberichts.
+Nach jeder Studiensituation werden die Teilnehmenden aufgefordert, ihr aktuelles Rauchverlangen auf einer Skala von 1~bis~100 anzugeben. Abbildung \ref{fig:verlangen} zeigt den Bildschirm mit der Aufforderung, dem Slider zur Auswahl des Rauchverlangen-Werts, dem ausgewählten Wert als Zahl und dem Button zum Absenden des Selbstberichts.
 
-Nach Übertragung des zwanzigsten Selbstberichts zum Rauchverlangen erhält die App vom API-Endpoint einen individuellen Abrechnungscode. Der Startbildschirm zeigt ab diesem Zeitpunkt anstelle des Bearbeitungsfortschritts den Abrechnungscode und die Aufforderung, den Abrechnungscode per E-Mail einzusenden. Für die 
+Nach Übertragung des zwanzigsten Selbstberichts zum Rauchverlangen erhält die App vom API-Endpunkt einen individuellen Abrechnungscode. Statt des Startbildschirms mit dem Bearbeitungsfortschritt zeigt ab diesem Zeitpunkt ein Bestätigungsbildschirm den Abrechnungscode und die Aufforderung, diesen per E-Mail einzusenden. Abbildung \ref{fig:studienabschluss} zeit den Bestätigungsbildschirm für den Studienabschluss.
 
 \begin{figure}[h]
 	\begin{center}
 		\begin{minipage}[t]{.48\textwidth}
 			\centering
 			\includegraphics[scale=.08]{app-screenshots/06-rauchverlangen-25}
-			\caption{Cue-Matching}
+			\caption{Angabe des Rauchverlangens}
 			\label{fig:verlangen}
 		\end{minipage}
 		\hfill
 		\begin{minipage}[t]{.48\textwidth}
 			\centering
-			\includegraphics[scale=.1]{app-screenshots/03-cue-labeling}
-			\caption{Cue-Labeling}
-			\label{fig:labeling}
+			\includegraphics[scale=.08]{app-screenshots/07-studienabschluss}
+			\caption{Studienabschluss}
+			\label{fig:studienabschluss}
 		\end{minipage}
 	\end{center}
 \end{figure}
 
+Die Portierung nach iOS von Apple wird ebenfalls als native Anwendung umgesetzt. Die Darstellungsschicht besteht aus SwiftUI-Views. Abläufe wie Aktivierung, Persistenz und Netzwerkübertragungen werden mittels Apple-Frameworks analog zur Android-Implementierung abgebildet.
+
 \section{Programmerstellung}
 
-Bei der Entwicklung von CueLens wird ein agiler, iterativer Ansatz verfolgt. Die Anforderungen der App werden zunächst im Dialog mit ChatGPT von OpenAI in einem Markdown-Dokument festgehalten. Der Coding-Agent Codex, ebenfalls von OpenAI, generiert die Quelltexte für die App dann nach Vorgabe dieser Anforderungen und hält Rückmeldungen in einem weiteren Markdown-Dokument fest (Spec-driven Development, SDD). Für die Android-App wird Kotlin-Code und für die iOS-App Swift-Code erstellt. Deklarative App-Konfigurationen für Übersetzungen und Farbschemen werden ebenfalls generiert. 
+Bei der Entwicklung von CueLens wird ein agiler, iterativer Ansatz verfolgt. Die Anforderungen der App werden zunächst im Dialog mit ChatGPT von OpenAI \cite{openai_chatgpt} in einem Markdown-Dokument festgehalten. Der Coding-Agent Codex, ebenfalls von OpenAI \cite{openai_codex}, generiert die Quelltexte für die App dann nach Vorgabe dieser Anforderungen und hält Rückmeldungen in einem weiteren Markdown-Dokument fest (Spec-driven Development, SDD). Für die Android-App wird Kotlin-Code und für die iOS-App Swift-Code erstellt. Deklarative App-Konfigurationen für Übersetzungen und Farbschemen werden ebenfalls generiert. 
 
-Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der aktuelle Aufgabenindex und der Zeitpunkt der nächsten freigegebenen Studiensituation. Es werden außerdem die Anzahl abgeschlossener Studiensituationen, der nächste erlaubte Startzeitpunkt, die zufällig erzeugte Reihenfolge der Cue"~Matching"~Auf\-gaben, das App-Token, ein ausstehender Rauchverlangen-Wert und ein noch zu bestätigender Abrechnungscode gespeichert.
+Die wesentlichen Zustandsvariablen sind die aktuelle Studienbedingung, der Index der aktuellen Studiensituation und der Endzeitpunkt des dreistündigen Zeitabstands. Es werden außerdem die zufällig erzeugte Reihenfolge der Cue"~Matching"~Auf\-gaben, das App-Token, ein ausstehender Rauchverlangen-Wert und ein noch zu bestätigender Abrechnungscode gespeichert.
 
-Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wieder wird das Prinzip der Datensparsamkeit angewandt, damit der Schutzbedarf übersichtlich und klein bleibt. Das verschlüsselte Übertragungsprotokoll HTTPS schützt die Integrität und Vertraulichkeit der Daten. Vorhersehbare Fehlerfälle verdienen zusätzliche Aufmerksamkeit. Zum Beispiel können ungefilterte Fehlermeldungen zu Datenlecks führen. Durch hashbasierte Authentisierungscodes mit SHA-256 (HMAC-SHA-256) werden aus App-Tokens und einem geheimen Schlüssel die für den Within-Subject-Ansatz erforderlichen Pseudonyme erzeugt. Dadurch wird selbst bei einem Datenleck eine unerwünschte Identifizierung der Teilnehmenden durch Dritte erschwert. Der Verlust der Daten wird durch Backups, die ebenfalls verschüsselt aufbewahrt werden, verhindert. Ein zusätzlicher Schutzfaktor ist bei Backups die räumliche Trennung vom Datenbankserver.
+Die technische Absicherung ist die zweite Stütze des Datenschutzkonzepts. Wieder wird das Prinzip der Datensparsamkeit angewandt, damit der Schutzbedarf übersichtlich und klein bleibt. Das verschlüsselte Übertragungsprotokoll Hypertext Transfer Protocol Secure (HTTPS) schützt die Integrität und Vertraulichkeit der Daten. Vorhersehbare Fehlerfälle verdienen zusätzliche Aufmerksamkeit. Beispielsweise können ungefilterte Fehlermeldungen zu Datenlecks führen. Durch hashbasierte Nachrichten-Authentisierungscodes (Hash Based Message Authentication Code, HMAC), die mit dem 256-Bit-Hashalgoritmus Secure Hash Algorithm (SHA-256) erstellt wurden (HMAC-SHA-256), werden aus App-Tokens und einem geheimen Schlüssel die für den Within-Subject-Ansatz erforderlichen Pseudonyme erzeugt. Dadurch wird auch bei einem möglichen Datenleck eine unerwünschte Identifizierung der Teilnehmenden durch Dritte erschwert. Der Verlust der Daten wird durch Backups verhindert, die ebenfalls verschüsselt aufbewahrt werden. Ein zusätzlicher Schutzfaktor ist bei Backups die räumliche Trennung vom Datenbankserver.
 
 Die Struktur des Softwaresystems orientiert sich an den Prüfaspekten der BSI TR-03161 für mobile Anwendungen, Web-Anwendungen und Hintergrundsysteme \cite{bsi_tr03161_mobile_2024,bsi_tr03161_web_2024,bsi_tr03161_backend_2024}. Die Richtlinie dient als Checkliste, um Datensparsamkeit, Eingabevalidierung, Transportabsicherung, Speichersicherheit, Fehlerbehandlung und den Umgang mit Drittanbieterbibliotheken nachvollziehbar zu dokumentieren.
-
-Die Apple-Portierung wurde als eigenständige native Anwendung umgesetzt. Die Darstellungsschicht besteht aus SwiftUI-Views. Abläufe wie Aktivierung, Persistenz und Netzwerkkoordination werden über dieselbe fachliche Trennung wie in der Android-Anwendung abgebildet, nutzen jedoch die nativen Apple-Frameworks.
 
 \section{Datenübertragung, Pseudonymisierung und Sicherheitskonzept}
 
@@ -156,7 +158,7 @@ Unit-Tests und Tests auf einem Emulator prüfen unter anderem Controllerzuständ
 
 \section{Backup}
 
-Der Zugriff auf die MySQL-Instanzen bei United Domains ist nur aus dem Webspace heraus möglich. Externe Software wie das MySQL-Kommandozeilenpro\-gramm können nicht verwendet werden, um ein automatisiertes Backup einzurichten. Dabei handelt es sich um ein sinnvolles Sicherheitsfeature, das auch nicht durch einen API-Endpoint umgangen werden sollte.
+Der Zugriff auf die MySQL-Instanzen bei United Domains ist nur aus dem Webspace heraus möglich. Externe Software wie das MySQL-Kommandozeilenpro\-gramm können nicht verwendet werden, um ein automatisiertes Backup einzurichten. Dabei handelt es sich um ein sinnvolles Sicherheitsfeature, das auch nicht durch einen API-Endpunkt umgangen werden sollte.
 
 Für manuelle Backups steht PHPMyAdmin zur Verfügung. Bis zum Abschluss der Wirksamkeitsstudie wird damit wöchentlich manuell ein Backup durchgeführt. Die SQL-Skripte, die dabei für jede Datenbanktabelle entstehen, werden mit AES-256 verschlüsselt als ZIP-Datei bei Infomaniak abgelegt. 
 
