@@ -1,4 +1,4 @@
-	%%
+%%
 %% Berliner Hochschule für Technik -- Abschlussarbeit
 %%
 %% Hauptdokument
@@ -86,14 +86,14 @@
 \begin{document}
 \overfullrule=5pt
 \lefthyphenmin=4
-	\righthyphenmin=4
+\righthyphenmin=4
 \pagestyle{fancy}
 
 \input{titelseiten.tex}
 
 \pagenumbering{arabic}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%% Die Kapitel der Arbeitw
+%% Die Kapitel der Arbeit
 
 \input{einführung/einführung.tex}
 \input{kapitel2/ch2.tex}
@@ -104,23 +104,42 @@
 \input{kapitel7/ch7.tex}
 \input{kapitel8/ch8.tex}
 
+\begingroup
+\let\cleardoublepage\clearpage
 \begin{appendix}
-  \input{anhang/anhang.tex}
+  \chapter*{Anhang}
   \input{anhang/flyer.tex}
+  \input{anhang/anhang.tex}
   \input{anhang/studieninformation.tex}
   \input{anhang/datenschutzerklaerung.tex}
-  \input{anhang/codex-implementation.tex}
-  \input{anhang/assumptions.tex}
+  \input{anhang/erdiagramm.tex}
 \end{appendix}
+\endgroup
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %% Literaturverzeichnis
 
 \clearpage\newpage
+
+\begingroup
+\let\cleardoublepage\clearpage
+\reducechapterspace
+\listoffigures
+\addcontentsline{toc}{chapter}{Abbildungsverzeichnis}
+\listoftables
+\addcontentsline{toc}{chapter}{Tabellenverzeichnis}
+\renewcommand{\lstlistlistingname}{Verzeichnis der Listings}
+\lstlistoflistings
+\addcontentsline{toc}{chapter}{Verzeichnis der Listings}
 %\addcontentsline{toc}{chapter}{Literatur- und Quellenverzeichnis}
 %\bibliographystyle{myapalike}
 %\bibliography{bhtThesis}
 \lefthyphenmin=2
 \righthyphenmin=2
-\printbibliography
+%\renewcommand*{\bibfont}{\small}
+\printbibliography[
+	heading=bibintoc,
+	title=Literaturverzeichnis
+]
+\endgroup
 
 \end{document}

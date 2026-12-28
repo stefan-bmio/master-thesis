@@ -9,6 +9,8 @@
 
 \chapter{Technische Möglichkeiten der Endgeräte}
 
+Bei der Planung des Softwaresystems muss eine Balance zwischen den technischen Anforderungen und der Leistungsfähigkeit der Endgeräte erzielt werden. Das breite Publikum und die Alltagstauglichkeit sind weitere wichtige Aspekte bei der Auswahl der Hardwareplattform.
+
 \section{Grundfunktionen des Studienprototyps}
 
 Die grundlegende Funktionalität der App stellt moderate Anforderungen an die Endgeräte. Bilddarstellungen im Vollbild und Buttons mit Grafik oder Text sind auf allen gängigen Smartphones möglich. Auch die gängigen Displaygrößen sind für den vorgesehenen Zweck akzeptabel. Tablets sind mindestens genauso gut geeignet wie Smartphones.
@@ -29,9 +31,9 @@ Erinnerungen an die nächste Studiensituation werden jeweils als einmalige Hinte
 
 \section{KI-Funktionalität}
 
-Das KI-Feature stellt deutlich höhere Ansprüche an Rechen- und Speicherkapazität. Eigene Bilder sollen im Sinne des Datenschutzes und des Schutzes der Urheberrechte nicht an Dritte und auch nicht an eigene Cloud-Anwendungen übermittelt werden. Stattdessen soll ein Classifier innerhalb der App die Bildklassifizierung vornehmen. Google stellt mit dem ML Kit \cite{google_mlkit} ein Software Development Kit bereit, das unter anderem genau diese Bilderkennung in Android-Apps ermöglicht. Mit dem Image Labeling API \cite{google_mlkit_image_labeling} kann auf ein vortrainiertes KI-Modell mit über 400 Klassen zugegriffen werden. Die für die CueLens-App vorgesehen Klassen sind darin nicht eingeschlossen. Es müssen deshalb Modellgewichte eigens für diesen Zweck nachtrainiert werden. Dateien, die derartige Gewichte enthalten sind unter 15 MB groß. Die Bilderkennung steigert auch den Gesamtbedarf an Arbeitspeicher des Geräts. Während der Ausführung der App bleibt dieser unter 200 MB.
+Das KI-Feature stellt deutlich höhere Ansprüche an Rechen- und Speicherkapazität. Eigene Bilder sollen im Sinne des Datenschutzes und des Schutzes der Urheberrechte nicht an Dritte und auch nicht an eigene Cloud-Anwendungen übermittelt werden. 
 
-In Bezug auf die Android-Version sind die Anforderung des KI-Features ebenfalls moderat. Es wird in jedem Fall LiteRT und somit mindestens das SDK-Level 23 benötigt \cite{google_litert_android_2026}. Die App verwendet als minimale Plattform Android 7.0 beziehungsweise API-Level 24. Sie wird gegen das aktuelle Android-SDK 36 kompiliert und auf dieses Ziel-SDK ausgerichtet. Geräte mit einem älteren Android-Betriebssystem können die App nicht installieren.
+Stattdessen soll ein Classifier innerhalb der App die Bildklassifizierung vornehmen. Google stellt mit dem ML Kit \cite{google_mlkit} ein Software Development Kit (SDK) bereit, das unter anderem genau diese Bilderkennung in Android-Apps ermöglicht. 
 
-Das Deployment Target der Apple-Anwendung liegt bei iOS beziehungsweise iPadOS 17.0. Die Implementierung wurde so angelegt, dass dasselbe App-Target sowohl auf iPhone als auch auf iPad betrieben werden kann.
+Mit dem Image Labeling API \cite{google_mlkit_image_labeling} kann auf ein vortrainiertes KI-Modell mit über 400 Klassen zugegriffen werden. Die für die CueLens-App vorgesehenen Klassen sind darin nicht ein\-geschlossen. Es müssen deshalb Modellgewichte eigens für diesen Zweck nachtrainiert werden. Dateien, die derartige Gewichte enthalten, sind unter 15 MB groß. Die Bilderkennung steigert auch den Gesamtbedarf an Arbeitsspeicher des Geräts. Während der Ausführung der App bleibt dieser unter 200 MB.
 

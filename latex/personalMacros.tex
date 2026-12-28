@@ -108,3 +108,16 @@
 }
 
 \usepackage{subcaption}
+
+\usepackage{etoolbox}
+
+\makeatletter
+\newcommand{\reducechapterspace}{%
+    \patchcmd{\@makeschapterhead}
+        {\vspace*{50\p@}}
+        {\vspace*{\dimexpr 50pt-4\baselineskip\relax}}
+        {}
+        {\PackageWarning{book}{Anpassung fehlgeschlagen}}%
+}
+\makeatother
+

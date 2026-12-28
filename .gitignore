@@ -15,6 +15,9 @@ latex/main.run.xml
 latex/main.synctex.gz
 latex/main.toc
 latex/main.out
+latex/main.lol
+latex/main.lot
+latex/main.lof
 self_reports.csv
 
 # Local Android build state

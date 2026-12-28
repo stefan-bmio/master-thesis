@@ -8,13 +8,12 @@
 %%
 
 \chapter{Evaluation geeigneter KI-Modelle}
-\section{Technische Grundlagen der KI-gestützten Reizerkennung}
 
-In der Android-App können Bilddateien oder Aufnahmen der Smartphone-Kamera verwendet werden. In diesen Bildern muss die App erkennen, ob und welche rauchbezogenen Objekte oder Szenen enthalten sind. Dies erfordert ein technisch anspruchsvolles Klassifikationsmodell.
+Der Prototyp der Bilderkennungsfunktion für die Android-App ist eine Ergänzung zur Beantwortung der Forschungsfrage im Rahmen der Masterarbeit und bietet potenziell einen Mehrwert für die Alltagstauglichkeit der Android-App. Er evaluiert KI-Modelle, die für Bilddateien oder Auf\-nahmen der Smartphone-Kamera eine Kategorie vorhersagen. Die Auswahl der Modelle und der Erweiterungen der Modellarchitektur für das Training der Classifier erfolgt mithilfe von ChatGPT. Für das Training und die Auswertung wird Codex eingesetzt.
 
-Der Laborstudie kann eine für die Klassifikation nutzbare Datenstruktur entnommen werden. Ein Auslöserreiz wird mit zwei möglichen Antworten kombiniert, die je nach Testbedingung entweder wiederum Bilder oder kurze Texte sein können. Das lässt sich das als Relation zwischen Bild, Bedingung, Antwort und Distraktor darstellen. Ein Bild kann beispielsweise die Kategorie \enquote{Rauch}, das Label \enquote{paffen}, einen Distraktor wie \enquote{Packung} und die Bedingung \enquote{Cue Labeling} enthalten.
+\section{Technische Grundlagen der Klassifizierung}
 
-Bei der Klassifikation durch ein KI-Modell wird eine Kategorie vorhergesagt, etwa ob ein Bild eine Zigarette, Rauch, ein Feuerzeug oder keinen relevanten Reiz enthält. Die Anzahlen der korrekt erkannten Klassen (True Positives, TP) und der korrekt nicht klassifizierten Eingaben (True Negatives, TN) sowie deren zahlenmäßige Verhältnisse zueinander werden als Sensitivität oder Recall, Präzision, Spezifität und F1-Score zur Bestimmung der Genauigkeit eines Classifiers ermittelt. Diese Werte helfen bei der Nutzenbewertung einer KI für einen konkreten Zweck. In der CueLens-App kann ein falsch positiver Treffer (False Positive, FP) dazu führen, dass ein Rauchreiz oder Label angeboten wird, obwohl das Bild keinen relevanten Reiz enthält. Das kann irritieren und die Akzeptanz beeinträchtigen. Ein falsch negativer Treffer (False Negative, FN) verhindert dagegen eine mögliche Intervention. 
+Die Anzahlen der korrekt positiv (True Positives, TP), korrekt negativ (True Negatives, TN), falsch positiv (False Positives, FP) und falsch negativ (False Negatives, FN) klassifizierten Ein\-gaben sowie deren zahlenmäßige Verhältnisse zueinander werden als Sensitivität oder Recall, Spezifität, Präzision, Accuracy und F1-Score eines Classifiers ermittelt. Diese Werte helfen bei der Nutzenbewertung einer KI für einen konkreten Zweck. In der CueLens-App würde ein falsch positiver Treffer dazu führen, dass für ein Bild beim Cue-Matching oder Cue-Labeling unpassende Auswahloptionen angeboten werden. Ein falsch negativer Treffer würde eine mögliche Intervention verhindern. 
 
 Für eine Reizklasse gilt:
 
@@ -22,50 +21,74 @@ Für eine Reizklasse gilt:
 	\text{Sensitivität / Recall}\quad R &= \frac{TP}{TP+FN},\\[5pt]
 	\text{Spezifität}\quad S &= \frac{TN}{TN+FP},\\[5pt]
 	\text{Präzision}\quad P &= \frac{TP}{TP+FP},\\[5pt]
-	\text{Accuracy}\quad A &= \frac{TP+TN}{TP+TN+FP+FN},
-\end{align}
-\vfill
-\pagebreak
-
-\begin{align}
+	\text{Accuracy}\quad A &= \frac{TP+TN}{TP+TN+FP+FN},\\[5pt]
 	F_1 &= \frac{2PR}{P+R} \notag \\[5pt]
 	    &= \frac{2TP}{2TP+FP+FN}.
 \end{align}
 
-Entscheidungen können zusätzlich in einer Konfusionsmatrix intuitiv dargestellt werden. 
+Der Classifier soll ein Bild genau einer der sechs Klassen \enquote{Aschenbecher}, \enquote{Zigarette}, \enquote{Zigarettenpackung}, \enquote{rauchende Personen}, \enquote{Rauch} und \enquote{kein Rauchreiz} zuordnen. Für jede der sechs Klassen wird ein Datensatz mit 500 Bildern vorbereitet. 
 
-On-Device-Klassifikation begrenzt die Modellgröße, den Energieverbrauch und die Rechenzeit. Für die technische Evaluation sind daher neben Klassifikationsmetriken auch Speicherbedarf, Energieverbrauch und Inferenzzeit sowie Kompatibilität mit dem Betriebssystem relevant. Ein KI-Modell, das auf einem Entwicklungsrechner hohe Genauigkeit erreicht, wäre trotzdem ungeeignet, wenn es auf realen Smartphones zu langsam, zu groß oder zu instabil ist.
+Die Quelldateien liegen mit einer Kantenlänge von 512 Pixeln vor und werden für Training und Test auf 224\texttimes{}224 Pixel vereinheitlicht. Diese Bildgröße ist außerdem ein sinnvoller Kompromiss zwischen Leistungsfähigkeit und Ressourcenbedarf des Classifiers.
 
-Für jede der sechs Klassen wird ein vorbereiteter Datensatz mit 500 Bildern erzeugt. Die Quelldateien liegen zunächst mit einer Kantenlänge von 512 Pixeln vor und werden für Training und Test auf 224\texttimes{}224 Pixel vereinheitlicht. Die Bildgröße 224\texttimes{}224 entspricht der, die auch beim Training der im KI-Porotyp eingesetzten KI-Modelle verwendet wurde. Die KI-Modelle verwenden Convolutional Neural Networks (CNNs) \cite[327-330]{Goodfellow-et-al-2016}, in denen auf Bilder eine Faltungsoperation (Convolution) angewendet wird. Wegen der Teilbarkeit von 224 durch 2\textsuperscript{5} kann die Bildgröße bei bis zu fünf Faltungen halbiert werden und resultiert wieder in ganzzahligen Dimensionen. Diese Bildgröße ist außerdem ein sinnvoller Kompromiss zwischen Leistungsfähigkeit und Ressourcenbedarf des Classifiers.
+Sie entspricht auch der von Howard et al. angegebenen Bildgröße, die beim Training des Modells MobileNetV3 verwendet wurde, und dem Default bei Eingaben für das Modell EfficientNet-Lite0 \cite{tensorflow_efficientnet_lite0}. 
 
-\section{Vorbereitende Schritte}
-Die KI-gestützte Reizerkennung wird in einem eigenständigen Android-Prototyp untersucht. Das KI-Modell soll ein Bild genau einer von sechs fachlich definierten Klassen zuordnen. Diese Klassen heißen \texttt{ashtray}, \texttt{cigarette}, \texttt{cigarette pack}, \texttt{people smoking} und \texttt{smoke}. Für die praktische Verwendung ist außerdem eine Negativklasse \texttt{negative} erforderlich.
+Beide dieser Modelle werden im Prototyp eingesetzt. Sie verwenden Convolutional Neural Net\-works (CNNs) \cite[327-330]{Goodfellow-et-al-2016}, in denen auf Bilder eine Faltungsoperation (Convolution) angewendet wird. Wegen der Teilbarkeit von 224 durch 2\textsuperscript{5} kann die Bildgröße bei bis zu fünf Faltungen halbiert werden und resultiert wieder in ganzzahligen Dimensionen. 
 
-Die Evaluation vergleicht eine allgemeine ML-Kit-Baseline mit zwei angepassten neuronalen Netzen. Die Baseline zeigt, welche Leistung ohne eigenes Training durch ein allgemeines Klassifizierungssmodell erreichbar ist. MobileNetV3Small wurde als ressourcenschonende Architektur für mobile Geräte gewählt. EfficientNet-Lite0 dient als zweites, ebenfalls auf Edge-Geräte ausgerichtetes KI-Modell.
-
-Das Skript \path{split_dataset.py} erzeugt einen klassenweisen Split von 70~\% Training, 15~\% Validierung und 15~\% Test. Die resultierende Datei \path{dataset_split.json} speichert für jedes Bild den relativen Pfad, das Label und einen SHA-256-Hash der Datei. Das Persistieren des Splits ist Voraussetzung für vergleichbare Modelltests. Die verschiedenen KI-Modelle Mobile\-NetV3\-Small und EfficientNet-Lite0 sowie die ML-Kit-Baseline werden anhand derselben Testbilder bewertet.
-
-Dieselbe Vorverarbeitung der Android-App kann beide KI-Modelle versorgen. Sie korrigiert bei Bildern aus einer URI zunächst die EXIF-Orientierung. Anschließend wird der größte mittige quadratische Ausschnitt gebildet und auf 224 mal 224 Pixel skaliert. Aus den Pixeln werden RGB-Werte im Bereich von 0 bis 255 erzeugt. MobileNetV3Small transformiert diese Werte auf den Bereich von -1 bis 1, EfficientNet-Lite0 auf 0 bis 1.
+Für die technische Evaluation sind neben Klassifikationsmetriken auch Speicherbedarf, Energieverbrauch und Inferenzzeit sowie Kompatibilität mit dem Betriebssystem relevant. Ein KI-Modell, das auf einem Entwicklungsrechner hohe Genauigkeit erreicht, wäre trotzdem ungeeignet, wenn es auf realen Smartphones zu langsam oder zu groß ist.
 
 \section{ML-Kit-Baseline}
-Die ML-Kit-Baseline verwendet das allgemeine Standardmodell zur Bildklassifizierung. Dessen Ausgabelabel stimmen nicht mit den sechs CueLens-Klassen überein. Deshalb wird eine einfache {\linebreak}Schlüsselwortabbildung eingesetzt. Die Begriffe wie \texttt{cigarette}, \texttt{tobacco}, \texttt{smoking} und \texttt{smoke} werden den Zielklassen zugeordnet. Die Klasse des Rauchreizes wird nur oberhalb einer Konfidenzschwelle von 0,5 vorhergesagt. Greift keine Abbildung, wird \texttt{negative} vorhergesagt. Mit dieser Baseline wird geprüft, ob ein allgemeines Modell ohne studienspezifische Trainingsdaten bereits verwertbare Signale liefern kann.
+
+Die ML-Kit-Baseline des KI-Prototyps verwendet das Image Labeling API des ML-Kits zur Bildklassifizierung. Dessen Ausgabelabel stimmen nicht mit den sechs CueLens-Klassen überein. Die Implementierung dieses APIs ist besonders einfach und wird daher bei der Evaluierung zuerst betrachtet.
 
 \section{MobileNetV3Small mit Transfer Learning}
 
-Das Modell MobileNetV3Small verwendet einen auf ImageNet \cite{deng2009imagenet} trainierten Backbone ohne ursprünglichen Klassifikationskopf. Nach Datenaugmentation und Skalierung folgen globales Average Pooling, eine Dropout-Schicht mit einer Rate von 0,2 und eine Softmax-Ausgabe für die sechs CueLens-Klassen. Zunächst bleibt der Backbone eingefroren, während der neue Klassifikationskopf mit Adam und einer Lernrate von \(10^{-3}\) trainiert wird. Dafür sind höchstens zwanzig Epochs vorgesehen. Early Stopping beobachtet den Validierungsverlust mit einer Geduld von fünf Epochs und stellt die besten Gewichte wieder her.
+Das Modell MobileNetV3Small verwendet ein auf ImageNet \cite{deng2009imagenet} trainiertes Backbone ohne den ursprünglichen Klassifikationskopf. Nach Datenaugmentation und Skalierung folgen globales Average Pooling, eine Dropout-Schicht mit einer Rate von 0,2 und eine Softmax-Ausgabe für die sechs CueLens-Klassen. 
 
-In einer zweiten Phase werden die letzten 25 Schichten des Backbones freigegeben. Das Fine-Tuning verwendet eine reduzierte Lernrate von \(10^{-5}\) und höchstens fünfzehn weitere Epochs. Dieses zweistufige Verfahren schützt die vortrainierten Merkmale zunächst vor großen Gradienten und erlaubt anschließend eine begrenzte Anpassung an die Rauchreizklassen.
+Beim Transfer Learning für den Prototyp bleibt das Backbone zunächst eingefroren, während der neue Klassifikationskopf mit Adam und einer Lernrate von \(10^{-3}\) trainiert wird. Dafür sind höchstens zwanzig Epochs vorgesehen. Early Stopping beobachtet den Validierungsverlust mit einer Geduld von fünf Epochs und stellt die besten Gewichte wieder her.
 
-Nach dem Training wird das Keras-Modell auf dem Testsplit ausgewertet und als Float32- sowie Int8-TFLite-Datei exportiert. Für die vollständige Integerquantisierung werden die ersten 200 Trainingsbilder als repräsentativer Datensatz verwendet.
+In einer zweiten Phase werden die letzten 25 Schichten des Backbones freigegeben. Dabei wird in höchstens fünfzehn weiteren Epochs eine reduzierte Lernrate von \(10^{-5}\) verwendet.
+
+Dieser zweistufige Ansatz schützt die vortrainierten Merkmale vor zu starken Anpassungen und erlaubt eine begrenzte Optimierung auf die Rauchreizklassen.
+
+\pagebreak
 
 \section{EfficientNet-Lite0 als Merkmalsextraktor}
 
-Auf den Feature-Vektor des Modells EfficientNet-Lite0 folgen ebenfalls Dropout mit 0,2 und ein Softmax-Kopf für sechs Klassen. Das Backbone dieses Bausteins im älteren TF1-Hub-Format kann nicht über \texttt{tensorflow\_hub.KerasLayer} feinjustiert werden und bleibt deshalb eingefroren. Ausschließlich der CueLens-Klassifikationskopf wird trainiert. Dadurch handelt es sich hierbei um Transfer Learning durch Feature Extraction und nicht um ein Fine-Tuning des Backbones.
+Auf das Global Average Pooling des Modells EfficientNet-Lite0 folgen ebenfalls Dropout mit der Rate 0,2 und ein Softmax-Kopf für sechs Klassen. Das Backbone bleibt aus Kompatibilitätsgründen eingefroren. Ausschließlich der Klassifikationskopf wird trainiert. Das Training nutzt ebenfalls Adam, kategorische Kreuzentropie, höchstens zwanzig Epochs, Early Stopping und die Wiederherstellung der besten Validierungsgewichte.
 
-Das Training nutzt ebenfalls Adam, kategorische Kreuzentropie, höchstens zwanzig Epochs, Early Stopping und die Wiederherstellung der besten Validierungsgewichte. Auch dieses Modell wird als Float32- und Int8-TFLite-Variante exportiert.
+\section{Benchmark}
 
-\section{Android-Benchmark}
+Der KI-Prototyp kann in einem Schritt die ML-Kit-Baseline und die nachtrainierten Modelle nacheinander testen. Vor der Messung führt jedes Modell eine Aufwärminferenz aus, die nicht in die Statistik eingeht. Es werden Sensitivität, Spezifität, Präzision, Accuracy und F1 berechnet. Tabelle \ref{tab:efficientnet_lite0} zeigt exemplarisch die Werte für das Modell EfficientNet-Lite0, das im Vergleich die besten Ergebnisse erzielt hat. 
 
-Das Android AI Proof of Concept für das KI-Feature der CueLens-App kann MobileNetV3Small Float32, MobileNetV3Small Int8, EfficientNet-Lite0 Float32, EfficientNet-Lite0 Int8 und die ML-Kit-Baseline nacheinander ausführen. Der Wechsel des Modells erfordert dadurch keine Änderung der Bedienoberfläche oder der Auswertungslogik.
+\begin{table}[htbp]
+    \centering
+    \begin{tabularx}{\textwidth}{Xrrrrr}
+        \toprule
+        Klasse & $R$ & $S$ & $P$ & $A$ & $F_1$ \\
+        \midrule
+        Aschenbecher
+            & 92,00 & 100,00 & 100,00 & 98,67 & 95,83 \\
+        Zigarette
+            & 100,00 & 95,73 & 82,42 & 96,44 & 90,36 \\
+        Zigarettenschachtel
+            & 94,67 & 99,20 & 95,95 & 98,44 & 95,30 \\
+        Rauchende Personen
+            & 88,00 & 99,47 & 97,06 & 97,56 & 92,31 \\
+        Rauch
+            & 94,67 & 99,20 & 95,95 & 98,44 & 95,30 \\
+        Negativklasse
+            & 94,67 & 99,20 & 95,95 & 98,44 & 95,30 \\
+        \midrule
+        \textbf{Makromittel}
+            & \textbf{94,00} & \textbf{98,80}
+            & \textbf{94,55} & \textbf{98,00}
+            & \textbf{94,07} \\
+        \midrule
+        Rauchreiz (binär)
+            & 99,20 & 94,67 & 98,94 & 98,44 & 99,07 \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Klassifikationsleistung von EfficientNet-Lite0}
+    \label{tab:efficientnet_lite0}
+\end{table}
 
-Vor der Messung führt jedes Modell eine Aufwärminferenz aus, die nicht in die Statistik eingeht. Für jedes Testbild werden Gerätehersteller, Gerätemodell, Android-Version, Modell-ID, Soll- und Ist-Klasse, alle sechs Scores, Laufzeit und Korrektheit gespeichert. Aus den Einzelzeilen erzeugt die App klassenweise One-vs-Rest-Konfusionsmatrizen sowie eine binäre Matrix \enquote{Rauchreiz / kein Rauchreiz}. Berechnet werden Sensitivität, Spezifität, Präzision, F1, Accuracy, mittlere Laufzeit und das 95-Prozent-Perzentil der Laufzeit.

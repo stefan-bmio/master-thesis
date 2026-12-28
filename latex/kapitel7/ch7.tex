@@ -4,19 +4,25 @@
 \input{../analysis/app/output/numbers.tex}
 \input{../analysis/testable/output/numbers.tex}
 
-Die Studienaufgaben wurden entweder über mehrere Tage in der Android App \enquote{CueLens} oder innerhalb zwei Stunden auf der Studienplattform testable.org durchgeführt. Dadurch sind zwei Ergebnismengen unter unterschiedlichen Studienbedingungen und in unterschiedlichen Dateiformaten entstanden. Die beiden Ergebnismengen werden getrennt ausgewertet.  
+Die Studienaufgaben wurden entweder über mehrere Tage in der Android-App \enquote{CueLens} oder innerhalb von zwei Stunden auf der Studienplattform testable.org durchgeführt. Dadurch sind zwei Ergebnismengen unter unterschiedlichen Studienbedingungen und in unterschiedlichen Dateiformaten entstanden. Die beiden Ergebnismengen werden getrennt ausgewertet.  
 
-Die Selbstberichte zum Rauchverlangen liegen als Datenexporte aus der MySQL-Datenbank und der Studienplattform testable.org vor. Die Datenexporte werden auf Vollständigkeit, Plausibilität und Eignung für automatisierte Verarbeitung analysiert und von unbrauchbaren Daten bereinigt. Die Auswertung erfolgt mit einem einseitigen gepaarten t-Tests wie in \enquote{Medizinische Statistik~/ Biometrie} von Mohammadian \cite[133-142]{mohammadian2022biometrie} beschrieben. Zunächst wird ChatGPT nur angewiesen, die Daten auf die Forschungsfrage hin zu analysieren. Anschließend werden R-Skripte für die Bereinigung und die Auswertung generiert. Die Skripte werden manuell revidiert, auf die Datenexporte angewendet und für die Dokumentation aufbereitet.
+Die Selbstberichte zum Rauchverlangen liegen als Datenexporte aus der MySQL-Datenbank und der Studienplattform testable.org vor. Die Datenexporte werden auf Vollständigkeit, Plausibilität und Eignung für automatisierte Verarbeitung analysiert und von nicht auswertbaren Daten bereinigt. 
+
+Die Auswertung erfolgt mit einem wie in \enquote{Medizinische Statistik~/ Biometrie} von Mohammadian \cite[133-142]{mohammadian2022biometrie} beschriebenen einseitigen gepaarten t-Test. Zunächst wird ChatGPT nur angewiesen, die Daten auf die Forschungsfrage hin zu analysieren. Anschließend werden R-Skripte für die Bereinigung und die Auswertung generiert. Die Skripte werden manuell revidiert, auf die Datenexporte angewendet und für die Dokumentation aufbereitet.
 
 \section{Statistische Methode}
 
-Die statistische Auswertung erfolgt auf der Ebene der Personen. Für jede der \(n\) vollständig teilnehmenden Personen \(i\) werden zunächst die Mittelwerte \(\overline{R}_{i,\mathrm{L}}\) und \(\overline{R}_{i,\mathrm{M}}\) der jeweils zehn Rauch\-ver\-langen-Werte in der Cue"~Matching"~Bedingung und der Cue-Labeling-Bedingung ermittelt. Aus den personenbezogenen Mittelwerten werden die individuelle Differenz
+Die statistische Auswertung findet auf der Ebene der Personen statt. Für jede der \(n\) vollständig teilnehmenden Personen \(i\) werden zunächst die Mittelwerte \(\overline{R}_{i,\mathrm{L}}\) und \(\overline{R}_{i,\mathrm{M}}\) der jeweils zehn Rauch\-ver\-langen-Werte in der Cue"~Matching"~Bedingung und der Cue-Labeling-Bedingung ermittelt. Aus den personenbezogenen Mittelwerten werden die individuelle Differenz
 \begin{align}
 	D_i &= \overline{R}_{i,\mathrm{L}}-\overline{R}_{i,\mathrm{M}} \label{eq:idiff} \\
 \intertext{und anschließend die mittlere Differenz}
 	\overline{D} &= \frac{1}{n}\sum_{i=1}^{n}D_i
 \end{align}
-gebildet. Negative Differenzen bedeuten geringeres Rauchverlangen nach Cue-Labeling als nach Cue-Matching, wie es in der Forschungsfrage formuliert ist. Die Nullhypothese \(H_0\) zum Erwartungswert \(\mu_D\) der individuellen Differenzen lautet
+gebildet. 
+
+\pagebreak
+
+Negative Differenzen bedeuten geringeres Rauchverlangen nach Cue-Labeling als nach Cue-Matching, wie es in der Forschungsfrage formuliert ist. Die Nullhypothese \(H_0\) zum Erwartungswert \(\mu_D\) der individuellen Differenzen lautet
 \begin{align}
 	H_0 &: \mu_D\geq 0.
 \intertext{Die zugehörige Alternativhypothese lautet}
@@ -27,7 +33,11 @@ Die Nullhypothese wird auf dem Signifikanzniveau \(\alpha = 0{,}05\) geprüft.
 
 \section{Vorbereitung der Daten der CueLens-Studie}
 
-Aus der Datenbanktabelle \texttt{self\_reports} wurden per Exportfunktion alle Zeilen in einer CSV-Datei mit dem Namen \texttt{self\_reports.csv} gespeichert. Die Datei enthält \AppRawRows{} Zeilen ohne Kopfzeile. Jede Zeile enthält den App-Token-Hash für die Gruppierung nach Teilnehmenden, die Bedingung Cue-Matching oder Cue-Labeling, den Rauchverlangen"~Wert und ein Flag für die Unterscheidung zwischen Studienteilnahme und Testdatensatz. Listing \ref{lst:app_filter} enthält den R-Code zur Bereinigung der CueLens-Daten. 
+Aus der Datenbanktabelle \texttt{self\_reports} wurden per Exportfunktion alle Zeilen in einer CSV-Datei mit dem Namen \texttt{self\_reports.csv} gespeichert. Die Datei enthält \AppRawRows{} Zeilen ohne Kopfzeile. 
+
+Jede Zeile enthält den App-Token-Hash für die Gruppierung nach Teilnehmenden, die Bedingung Cue-Matching oder Cue-Labeling, den Rauchverlangen"~Wert und ein Flag für die Unterscheidung zwischen Studienteilnahme und Testdatensatz. 
+
+Listing \ref{lst:app_filter} enthält den R-Code zur Bereinigung der CueLens-Daten. 
 
 \begin{codebox}
 \begin{lstlisting}[
@@ -55,7 +65,13 @@ Aus der Datenbanktabelle \texttt{self\_reports} wurden per Exportfunktion alle Z
 \label{lst:app_filter}
 \endgroup
 
-In der mit \schritt{1} markierten Zeile wird die CSV-Datei eingelesen, die Spalten werden benannt und Testdaten herausgefiltert. Bei \schritt{2} werden ausschließlich vollständige Teilnahmen mit zwanzig Selbstberichten berücksichtigt. In der mit \schritt{3} markierten Zeile werden schließlich die vorbereiteten Daten in eine separate Datei mit dem Namen \texttt{self\_reports\_complete.csv} gespeichert. Die neue Datei enthält \AppCompleteRows{} Zeilen mit \AppN{} verschiedenen App-Token-Hashes. 
+In der mit \schritt{1} markierten Anweisung wird die CSV-Datei eingelesen, die Spalten werden benannt und Testdaten herausgefiltert. 
+
+In Schritt \schritt{2} werden ausschließlich vollständige Teilnahmen mit zwanzig Selbstberichten zum Rauchverlangen berücksichtigt. 
+
+In Anweisung \schritt{3} werden schließlich die vorbereiteten Daten in einer separaten Datei mit dem Namen \texttt{self\_reports\_complete.csv} gespeichert. Die neue Datei enthält \AppCompleteRows{} Zeilen mit \AppN{} verschiedenen App-Token-Hashes. 
+
+\pagebreak
 
 \section{Ergebnisse der CueLens-Studie}
 
@@ -87,7 +103,7 @@ Im nächsten Schritt kann die vorbereitete Datei zeilenweise ausgewertet werden.
 \label{lst:ttest}
 \endgroup
 
-In der mit \schritt{1} gekennzeichneten Zeile wird die im vorherigen Schritt (\ref{lst:app_filter}) vorbereitete Datei eingelesen. 
+In der mit \schritt{1} gekennzeichneten Zeile wird die im vorherigen Schritt (Listing \ref{lst:app_filter}) vorbereitete Datei eingelesen. 
 
 Die Anweisung \schritt{2} berechnet die Mittelwerte der Rauchverlangen-Werte pro Person und Bedingung. Dabei entsteht eine Matrix mit einer Zeile pro App-Token-Hash und jeweils einer Spalte für die Bedingungen Cue-Labeling und Cue-Matching. In den Spalten für die beiden Bedingungen befinden sich also die Komponenten \(\overline{R}_{i,\mathrm{L}}\) und \(\overline{R}_{i,\mathrm{M}}\) der Gleichung \ref{eq:idiff}, mit der die individuellen Differenzen \(D_i\) berechnet werden.
 
@@ -114,7 +130,11 @@ Die negative mittlere Differenz \(\overline{D}\) bedeutet ein geringeres durchsc
 
 \section{Vorbereitung der Daten des Experiments bei testable.org}
 
-Der Datenexport aus testable.org enthält 68 CSV-Dateien. Die CSV-Dateien enthalten die Selbstberichte, von testable.org vergebene IDs der Teilnehmenden, Informationen zum verwendeten Endgerät, die verwendete Software und Systemeinstellungen sowie Zeitpunkt und Dauer der Teilnahme. Die Dateien eines Testlaufs und einer unvollständigen Teilnahme werden ausgeschlossen. Es können somit 66 vollständige Teilnahmen ausgewertet werden. Listing \ref{lst:testable_filter} enthält das R-Skript zur Vorbereitung der Daten von testable.org.
+Der Datenexport aus testable.org enthält 68 CSV-Dateien. Die Dateien eines Testlaufs und einer unvollständigen Teilnahme werden ausgeschlossen. Es können somit 66 vollständige Teilnahmen ausgewertet werden.
+
+Die CSV-Dateien enthalten die Rauchverlangen-Werte, die von testable.org vergebenen User"~IDs, Informationen zum verwendeten Endgerät, verwendete Software und Systemeinstellungen sowie Zeitpunkt und Dauer der Teilnahme.  
+
+Listing \ref{lst:testable_filter} enthält das R-Skript zur Vorbereitung der Daten von testable.org.
 
 \begingroup
 \begin{codebox}
@@ -145,9 +165,13 @@ for (i in seq_along(dateien)) {
 \label{lst:testable_filter}
 \endgroup
 
-Die mit \schritt{1} markierte Anweisung liest alle CSV-Dateien ein, deren Dateiname mit dem Experimentcode 996939 beginnen. Die Struktur der CSV-Dateien ist an der des Trial Files für Experimente bei testable.org \cite{testableTrialFileFundamentals} angelehnt, mit dem Experimente deklariert werden. Innerhalb der Zählschleife über die CSV-Dateien extrahiert die mit \schritt{2} markierte Anweisung die Spaltenüberschriften und die Slider-Werte zur Angabe des Rauchverlangens. Die nachfolgende Anweisung validiert die Anzahl der Rauchverlangen-Werte pro Teilnahme. Die Anweisung \schritt{3} formatiert die vorbereiteten Daten für die Ausgabe in eine separate Datei mit dem Namen \texttt{self\_reports\_complete.csv}, sodass für die Auswertung dasselbe Skript verwendet kann wie für der Auswertung der CueLens-Daten. 
+Die mit \schritt{1} markierte Anweisung liest alle CSV-Dateien ein, deren Dateinamen mit dem Experimentcode 996939 beginnen. Die Struktur der CSV-Dateien ist an die des Trial-Files für Experimente bei testable.org angelehnt, mit dem Experimente deklariert werden. 
 
-\subsection{Ergebnisse}
+Innerhalb der Schleife über die CSV-Dateien extrahiert die mit \schritt{2} markierte Anweisung die Spaltenüberschriften und die Slider-Werte zur Angabe des Rauchverlangens. Die nachfolgende Anweisung validiert die Anzahl der Rauchverlangen-Werte pro Teilnahme. 
+
+Die Anweisung \schritt{3} formatiert die vorbereiteten Daten für die Ausgabe in eine Datei mit dem Namen \texttt{self\_reports\_complete.csv}, sodass für die Auswertung dasselbe Skript wie für die Auswertung der CueLens-Daten verwendet werden kann. 
+
+\section{Ergebnisse des Experiments bei testable.org}
 
 Tabelle \ref{tab:ttest_testable} zeigt die Ergebnisse des Experiments bei testable.org.
 
@@ -161,11 +185,11 @@ Tabelle \ref{tab:ttest_testable} zeigt die Ergebnisse des Experiments bei testab
 	Prüfgröße \(t\) & \(-0{,}94838\) \\
         Freiheitsgrade \(df\) & \(65\) \\
         \(p\)-Wert & \(0{,}1732\) \\
-	95\,\%-Konfidenzintervall & \(-\infty;\,0{,}4648854\) \\
+	95\,\%-Konfidenzintervall & \((-\infty;\,0{,}4648854]\) \\
         \bottomrule
     \end{tabularx}
     \captionof{table}{Ergebnisse des t-Tests mit den Daten von testable.org}
     \label{tab:ttest_testable}
 \end{table}
 
-Der Betrag der mittleren Differenz \(\overline{D}\) ist mit \(-0{,}612\) bei testable.org mehr als doppelt so hoch wie bei CueLens. Auch an der Prüfgröße \(t\) ist ein deutlicherer Unterschied zwischen den Rauch\-ver\-langen-Werten bei Cue-Labeling und Cue-Matching abzulesen. Der \(p\)-Wert \(0{,}1732\) ist deutlich niedriger als der von CueLens, aber ebenfalls deutlich über dem Signifikanzniveau \(\alpha\) von \(0{,}05\). Die Nullhypothese \(H_0\) wird erneut nicht abgelehnt.
+Der Betrag der mittleren Differenz \(\overline{D}\) ist mit \(0{,}612\) bei testable.org mehr als doppelt so hoch wie bei CueLens. Auch an der Prüfgröße \(t\) ist ein deutlicherer Unterschied zwischen den Rauch\-ver\-langen-Werten bei Cue-Labeling und Cue-Matching abzulesen. Der \(p\)-Wert \(0{,}1732\) ist deutlich niedriger als der von CueLens, aber ebenfalls deutlich über dem Signifikanzniveau \(\alpha\) von \(0{,}05\). Die Nullhypothese \(H_0\) wird erneut nicht abgelehnt.
