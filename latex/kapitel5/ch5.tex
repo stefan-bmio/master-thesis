@@ -167,7 +167,7 @@ Bei gültiger Registrierung gibt der Server ein zufälliges App-Token an die App
 	\end{center}
 \end{figure}
 
-Selbstberichte zum Rauchverlangen sendet die App zusammen mit dem App-Token an den API-Endpunkt \texttt{submit.php}. Aus dem App-Token wird mittels HMAC-SHA-256 ein Pseudonym für die Selbstberichte gebildet. Das Pseudonym und der Rauchverlangen-Wert werden in der Datenbanktabelle \texttt{self\_reports} gespeichert. Abbildung \ref{fig:studiendurchfuehrung} zeigt den Ablauf der Wirksamkeitsstudie.
+Selbstberichte zum Rauchverlangen sendet die App zusammen mit dem App-Token an den API-Endpunkt \texttt{submit.php}. Je nach Fortschritt der Aufgabenbearbeitung werden die nächsten fünf Cue-Matching- oder Cue-Labeling-Aufgaben ausgewählt oder der Studienabschluss eingeleitet. Die App kontrolliert die Einhaltung des Zeitabstands bis zur nächsten Studiensituation. Abbildung~\ref{fig:studiendurchfuehrung} zeigt den Ablauf der Studiendurchführung.
 
 \begin{figure}[h]
 	\begin{center}
@@ -195,7 +195,7 @@ Der API-Endpunkt für Nachrichten liefert alle Datensätze aus der Datenbanktabe
 
 Das Feedbackformular überträgt ein optionales Feld zum Akquisekanal und einen optionalen Kommentar. Mindestens eines der beiden Freitextfelder muss befüllt sein. Feedback wird in einer getrennten Tabelle der Registrierungsdatenbank gespeichert und nicht mit Token oder Selbstberichten verknüpft. Operative E-Mails an \texttt{cuelens-alert@each-and-every.de} weisen auf neues Feedback hin. 
 
-Die MySQL-Instanz erhält zwei Datenbanken, um die pseudonymisierten Selbstberichte von direkten Identifikatoren der Teilnehmenden physisch getrennt zu speichern. Die Datenbankschemas sind in Anhang \ref{datenbanken} dargestellt. 
+Die MySQL-Instanz erhält zwei Datenbanken, um die pseudonymisierten Selbstberichte von direkten Identifikatoren der Teilnehmenden getrennt zu speichern. Die Datenbankschemas sind in Anhang \ref{datenbanken} dargestellt. 
 
 Die Zugangsdaten für die Datenbanken liegen in Konfigurationsdateien in einem Verzeichnis, das durch eine \texttt{.htaccess}-Datei geschützt ist. Im Repository enthalten die gleichen Dateien nur Platzhalter für die Zugangsdaten. Datenbankzugriffe werden mit Prepared Statements und Zustandsänderungen zusätzlich als Transaktionen ausgeführt. 
 

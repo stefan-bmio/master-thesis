@@ -105,7 +105,7 @@ Im nächsten Schritt kann die vorbereitete Datei zeilenweise ausgewertet werden.
 
 In der mit \schritt{1} gekennzeichneten Zeile wird die im vorherigen Schritt (Listing \ref{lst:app_filter}) vorbereitete Datei eingelesen. 
 
-Die Anweisung \schritt{2} berechnet die Mittelwerte der Rauchverlangen-Werte pro Person und Bedingung. Dabei entsteht eine Matrix mit einer Zeile pro App-Token-Hash und jeweils einer Spalte für die Bedingungen Cue-Labeling und Cue-Matching. In den Spalten für die beiden Bedingungen befinden sich also die Komponenten \(\overline{R}_{i,\mathrm{L}}\) und \(\overline{R}_{i,\mathrm{M}}\) der Gleichung \ref{eq:idiff}, mit der die individuellen Differenzen \(D_i\) berechnet werden.
+Die Anweisung \schritt{2} berechnet die Mittelwerte der Rauchverlangen-Werte pro Person und Bedingung. Dabei entsteht eine Matrix mit einer Zeile pro App-Token-Hash und jeweils einer Spalte für die Bedingungen Cue-Labeling und Cue-Matching. In den Spalten für die beiden Bedingungen befinden sich also die Komponenten \(\overline{R}_{i,\mathrm{L}}\) und \(\overline{R}_{i,\mathrm{M}}\) der Formel \ref{eq:idiff}, mit der die individuellen Differenzen \(D_i\) berechnet werden.
 
 In der mit \schritt{3} markierten Anweisung werden die Mittelwerte in einem t-Test verglichen. Die R"~Funktion für den t-Test berechnet die mittlere Differenz \(\overline{D}\) und den p-Wert, der mit dem Signifikanzniveau \(\alpha\) verglichen wird. Für das Signifikanzniveau ist \(0{,}05\) der Standardwert. Durch die Angabe \texttt{paired=TRUE} werden nur jeweils die Mittelwerte derselben Person miteinander verglichen. Die Angabe \texttt{alternative="{}less"{}} bewirkt, dass in einem einseitigen Test die Alternativhypothese \(H_1: \mu_D < 0\) geprüft wird. Tabelle \ref{tab:ttest_app} zeigt die Ausgabewerte des Skripts für den einseitigen gepaarten t-Test. 
 
@@ -165,9 +165,9 @@ for (i in seq_along(dateien)) {
 \label{lst:testable_filter}
 \endgroup
 
-Die mit \schritt{1} markierte Anweisung liest alle CSV-Dateien ein, deren Dateinamen mit dem Experimentcode 996939 beginnen. Die Struktur der CSV-Dateien ist an die des Trial-Files für Experimente bei testable.org angelehnt, mit dem Experimente deklariert werden. 
+Die mit \schritt{1} markierte Anweisung liest alle CSV-Dateinamen, die mit dem Experimentcode 996939 beginnen. 
 
-Innerhalb der Schleife über die CSV-Dateien extrahiert die mit \schritt{2} markierte Anweisung die Spaltenüberschriften und die Slider-Werte zur Angabe des Rauchverlangens. Die nachfolgende Anweisung validiert die Anzahl der Rauchverlangen-Werte pro Teilnahme. 
+Die Struktur der CSV-Dateien ist an die des Trial-Files für Experimente bei testable.org angelehnt, mit dem Experimente deklariert werden. Innerhalb der Schleife über die CSV-Dateien extrahiert die mit \schritt{2} markierte Anweisung die Spaltenüberschriften und die Slider-Werte zur Angabe des Rauchverlangens. Die nachfolgende Anweisung validiert die Anzahl der Rauchverlangen-Werte pro Teilnahme. 
 
 Die Anweisung \schritt{3} formatiert die vorbereiteten Daten für die Ausgabe in eine Datei mit dem Namen \texttt{self\_reports\_complete.csv}, sodass für die Auswertung dasselbe Skript wie für die Auswertung der CueLens-Daten verwendet werden kann. 
 
@@ -193,3 +193,46 @@ Tabelle \ref{tab:ttest_testable} zeigt die Ergebnisse des Experiments bei testab
 \end{table}
 
 Der Betrag der mittleren Differenz \(\overline{D}\) ist mit \(0{,}612\) bei testable.org mehr als doppelt so hoch wie bei CueLens. Auch an der Prüfgröße \(t\) ist ein deutlicherer Unterschied zwischen den Rauch\-ver\-langen-Werten bei Cue-Labeling und Cue-Matching abzulesen. Der \(p\)-Wert \(0{,}1732\) ist deutlich niedriger als der von CueLens, aber ebenfalls deutlich über dem Signifikanzniveau \(\alpha\) von \(0{,}05\). Die Nullhypothese \(H_0\) wird erneut nicht abgelehnt.
+
+\section{Vergleich mit der Laborstudie}
+
+Anhand der Formeln \eqref{eq:vergleich-pool} bis \eqref{eq:vergleich-g} können jetzt die Ergebnisse der Wirksamkeitsstudie dieser Masterarbeit mit denen der zugrunde liegenden Laborstudie verglichen werden. Die Ergebnisse werden auf zwei Dezimalstellen gerundet.
+
+Bei Tabibnia et al. bestand die zu betrachtende Stichprobe aus 23 Personen, die 47 Jahre alt oder älter waren. Die Anzahl der Freiheitsgrade beträgt demnach 22. Bei Cue-Labeling beträgt die Standardabweichung \(s_1 = 0{,}70\) und bei Cue-Matching \(s_2 = 0{,}66\). Die gepoolte Standardabweichung wird also mit
+\begin{align}
+	s_{\mathrm{pooled}} &\approx \sqrt{\frac{22 \cdot 0{,}70^2 + 22 \cdot 0{,}66^2}{22 + 22}} \approx 0{,}68 
+\intertext{berechnet. Bei Cue-Labeling beträgt der Mittelwert des Rauchverlangens \(\overline{x}_1 = 2{,}65\) und bei Cue-Matching \(\overline{x}_2 = 2{,}85\) Skalenpunkte. Die SMD wird also mit }
+	\mathrm{SMD} &\approx \frac{2{,}65 - 2{,}85}{0{,}68} \approx -0{,}29
+\intertext{berechnet. Die Gleichung für Hedges' g lautet dann}
+	g &\approx -0{,}29\left(1 - \frac{3}{4 \cdot (23 + 23) - 9}\right) \approx -0{,}29.
+\intertext{Auf dieselbe Weise können SMD und Hedges' g für die Ergebnisse aus der CueLens-App}
+	s_{\mathrm{pooled}} &\approx \sqrt{\frac{23 \cdot 18{,}17^2 + 23 \cdot 13{,}54^2}{23 + 23}} \approx 16{,}02 \\[5pt]
+	\mathrm{SMD} &\approx \frac{50{,}43 - 50{,}73}{16{,}02} \approx -0{,}02 \\[5pt]
+	g &\approx -0{,}02\left(1 - \frac{3}{4 \cdot (24 + 24) - 9}\right) \approx -0{,}02
+\intertext{und für die Ergebnisse aus testable.org}
+	s_{\mathrm{pooled}} &\approx \sqrt{\frac{65 \cdot 16{,}88^2 + 65 \cdot 17{,}52^2}{65 + 65}} \approx 17{,}20 \\[5pt]
+	\mathrm{SMD} &\approx \frac{60{,}81 - 61{,}42}{17{,}20} \approx -0{,}04 \\[5pt]
+	g &\approx -0{,}04\left(1 - \frac{3}{4 \cdot (66 + 66) - 9}\right) \approx -0{,}04
+\end{align}
+berechnet werden.
+
+\pagebreak
+
+Tabelle~\ref{tab:vergleich-rauchverlangen} vergleicht die Rauchverlangen-Werte nach Cue-Labeling (Index 1) und Cue-Matching (Index 2) der verschiedenen Stichproben. 
+
+\begin{table}[h]
+    \centering
+    \begin{tabularx}{\linewidth}{@{}Xrrrrrrr@{}}
+        \toprule
+        Stichprobe & Personen & \(s_1\) & \(s_2\) & \(\overline{x}_1\) & \(\overline{x}_2\) & SMD & Hedges' \(g\) \\
+        \midrule
+        Labor, gesamt & 46 & 0,96 & 0,88 & 2,91 & 3,01 & \(-0{,}11\) & \(-0{,}11\) \\
+        \quad davon ab 47 Jahren & 23 & 0,70 & 0,66 & 2,65 & 2,85 & \(-0{,}29\) & \(-0{,}29\) \\
+        \addlinespace
+        CueLens & 24 & 18,17 & 13,54 & 50,43 & 50,73 & \(-0{,}02\) & \(-0{,}02\) \\
+        testable.org & 66 & 16,88 & 17,52 & 60,81 & 61,42 & \(-0{,}04\) & \(-0{,}04\) \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Rauchverlangen-Werte nach Cue-Labeling und Cue-Matching aller Stichproben}
+    \label{tab:vergleich-rauchverlangen}
+\end{table} 

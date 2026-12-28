@@ -21,9 +21,10 @@ Laut dem Epidemiologischen Suchtsurvey \cite{olk_esa_tabak_2026} raucht über ei
 
 Rauchverlangen kann durch interne und externe Auslöserreize verursacht oder verstärkt werden. Ein externer Aus\-löser kann beispielsweise der Anblick von Zigaretten, Feuerzeugen, Aschenbechern, rauchenden Personen oder rauchbezogenen sozialen Situationen sein.
 
-Die Laborstudie von Tabibnia et al. umfasste 50 Erwachsene, die täglich rauchten, zwischen 20 und 65 Jahre alt waren und vor der fMRT-Untersuchung für zwölf Stunden nicht rauchen sollten. Die Aufgabe bestand aus vier Bedingungen. In der neutralen Matching-Bedingung wurden Bilder gewöhnlicher Objekte, Gebäude oder Personen einander zugeordnet. Die Cue-Matching-Bedin\-gung bestand darin, rauchbezogene Bilder anderen rauchbezogenen Bildern zuzuordnen. In der Cue-Labeling-Bedingung wurde einem rauchbezogenen Bild eines von zwei rauchbezogenen Wörtern wie \enquote{smoke} oder \enquote{puff} zugeordnet. In der Gender-Labeling-Bedin\-gung wurde als Kontrollbedingung das Geschlecht einer abgebildeten Person benannt. 
+Die Laborstudie von Tabibnia et al. umfasste 50 Erwachsene, die täglich rauchten, zwischen 20 und 65 Jahre alt waren und vor der fMRT-Untersuchung für zwölf Stunden nicht rauchen sollten. Die Studie bestand aus vier Bedingungen. In der neutralen Matching-Bedingung wurden Bilder gewöhnlicher Objekte, Gebäude oder Personen einander zugeordnet. Die Cue-Matching-Bedin\-gung bestand darin, rauchbezogene Bilder anderen rauchbezogenen Bildern zuzuordnen. In der Cue-Labeling-Bedingung wurde einem rauchbezogenen Bild eines von zwei rauchbezogenen Wörtern wie \enquote{smoke} oder \enquote{puff} zugeordnet. In der Gender-Labeling-Bedin\-gung wurde als Kontrollbedingung das Geschlecht einer abgebildeten Person benannt. 
 
 In der Laborstudie war das unmittelbar nach Auslöserreizen bestehende subjektive Rauchverlangen eine der wichtigsten Messgrößen. Beim Vergleich der Selbstauskünfte in den verschiedenen Bedingungen wurde ein das Rauchverlangen verringernder Effekt durch Cue-Labeling festgestellt. Der Effekt war altersabhängig. Ab einem Grenzwert von 46,7 Jahren war das Ver\-langen während Cue-Labeling niedriger als während Cue-Matching und näherte sich der neu\-tralen Bedingung an. 
+
 
 Zusätzlich zeigte sich bei Cue-Labeling im Precuneus eine geringere Aktivierung als bei Cue-Matching. Der Precuneus ist ein Areal des Gehirns, das in einer Übersichtsstudie von Cavanna und Trimble \cite{cavannaPrecuneusReviewIts2006} mit räumlicher Vorstellung, episodischem Gedächtnis, Selbstwahrnehmung, eigener Perspektive und Bewusstsein in Verbindung gebracht wird. 
 
@@ -37,7 +38,7 @@ Serverskripte und plattformspezifische Quelltexte können mithilfe von KI generi
 
 Im Verzeichnis des Bundesinstituts für Arzneimittel und Medizinprodukte (BfArM) gibt es derzeit zwei digitale Gesundheitsanwendungen (DiGAs), die durch Verhaltensänderungen die Behandlung von Tabakabhängigkeit unterstützen \cite{BfArM-DiGA-Tabak}. Die Präsentation von Informationen und motivierende Rückmeldungen zur gezielten Veränderung hin zu einer gesünderen Lebensweise sind ein sinnvoller Einsatz moderner elektronischer Heim- und Mobilgeräte. Die Ausstattung aktuell handelsüblicher Geräte kann aber auch für technisch deutlich anspruchsvollere Anwendungen genutzt werden. 
 
-Dougan et al. \cite{dougan_ar_smoking_cessation_2025} verwenden Aug\-mented-Reality-Techniken, um virtuelle Rauchreize in die natürliche Umgebung der Nutzenden einzublenden. Diese wiederholte Darbietung von Auslöserreizen, um das dadurch entstehende Rauchverlangen abzuschwächen, wird Cue Exposure Treatment (CET) genannt. 
+Dougan et al. \cite{dougan_ar_smoking_cessation_2025} verwenden Aug\-mented-Reality-Techniken, um in die natürliche Umgebung der Nutzenden virtuelle Rauchreize einzublenden. Diese wiederholte Darbietung von Auslöserreizen, um das dadurch entstehende Rauchverlangen abzuschwächen, wird Cue Exposure Treatment (CET) genannt. 
 
 Pericot-Valverde et al. \cite{pericot_valverde_vr_smoking_cessation_2019} beschreiben CET als das kontrollierte und wiederholte Aussetzen von Auslöserreizen, ohne dass die gewohnte Konsumhandlung erfolgt. In ihrer randomisierten klinischen Studie wurden behandlungssuchende Rauchende zufällig auf eine sechswöchige kognitiv-ver\-haltenstherapeutische Gruppenbehandlung (Cogni\-tive-Behavioral Treatment, CBT) oder CBT plus fünf individuelle Virtual-Reality-basierte Cue-Exposure-Sitzungen (CBT+CET) verteilt. 
 
@@ -60,14 +61,14 @@ Nach \enquote{Doing Meta-Analysis with R. A Hands-on Guide} von Harrer et al. \c
 
 Die gepoolte Standardabweichung ist die Quadratwurzel aus dem mit den Anzahlen der Freiheitsgrade gewichteten Mittel der Stichprobenvarianzen. Ihre Formel lautet:
 \begin{align}
-	s_{pooled} &= \sqrt{\frac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{(n_1 - 1) + (n_2 - 1)}}
+	s_{pooled} &= \sqrt{\frac{(n_1 - 1)s_1^2 + (n_2 - 1)s_2^2}{(n_1 - 1) + (n_2 - 1)}} \label{eq:vergleich-pool}
 \intertext{Die Formel für die SMD lautet dann:}
-	\mathrm{SMD} &= {\frac{\bar{x}_1 - \bar{x}_2}{s_{pooled}}}
+	\mathrm{SMD} &= {\frac{\bar{x}_1 - \bar{x}_2}{s_{pooled}}} \label{eq:vergleich-smd}
 \end{align}
 
 Tabibnia et al. verwenden Hedges' \(g\), um Effektstärken anzugeben. In \enquote{Doing Meta-Analysis with R. A Hands-on Guide}  wird Hedges' \(g\) als Korrekturmöglichkeit für die Verzerrung der standardisierten Mittelwertdifferenz bei kleinen Stichproben beschrieben. Die Umrechnungsformel für SMD nach Hedges' \(g\) lautet:
 \begin{align}
-	g &= \mathrm{SMD} \times \left(1 - {\frac{3}{4n - 9}}\right)
+	g &= \mathrm{SMD} \times \left(1 - {\frac{3}{4(n_1 + n_2) - 9}}\right) \label{eq:vergleich-g}
 \end{align}
 In der Teilgruppe der 47 Jahre alten und älteren Teilnehmenden an der Laborstudie wurde bei Cue-Labeling ein das subjektive Rauchverlangen verringernder Effekt von Hedges' \(g=-0{,}29\) gemessen. 
 

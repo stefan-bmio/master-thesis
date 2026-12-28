@@ -19,6 +19,7 @@ latex/main.lol
 latex/main.lot
 latex/main.lof
 self_reports.csv
+cuelens_protected/
 
 # Local Android build state
 AI_PoC/.gradle/

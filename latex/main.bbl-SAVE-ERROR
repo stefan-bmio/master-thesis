@@ -220,7 +220,7 @@
       \field{labeltitlesource}{title}
       \field{day}{25}
       \field{month}{3}
-      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 1: {{Mobile Anwendungen}}. {{Version}} 3.0}
+      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} im {{Gesundheitswesen}}. {{Teil}} 1: {{Mobile Anwendungen}}. {{Version}} 3.0}
       \field{year}{2024}
       \field{dateera}{ce}
     \endentry
@@ -254,7 +254,7 @@
       \field{labeltitlesource}{title}
       \field{day}{25}
       \field{month}{3}
-      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 2: {{Web-Anwendungen}}. {{Version}} 2.0}
+      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} im {{Gesundheitswesen}}. {{Teil}} 2: {{Web-Anwendungen}}. {{Version}} 2.0}
       \field{year}{2024}
       \field{dateera}{ce}
     \endentry
@@ -288,7 +288,7 @@
       \field{labeltitlesource}{title}
       \field{day}{25}
       \field{month}{3}
-      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} Im {{Gesundheitswesen}}. {{Teil}} 3: {{Hintergrundsysteme}}. {{Version}} 2.0}
+      \field{title}{Technische {{Richtlinie TR-03161}}: {{Anforderungen}} an {{Anwendungen}} im {{Gesundheitswesen}}. {{Teil}} 3: {{Hintergrundsysteme}}. {{Version}} 2.0}
       \field{year}{2024}
       \field{dateera}{ce}
     \endentry
@@ -813,7 +813,7 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{series}{Aus {{Der Wissenschaft}} – {{Für Die Politik}}}
-      \field{title}{Die {{Kosten Des Rauchens}} in {{Deutschland}}}
+      \field{title}{Die {{Kosten des Rauchens}} in {{Deutschland}}}
       \field{urlday}{6}
       \field{urlmonth}{4}
       \field{urlyear}{2026}
@@ -1592,7 +1592,7 @@
       \field{labeltitlesource}{title}
       \field{day}{10}
       \field{month}{3}
-      \field{title}{Kurzbericht {{Epidemiologischer Suchtsurvey}} 2024. {{Tabellenband}}: {{Konsum}} von {{Tabak}}, {{Wasserpfeifen}} Und Alternativen {{Nikotinabgabesystemen}} in {{Deutschland}} Unter {{Erwachsenen}} (18–85 {{Jahre}}) Nach {{Geschlecht}} Und {{Alter}} Im {{Jahr}} 2024}
+      \field{title}{Kurzbericht {{Epidemiologischer Suchtsurvey}} 2024. {{Tabellenband}}: {{Konsum}} von {{Tabak}}, {{Wasserpfeifen}} und alternativen {{Nikotinabgabesystemen}} in {{Deutschland}} Unter {{Erwachsenen}} (18–85 {{Jahre}}) nach {{Geschlecht}} und {{Alter}} Im {{Jahr}} 2024}
       \field{type}{Report}
       \field{version}{v1}
       \field{year}{2026}
@@ -2158,7 +2158,7 @@
       \field{month}{4}
       \field{number}{5}
       \field{shortjournal}{Neuropsychopharmacol.}
-      \field{title}{Cue {{Labeling Reduces Cigarette Craving}} and {{Associated Neu}}-Ral {{Activity}}}
+      \field{title}{Cue {{Labeling Reduces Cigarette Craving}} and {{Associated Neu}}-ral {{Activity}}}
       \field{urlday}{6}
       \field{urlmonth}{4}
       \field{urlyear}{2026}
